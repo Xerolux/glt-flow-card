@@ -9,14 +9,32 @@
 
 const ENTITY_ID_PATTERN = /^[a-z0-9_]+\.[a-z0-9_]+$/u;
 const ENTITY_IMPORT_LIMIT = 5000;
+const ENTITY_NAME_PARTS = [{ type: "device" }, { type: "entity" }];
+
+/** Resolve an entity's display name via HA's formatEntityName when available,
+ * falling back to attributes.friendly_name and finally the entity_id. */
+export function formatEntityDisplayName(state, hass = null, entityId = "") {
+  const id = typeof state?.entity_id === "string" && state.entity_id ? state.entity_id : String(entityId || "");
+  if (state && typeof hass?.formatEntityName === "function") {
+    try {
+      const formatted = hass.formatEntityName(state, ENTITY_NAME_PARTS);
+      if (typeof formatted === "string" && formatted.trim()) return formatted.trim();
+    } catch {
+      // Fall back to friendly_name or entity_id if the host formatter declines.
+    }
+  }
+  const friendly = state?.attributes?.friendly_name;
+  if (typeof friendly === "string" && friendly.trim()) return friendly.trim();
+  return id;
+}
 
 /** Build the export payload from a Home Assistant state map. */
-export function entityExportPayload(hassStates = {}) {
+export function entityExportPayload(hassStates = {}, hass = null) {
   const entities = Object.values(hassStates)
     .filter((state) => state && typeof state.entity_id === "string" && ENTITY_ID_PATTERN.test(state.entity_id))
     .map((state) => ({
       entity_id: state.entity_id,
-      name: typeof state.attributes?.friendly_name === "string" ? state.attributes.friendly_name : state.entity_id,
+      name: formatEntityDisplayName(state, hass, state.entity_id),
       domain: state.entity_id.split(".")[0],
       unit: typeof state.attributes?.unit_of_measurement === "string" ? state.attributes.unit_of_measurement : "",
     }))

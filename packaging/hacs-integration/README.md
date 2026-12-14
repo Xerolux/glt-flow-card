@@ -1,6 +1,6 @@
 # GLT Flow Card Companion — local HACS staging
 
-Requires Home Assistant 2024.8.0 or newer. The minimum is verified against the
+Requires Home Assistant 2026.11.0 or newer. The minimum is verified against the
 exact staged Companion ZIP before release.
 
 This directory describes the integration-category package produced from the same

@@ -27,7 +27,7 @@ from typing import Any
 
 import pytest
 from homeassistant.core import HomeAssistant
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.glt_flow_card.alarm_vocabulary import NOTIFICATION_OUTCOMES
 

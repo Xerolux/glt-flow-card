@@ -229,14 +229,9 @@ async function prepareWorkspace(stage) {
   await extractVerifiedZip(stage, component);
   await cp(path.join(ROOT, "tests"), path.join(workspace, "tests"), { recursive: true });
   await removeDeliberateFailures(path.join(workspace, "tests"));
-  const conftestPath = path.join(workspace, "tests/components/glt_flow_card/conftest.py");
-  const conftest = await readFile(conftestPath, "utf8");
-  const normalizedConftest = conftest.replace(
-    'pytest_plugins = "pytest_homeassistant_custom_component.plugins"\n',
-    "# The pinned harness image auto-loads its supported pytest plugin entry point.\n",
-  );
-  if (normalizedConftest === conftest) throw new Error("supported pytest plugin declaration was not found");
-  await writeFile(conftestPath, normalizedConftest, "utf8");
+  // The lane runs the repository's own pytest configuration, so the plugin
+  // registration and the `-p no:respx` requirement match the supported lane.
+  await copyFile(path.join(ROOT, "pytest.ini"), path.join(workspace, "pytest.ini"));
   await writeFile(
     path.join(workspace, "tests/components/glt_flow_card/test_artifact_identity.py"),
     artifactIdentityTest(),
@@ -252,7 +247,6 @@ async function prepareWorkspace(stage) {
     staging_manifest_sha256: stage.manifest_sha256,
     zip_sha256: stage.zip.sha256,
   }, null, 2)}\n`, "utf8");
-  await writeFile(path.join(workspace, "pytest.ini"), "[pytest]\nasyncio_mode = auto\n", "utf8");
   return workspace;
 }
 
@@ -268,7 +262,8 @@ function assertLane(lane) {
   if (lane.os !== "linux" || !["amd64", "arm64"].includes(lane.architecture)) {
     throw new Error(`lane ${lane.tag} has unsupported runner platform`);
   }
-  if (!/^0\.13\.\d+$/u.test(lane.harness ?? "")) throw new Error(`lane ${lane.tag} has no exact pytest harness`);
+  if (!/^20\d{2}\.\d{1,2}\.\d+$/u.test(lane.harness ?? "")) throw new Error(`lane ${lane.tag} has no exact official pytest harness`);
+  if (lane.harness !== lane.tag) throw new Error(`lane ${lane.tag} harness ${lane.harness} does not pin its Home Assistant release`);
 }
 
 function ensureDocker() {
@@ -303,7 +298,7 @@ async function prepareHarnessImage(lane) {
   await mkdir(context, { recursive: true });
   const dockerfile = [
     `FROM ${lane.image}`,
-    `RUN python -m pip install --disable-pip-version-check --no-cache-dir --no-input pytest-homeassistant-custom-component==${lane.harness}`,
+    `RUN python -m pip install --disable-pip-version-check --no-cache-dir --no-input pytest-homeassistant==${lane.harness}`,
     `RUN python -c "import importlib.metadata as m; assert m.version('homeassistant') == '${lane.tag}'"`,
     "",
   ].join("\n");

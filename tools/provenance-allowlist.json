@@ -4,43 +4,43 @@
       "artifacts": [
         {
           "algorithm": "sha512",
-          "digest": "DTcUc8qii+cpHvtOwggMtBRMjKZHXYWdw8syRYu2vtzuq4Wxphqq4NfCs5Zt44L6mA8rfDfj+PHnxFc/FeK6mQ==",
-          "filename": "test-1.62.1.tgz",
-          "url": "https://registry.npmjs.org/@playwright/test/-/test-1.62.1.tgz"
+          "digest": "P+EWb/ZNUIcVi5ohPAEZaNk1udV7Q+aW+AuQ4P2QKKOrU90AGjBL4TV0zZKNTON7KkEX6i7OQJisgwIqfozbAw==",
+          "filename": "test-1.66.0.tgz",
+          "url": "https://registry.npmjs.org/@playwright/test/-/test-1.66.0.tgz"
         }
       ],
       "ecosystem": "npm",
       "hash_policy": "exact-set",
       "lifecycle_scripts": {},
       "name": "@playwright/test",
-      "registry_url": "https://registry.npmjs.org/%40playwright%2Ftest/1.62.1",
+      "registry_url": "https://registry.npmjs.org/%40playwright%2Ftest/1.66.0",
       "source": {
         "api_url": "https://api.github.com/repos/microsoft/playwright",
         "owner": "microsoft",
         "repository": "playwright"
       },
-      "version": "1.62.1"
+      "version": "1.66.0"
     },
     {
       "artifacts": [
         {
           "algorithm": "sha512",
-          "digest": "ig0aIElRmwDhe+tCyd/aAN9dluG0owGYjafCn7w4k/e+DHsit93yXLB+hBVgc8g/5jYp54L09LSECqEMNXNqgA==",
-          "filename": "zip.js-2.8.30.tgz",
-          "url": "https://registry.npmjs.org/@zip.js/zip.js/-/zip.js-2.8.30.tgz"
+          "digest": "l+MBRJNN6a4wt2sVc/8Hl9kh/RqI2N9XZ1YxjB9o9OoJR8dTQpLITZrxYWfBe3cTYAIPhhe7rGLtcv/0A02LPg==",
+          "filename": "zip.js-2.27.0.tgz",
+          "url": "https://registry.npmjs.org/@zip.js/zip.js/-/zip.js-2.27.0.tgz"
         }
       ],
       "ecosystem": "npm",
       "hash_policy": "exact-set",
       "lifecycle_scripts": {},
       "name": "@zip.js/zip.js",
-      "registry_url": "https://registry.npmjs.org/%40zip.js%2Fzip.js/2.8.30",
+      "registry_url": "https://registry.npmjs.org/%40zip.js%2Fzip.js/2.27.0",
       "source": {
         "api_url": "https://api.github.com/repos/gildas-lormeau/zip.js",
         "owner": "gildas-lormeau",
         "repository": "zip.js"
       },
-      "version": "2.8.30"
+      "version": "2.27.0"
     },
     {
       "artifacts": [
@@ -96,28 +96,28 @@
       "artifacts": [
         {
           "algorithm": "sha256",
-          "digest": "022092149290327b3769ca6008784e7d9be75af10b1f7fef2653e7516cc99619",
-          "filename": "pytest_homeassistant_custom_component-0.13.316-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/14/26/da81cf205e14add9cf1e1bbec3a0da142867f3e71a738eb2de05f38a672c/pytest_homeassistant_custom_component-0.13.316-py3-none-any.whl"
+          "digest": "8fd08210579cf36e1d2be31c640050b59019ff8bbb2fd7a7e8dcb9a334b66731",
+          "filename": "pytest_homeassistant-2026.12.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/cc/0e/2b448ecd078507416e506a2c629a228032622815f837fded6d788aa14dfa/pytest_homeassistant-2026.12.2-py3-none-any.whl"
         },
         {
           "algorithm": "sha256",
-          "digest": "4457dc5ecb6bfdf39241e008307f2cea34a0036178cbee2e52de3e4290448a16",
-          "filename": "pytest_homeassistant_custom_component-0.13.316.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/59/cc/294b96ae5b90b276a9e0f4cfa02045d1d72fb484fe331ef33c0e4fc3b51a/pytest_homeassistant_custom_component-0.13.316.tar.gz"
+          "digest": "38241e786b5356eb8a24a7fbfc85cbb77242dbb2cf19b69c40b9c20c1d2142af",
+          "filename": "pytest_homeassistant-2026.12.2.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/84/e7/75aa9793d65af696c5c70f27d0ed97f5b08d84c3224dfe329dda66c6e3ac/pytest_homeassistant-2026.12.2.tar.gz"
         }
       ],
       "ecosystem": "pypi",
       "hash_policy": "exact-set",
       "lifecycle_scripts": {},
-      "name": "pytest-homeassistant-custom-component",
-      "registry_url": "https://pypi.org/pypi/pytest-homeassistant-custom-component/0.13.316/json",
+      "name": "pytest-homeassistant",
+      "registry_url": "https://pypi.org/pypi/pytest-homeassistant/2026.12.2/json",
       "source": {
-        "api_url": "https://api.github.com/repos/MatthewFlamm/pytest-homeassistant-custom-component",
-        "owner": "MatthewFlamm",
-        "repository": "pytest-homeassistant-custom-component"
+        "api_url": "https://api.github.com/repos/home-assistant/core",
+        "owner": "home-assistant",
+        "repository": "core"
       },
-      "version": "0.13.316"
+      "version": "2026.12.2"
     }
   ],
   "policy_version": 1

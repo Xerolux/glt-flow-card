@@ -400,11 +400,11 @@ Entitäten werden durch die Installation nicht automatisch zugeordnet.
 Die vollständige Anleitung einschließlich Upgrade und Fehlerhilfe steht unter
 [Installation](docs/wiki/Installation.md).
 
-Erfordert Home Assistant 2024.8.0 oder neuer. Die Release-Prüfung installiert
+Erfordert Home Assistant 2026.11.0 oder neuer. Die Release-Prüfung installiert
 den exakt gestuften Dashboard-Card- und Companion-ZIP auf unveränderlichen
-Minimum-/Current-HA-Lanes; die Companion-Suite besteht aktuell gegen
-Home Assistant 2026.10 (Python 3.14), und die Karte nutzt ausschließlich
-öffentliche Home-Assistant-APIs — bereit für 2026.11.
+Minimum-/Current-HA-Lanes (`2026.11.0` und `2026.12.2`, Python 3.14) mit dem
+offiziellen `pytest-homeassistant`-Harness und liefert Marketplace-Kategorien im
+`manifest.json` mit.
 
 ### Verifizierte Projekt- und Release-Grenze
 

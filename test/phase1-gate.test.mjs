@@ -128,12 +128,12 @@ async function createAcceptanceFixture() {
   const minimum = {
     architecture: "amd64",
     digest: `sha256:${"1".repeat(64)}`,
-    tag: "2024.8.0",
+    tag: "2026.11.0",
   };
   const current = {
     architecture: "amd64",
     digest: `sha256:${"2".repeat(64)}`,
-    tag: "2026.8.3",
+    tag: "2026.12.2",
   };
   await writeJson(path.join(evidenceRoot, "ha-lanes.json"), {
     current,

@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.0 - 2026-12-14
+
+- Support and verify against Home Assistant **2026.12.2** (minimum supported release **2026.11.0**, Python ≥ 3.14.2).
+- Migrate the Companion test harness and immutable Docker HA artifact lanes from the retired `pytest-homeassistant-custom-component` package to the official `pytest-homeassistant` package (`2026.11.0` minimum / `2026.12.2` current).
+- Add official Home Assistant Marketplace `categories` (`hubs_protocols.building_automation`, `climate`, `energy`) to `custom_components/glt_flow_card/manifest.json` and validate them during HACS/Marketplace staging.
+- Modernize the Companion backend for Home Assistant 2026.11+: `async_setup_entry` and `async_unload_entry` follow the `-> None` convention, `GltFlowCardOptionsFlow` uses HA's native `self.config_entry` without legacy shims, and `diagnostics.py` reads the integration version dynamically from `manifest.json`.
+- Use Home Assistant's `hass.formatEntityName` helper (with `friendly_name` and `entity_id` fallback) in `entityExportPayload` and `autoMapEquipment`, exposed as `GLTFlowCardSDK.formatEntityDisplayName`.
+- Add `--ha-icon-size` alongside `--mdc-icon-size` on card icons for Home Assistant 2026.12+ frontend token compatibility, and fix broken placeholder/empty-table template strings in the designer, simulation dialog and maintenance dialog.
+- Upgrade all internal build, documentation and test dependencies (`@playwright/test` 1.66.0, `@zip.js/zip.js` 2.27.0, `axe-core` 4.14.1, `esbuild` 0.28.2, `js-yaml` 5.6.0, `marked` 18.4.1, `pytest-homeassistant` 2026.12.2) with verified SHA-512/SHA-256 provenance records.
+- Fix the Windows `fileURLToPath` path bug in `tools/apply-v100.mjs` and read the documentation site badge version dynamically from `package.json`.
+
 ## 1.2.0 - 2026-10-29
 
 - Localize non-numeric entity states through Home Assistant's state formatter, including recorded states during replay. Preserve explicit attribute text, numeric formatting and unavailable-state fallbacks.

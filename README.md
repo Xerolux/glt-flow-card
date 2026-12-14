@@ -371,10 +371,10 @@ automatically map your plant or its entities.
 
 See [Installation](docs/wiki-en/Installation.md) for upgrades and troubleshooting.
 
-Requires Home Assistant 2024.8.0 or newer. Release validation installs the exact
-staged dashboard card and Companion ZIP on immutable minimum/current HA lanes;
-the Companion suite currently passes against Home Assistant 2026.10 (Python 3.14),
-and the card uses only public Home Assistant APIs, so it is ready for 2026.11.
+Requires Home Assistant 2026.11.0 or newer. Release validation installs the exact
+staged dashboard card and Companion ZIP on immutable minimum/current HA lanes
+(`2026.11.0` and `2026.12.2`, Python 3.14) using the official `pytest-homeassistant`
+harness, and ships Marketplace categories in `manifest.json`.
 
 ### Verified project and release boundary
 

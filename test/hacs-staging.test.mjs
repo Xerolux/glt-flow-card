@@ -251,7 +251,7 @@ test("stage contains exact plugin and integration category packages", async () =
   ));
   assert.deepEqual(integrationHacs, {
     filename: "glt-flow-card-companion.zip",
-    homeassistant: "2024.8.0",
+    homeassistant: "2026.11.0",
     name: "GLT Flow Card Companion",
     render_readme: true,
     zip_release: true,

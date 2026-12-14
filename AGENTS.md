@@ -39,10 +39,10 @@ The repository already contains a broad Platform 1.0 implementation. This projec
 ## Runtime
 
 - Node.js 22 in CI - Build, test, documentation, and release automation in `.github/workflows/build-v1.yml`, `.github/workflows/docs.yml`, `.github/workflows/release.yml`, `.github/workflows/screenshots.yml`, and `.github/workflows/validate.yml`.
-- Node.js >=18 is the effective local minimum imposed by `esbuild` and `marked`; use Node.js 22 to match CI. Exact dependency engine metadata is locked in `package-lock.json`.
+- Node.js >=20 is the effective local minimum imposed by `@playwright/test` and `marked`; use Node.js 22 to match CI. Exact dependency engine metadata is locked in `package-lock.json`.
 - Modern browser with Custom Elements, Shadow DOM, SVG, Fetch-compatible Home Assistant APIs, and ES2022 support - Production runtime is the Home Assistant Lovelace frontend bundle `dist/glt-flow-card.js` (also copied to `custom_components/glt_flow_card/www/glt-flow-card.js`).
-- Home Assistant 2024.8.0 or newer - Minimum dashboard-card version declared in `hacs.json`; the optional companion runs in Home Assistant's Python environment through `custom_components/glt_flow_card/manifest.json`.
-- Python 3.14 is used for companion syntax validation in `.github/workflows/build-v1.yml` (Home Assistant 2026.10 requires Python 3.14); production Python version follows the installed Home Assistant release.
+- Home Assistant 2026.11.0 or newer (verified through 2026.12.2) - Minimum dashboard-card version declared in `hacs.json`; the optional companion runs in Home Assistant's Python environment through `custom_components/glt_flow_card/manifest.json`.
+- Python 3.14 (>=3.14.2) is used for companion validation and the official `pytest-homeassistant` harness in CI; production Python version follows the installed Home Assistant release.
 - npm with lockfile version 3 - Package metadata and scripts are in `package.json`; exact dependency resolution is in `package-lock.json`.
 - Lockfile: present at `package-lock.json`; use `npm ci --ignore-scripts` for reproducible CI-style installs.
 
@@ -54,9 +54,9 @@ The repository already contains a broad Platform 1.0 implementation. This projec
 - Node.js built-in test runner - `node --test test/*.test.mjs` is configured in `package.json`; assertions use `node:assert/strict` in `test/smoke.test.mjs`, `test/v040.test.mjs`, `test/v100-core.test.mjs`, and `test/v100-backend.test.mjs`.
 - Python bytecode compilation - `python -m py_compile custom_components/glt_flow_card/*.py` is the companion validation gate in `.github/workflows/build-v1.yml`; no Python unit-test framework is declared.
 - Playwright Chromium, installed ad hoc in CI - Screenshot regression/artifact capture uses `tools/capture-screenshots.mjs` and `.github/workflows/screenshots.yml`; Playwright is intentionally not persisted in `package.json`.
-- esbuild 0.25.12 - Bundles `src/v100/entry.js` and concatenated v0.4 sources as browser IIFEs targeting ES2022 in `.github/workflows/build-v1.yml` and `.github/workflows/apply-v040.yml`.
-- js-yaml 4.3.2 - Provides YAML parsing in the online designer; `tools/build-site.mjs` copies `node_modules/js-yaml/dist/js-yaml.mjs` into the generated site.
-- marked 15.0.12 - Converts `docs/wiki/*.md` to static HTML in `tools/build-site.mjs`.
+- esbuild 0.28.2 - Bundles `src/v100/entry.js` and concatenated v0.4 sources as browser IIFEs targeting ES2022 in `.github/workflows/build-v1.yml` and `.github/workflows/apply-v040.yml`.
+- js-yaml 5.6.0 - Provides YAML parsing in the online designer; `tools/build-site.mjs` copies `node_modules/js-yaml/dist/js-yaml.mjs` into the generated site.
+- marked 18.4.1 - Converts `docs/wiki/*.md` to static HTML in `tools/build-site.mjs`.
 - Custom Node generators - `tools/apply-v100.mjs` assembles production and companion card artifacts, `tools/apply-v040.mjs` applies legacy extension parts, and `tools/build-site.mjs` generates `_site/`.
 
 ## Key Dependencies
@@ -64,10 +64,10 @@ The repository already contains a broad Platform 1.0 implementation. This projec
 - Home Assistant frontend runtime (host-provided, no npm package) - Supplies live entity state, service calls, REST history access, WebSocket calls, themes, dialogs, and entity registry access consumed by `dist/glt-flow-card.js` and `src/v100/index.js`.
 - Home Assistant Python APIs (host-provided, no Python requirements file) - Supplies `websocket_api`, `ConfigEntry`, `Store`, the shared aiohttp client, event listeners, and service execution in `custom_components/glt_flow_card/__init__.py`.
 - voluptuous (host-provided by Home Assistant) - Validates config-flow options and WebSocket messages in `custom_components/glt_flow_card/config_flow.py` and `custom_components/glt_flow_card/__init__.py`.
-- esbuild ^0.25.12 (locked 0.25.12) - Produces the extension IIFEs consumed by generated runtime artifacts; declared in `package.json` and pinned by `package-lock.json`.
-- js-yaml ^4.3.2 (locked 4.3.2) - Supports YAML import/export tooling in the generated online editor; declared in `package.json` and pinned by `package-lock.json`.
-- marked ^15.0.12 (locked 15.0.12) - Renders Markdown wiki sources into the GitHub Pages site; declared in `package.json` and pinned by `package-lock.json`.
-- HACS dashboard distribution metadata - `hacs.json` identifies `glt-flow-card.js` and minimum Home Assistant 2024.8.0; the published asset is `dist/glt-flow-card.js`.
+- esbuild 0.28.2 - Produces the extension IIFEs consumed by generated runtime artifacts; declared in `package.json` and pinned by `package-lock.json`.
+- js-yaml 5.6.0 - Supports YAML import/export tooling in the generated online editor; declared in `package.json` and pinned by `package-lock.json`.
+- marked 18.4.1 - Renders Markdown wiki sources into the GitHub Pages site; declared in `package.json` and pinned by `package-lock.json`.
+- HACS / Marketplace dashboard distribution metadata - `hacs.json` identifies `glt-flow-card.js` and minimum Home Assistant 2026.11.0; the published asset is `dist/glt-flow-card.js`.
 - GitHub Actions - Validation, generated-artifact updates, Pages deployment, Wiki synchronization, screenshots, and releases live in `.github/workflows/`.
 - GitHub Pages - Static documentation and the online designer are generated by `tools/build-site.mjs` and deployed from `_site/` by `.github/workflows/docs.yml`.
 - GitHub Releases - Tag builds publish `dist/glt-flow-card.js` and an optional companion ZIP via `.github/workflows/release.yml`.

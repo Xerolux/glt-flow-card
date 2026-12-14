@@ -23,7 +23,7 @@ from typing import Any
 
 import pytest
 from homeassistant.core import HomeAssistant
-from pytest_homeassistant_custom_component.common import MockConfigEntry, async_fire_time_changed
+from pytest_homeassistant.common import MockConfigEntry, async_fire_time_changed
 import homeassistant.util.dt as dt_util
 
 from custom_components.glt_flow_card.alarm_vocabulary import (

@@ -26,7 +26,7 @@ from zoneinfo import ZoneInfo
 
 import pytest
 from homeassistant.core import HomeAssistant
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from .alarm_factory import FALL_BACK, SITE_TIMEZONE, SPRING_FORWARD, TRANSITION_TIME, dst_schedules
 from .conftest import LifecycleEffects

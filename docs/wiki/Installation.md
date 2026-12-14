@@ -1,10 +1,13 @@
 # Installation
 
-Voraussetzung ist Home Assistant 2024.8.0 oder neuer. Vor einem Release werden
+Voraussetzung ist Home Assistant 2026.11.0 oder neuer. Vor einem Release werden
 die exakt bereitgestellte Karte und Companion-ZIP auf unveränderlich gepinnten
 Minimum-/Current-HA-Lanes installiert und geprüft.
 
-## Was öffentlich über HACS verfügbar ist
+## Was öffentlich über Home Assistant Marketplace / HACS verfügbar ist
+
+Ab Home Assistant 2026.11 ist HACS direkt als **Einstellungen → Marketplace** in
+Home Assistant integriert (Custom Repositories über „Aus Link hinzufügen“).
 
 **Für die vollständige Einrichtung sind Karte und Companion erforderlich.**
 Die HACS-Dashboard-Installation allein enthält bereits den integrierten

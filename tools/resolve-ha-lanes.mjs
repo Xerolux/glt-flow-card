@@ -7,7 +7,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const HOME_ASSISTANT_PYPI = "https://pypi.org/pypi/homeassistant";
-const HARNESS_PYPI = "https://pypi.org/pypi/pytest-homeassistant-custom-component";
+const HARNESS_PYPI = "https://pypi.org/pypi/pytest-homeassistant";
 const IMAGE_SOURCE = "ghcr.io/home-assistant/home-assistant";
 const MANIFEST_ACCEPT = [
   "application/vnd.oci.image.index.v1+json",
@@ -147,7 +147,7 @@ export async function resolveHarnessVersion(haVersion, options = {}) {
   for (const candidate of candidates) {
     const { body } = await checkedJson(`${HARNESS_PYPI}/${candidate.version}/json`, {
       fetchImpl,
-      label: `pytest Home Assistant harness ${candidate.version}`,
+      label: `official pytest Home Assistant harness ${candidate.version}`,
     });
     if ((body.info?.requires_dist ?? []).some((requirement) => (
       new RegExp(`^homeassistant==${haVersion.replaceAll(".", "\\.")}(?:;|$)`, "u").test(requirement)
@@ -155,7 +155,7 @@ export async function resolveHarnessVersion(haVersion, options = {}) {
       return candidate.version;
     }
   }
-  throw new Error(`no supported pytest Home Assistant harness pins homeassistant==${haVersion}`);
+  throw new Error(`no official pytest-homeassistant release pins homeassistant==${haVersion}`);
 }
 
 async function officialCatalog(fetchImpl) {

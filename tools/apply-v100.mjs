@@ -1,9 +1,10 @@
 /* Compatibility entry point: the canonical build owns every generated output. */
 import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 
 const result = spawnSync(
   process.execPath,
-  [new URL("build.mjs", import.meta.url), ...process.argv.slice(2)],
+  [fileURLToPath(new URL("build.mjs", import.meta.url)), ...process.argv.slice(2)],
   { stdio: "inherit" },
 );
 

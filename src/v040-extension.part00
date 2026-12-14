@@ -1,4 +1,4 @@
-import YAML from "js-yaml";
+import * as YAML from "js-yaml";
 
 /*!
  * GLT Flow Card v0.4 extensions

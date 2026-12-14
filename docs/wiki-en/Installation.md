@@ -1,10 +1,13 @@
 # Installation
 
-Home Assistant 2024.8.0 or newer is required. Before every release, the exactly
+Home Assistant 2026.11.0 or newer is required. Before every release, the exactly
 staged dashboard card and Companion ZIP are installed and verified on immutably
 pinned minimum/current HA lanes.
 
-## What is publicly available through HACS
+## What is publicly available through Home Assistant Marketplace / HACS
+
+Starting with Home Assistant 2026.11, HACS is built directly into Home Assistant
+under **Settings → Marketplace** (add custom repositories via "Add from link").
 
 **The complete setup needs both the card and the Companion.** HACS Dashboard
 installation includes the integrated designer, but does not configure a

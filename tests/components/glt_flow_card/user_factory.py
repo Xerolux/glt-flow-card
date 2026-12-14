@@ -29,7 +29,7 @@ from typing import Any
 from homeassistant.auth.const import GROUP_ID_ADMIN, GROUP_ID_USER
 from homeassistant.auth.models import Credentials
 from homeassistant.core import HomeAssistant
-from pytest_homeassistant_custom_component.common import MockUser
+from pytest_homeassistant.common import MockUser
 
 CLIENT_ID = "https://glt-flow-card.test/phase2"
 

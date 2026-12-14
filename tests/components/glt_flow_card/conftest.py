@@ -25,39 +25,13 @@ if sys.platform == "win32" and "resource" not in sys.modules:
     resource.getrlimit = lambda _limit: (2048, 2048)
     resource.setrlimit = lambda _limit, _value: None
     sys.modules["resource"] = resource
-if sys.platform == "win32":
-    # The Home Assistant test plugin installs HassEventLoopPolicy at import and
-    # then neuters asyncio.set_event_loop_policy, so the policy can only be
-    # replaced after plugin load through the events module global. On Windows
-    # the default proactor loop opens a socket while constructing itself, which
-    # pytest-socket blocks before any test can run; the selector variant keeps
-    # every HA loop decoration. Deferred to pytest_configure because importing
-    # homeassistant any earlier would trip the plugin's recorder import guard.
-    def _install_selector_hass_loop_policy() -> None:
-        import asyncio
-
-        from homeassistant import runner
-
-        current = asyncio.get_event_loop_policy()
-        if not isinstance(current, runner.HassEventLoopPolicy):
-            return
-
-        class _SelectorHassEventLoopPolicy(runner.HassEventLoopPolicy):
-            _loop_factory = asyncio.SelectorEventLoop
-
-        asyncio.events._event_loop_policy = _SelectorHassEventLoopPolicy(current.debug)
 
 
 def pytest_configure(config) -> None:
-    """Make the socket guard Windows-equivalent to the CI lanes.
+    """Configure HA test paths and make the socket guard Windows-equivalent."""
+    from pytest_homeassistant import _paths
 
-    On Linux the asyncio self-pipe is an AF_UNIX socketpair, which the harness
-    permits through --allow-unix-socket. Windows has no AF_UNIX, so every event
-    loop constructs its self-pipe over AF_INET loopback and pytest-socket's
-    constructor guard would block the loop itself. Loopback construction stays
-    allowed; every other family is still refused at construction and every
-    non-loopback connect is still refused after it.
-    """
+    _paths.configure(config)
     if sys.platform != "win32":
         return
     import socket
@@ -85,16 +59,15 @@ def pytest_configure(config) -> None:
         pytest_socket.socket.socket = WindowsLoopbackGuardedSocket
 
     pytest_socket.disable_socket = loopback_permissive_disable_socket
-    _install_selector_hass_loop_policy()
 
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntryState
     from homeassistant.core import HomeAssistant
-    from pytest_homeassistant_custom_component.common import MockConfigEntry
+    from pytest_homeassistant.common import MockConfigEntry
 
 
-pytest_plugins = "pytest_homeassistant_custom_component.plugins"
+pytest_plugins = "pytest_homeassistant.plugins"
 DOMAIN = "glt_flow_card"
 
 #: Captured at import, before any fixture patches the class. `lifecycle_effects`
@@ -120,8 +93,8 @@ def pytest_runtest_setup() -> None:
 
 
 @pytest.fixture(autouse=True)
-def auto_enable_custom_integrations(enable_custom_integrations: None) -> None:
-    """Load the repository integration through Home Assistant's custom loader."""
+def auto_enable_custom_integrations() -> None:
+    """Expose the repository integration to Home Assistant's custom loader."""
     import custom_components
 
     project_path = str(PROJECT_CUSTOM_COMPONENTS)
@@ -132,7 +105,7 @@ def auto_enable_custom_integrations(enable_custom_integrations: None) -> None:
 @pytest.fixture
 def config_entry(hass: HomeAssistant) -> MockConfigEntry:
     """Create the single supported Companion config entry."""
-    from pytest_homeassistant_custom_component.common import MockConfigEntry
+    from pytest_homeassistant.common import MockConfigEntry
 
     entry = MockConfigEntry(
         domain=DOMAIN,

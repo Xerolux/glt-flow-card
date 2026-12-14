@@ -256,7 +256,7 @@ async function validatePlugin(outputRoot, authorities) {
   requireMetadata(stagedHacs, authoredHacs, "plugin");
   requireMetadata(stagedHacs, {
     filename: "glt-flow-card.js",
-    homeassistant: "2024.8.0",
+    homeassistant: "2026.11.0",
     name: "GLT Flow Card",
     render_readme: true,
   }, "plugin category");
@@ -303,7 +303,15 @@ async function validateCompanionZip(outputRoot, componentRoot, authorities) {
     useWebWorkers: false,
   });
   try {
-    const entries = await reader.getEntries({ strictness: "strict" });
+    let entries;
+    try {
+      entries = await reader.getEntries({ strictness: "strict" });
+    } catch (error) {
+      if (error instanceof Error && /unsafe filename/iu.test(error.message)) {
+        throw new Error(`unsafe ZIP member: ${error.filename ?? error.message}`);
+      }
+      throw error;
+    }
     for (const entry of entries) requireSafeZipMember(entry.filename);
     const filenames = entries.map(({ filename }) => filename);
     if (canonicalJson(filenames) !== canonicalJson(COMPONENT_FILES)) {
@@ -367,6 +375,15 @@ function validateHomeAssistantManifest(manifest, version) {
   if (manifest.config_flow !== true || manifest.integration_type !== "service" || manifest.iot_class !== "local_push") {
     throw new Error("Companion Home Assistant manifest classification disagreement");
   }
+  if (
+    !Array.isArray(manifest.categories)
+    || manifest.categories.length < 1
+    || manifest.categories.length > 3
+    || new Set(manifest.categories).size !== manifest.categories.length
+    || manifest.categories.some((entry) => typeof entry !== "string" || !/^[a-z_]+(?:\.[a-z_]+)?$/u.test(entry))
+  ) {
+    throw new Error("Companion Home Assistant manifest categories must contain 1-3 valid unique slugs");
+  }
 }
 
 async function validateIntegration(outputRoot, authorities) {
@@ -386,7 +403,7 @@ async function validateIntegration(outputRoot, authorities) {
   requireMetadata(stagedHacs, authoredHacs, "integration");
   requireMetadata(stagedHacs, {
     filename: "glt-flow-card-companion.zip",
-    homeassistant: "2024.8.0",
+    homeassistant: "2026.11.0",
     name: "GLT Flow Card Companion",
     render_readme: true,
     zip_release: true,

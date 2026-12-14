@@ -25,7 +25,7 @@ function gltText(key) {
   }
 }
 
-import YAML from "../vendor/js-yaml.mjs";
+import * as YAML from "../vendor/js-yaml.mjs";
 
 const SYMBOLS=[
 ["Heizung","heat_pump_neo","Wärmepumpe · Neo","heat_pump"],["Heizung","heat_pump_compact","Wärmepumpe · Kompakt","heat_pump"],["Heizung","buffer_layered","Schichtspeicher","tank"],["Heizung","dhw_tank","Warmwasserspeicher","tank"],["Heizung","boiler","Heizkessel","boiler"],["Heizung","burner","Brenner","generic"],["Heizung","immersion_heater","Heizstab","generic"],["Heizung","underfloor","Fußbodenheizung","room"],["Heizung","radiator","Heizkörper","room"],

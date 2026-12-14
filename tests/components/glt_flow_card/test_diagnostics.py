@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 from homeassistant.core import HomeAssistant
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.glt_flow_card.diagnostics import (
     async_get_config_entry_diagnostics,
@@ -85,9 +85,17 @@ async def test_diagnostics_use_explicit_metadata_allowlist(
         "digests",
         "recovery",
     }
+    manifest = json.loads(
+        (
+            Path(__file__).resolve().parents[3]
+            / "custom_components"
+            / "glt_flow_card"
+            / "manifest.json"
+        ).read_text(encoding="utf-8")
+    )
     assert result["integration"] == {
         "domain": "glt_flow_card",
-        "version": "1.0.0",
+        "version": manifest["version"],
         "project_schema_version": CURRENT_PROJECT_SCHEMA_VERSION,
         "loaded": True,
     }

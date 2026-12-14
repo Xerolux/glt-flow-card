@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import vm from "node:vm";
+import { autoMapEquipment, entityExportPayload, formatEntityDisplayName } from "../src/v100/core.mjs";
 
 function card() {
   const elements = new Map();
@@ -45,4 +46,35 @@ test("standalone and unavailable states retain their existing fallbacks", () => 
   instance._hass.states["sensor.mode"].state = "unavailable";
   instance._hass.formatEntityState = () => "incorrect";
   assert.equal(instance._display("sensor.mode"), "–");
+});
+
+test("formatEntityDisplayName uses Home Assistant formatEntityName when available and falls back safely", () => {
+  const state = { entity_id: "sensor.hp_t1", state: "45.2", attributes: { unit_of_measurement: "°C", device_class: "temperature" } };
+  const hass = {
+    formatEntityName: (obj, parts) => {
+      assert.equal(obj, state);
+      assert.deepEqual(parts, [{ type: "device" }, { type: "entity" }]);
+      return "Heat Pump · Flow Temperature";
+    },
+  };
+  assert.equal(formatEntityDisplayName(state, hass), "Heat Pump · Flow Temperature");
+  assert.equal(formatEntityDisplayName(state, { formatEntityName: () => { throw new Error("boom"); } }), "sensor.hp_t1");
+  assert.equal(formatEntityDisplayName({ entity_id: "sensor.hp_t1", attributes: { friendly_name: "Vorlauf" } }, null), "Vorlauf");
+});
+
+test("entityExportPayload and autoMapEquipment respect Home Assistant formatEntityName", () => {
+  const states = {
+    "sensor.hp_1": { entity_id: "sensor.hp_1", state: "45.2", attributes: { unit_of_measurement: "°C", device_class: "temperature" } },
+  };
+  const hass = {
+    states,
+    formatEntityName: (obj) => obj.entity_id === "sensor.hp_1" ? "Heat Pump Flow Temperature" : "",
+  };
+  const exported = entityExportPayload(states, hass);
+  assert.equal(exported.entities[0].name, "Heat Pump Flow Temperature");
+
+  const mapped = autoMapEquipment({ id: "hp1", type: "heat_pump", name: "Heat Pump" }, states, { hass });
+  const flowMatches = mapped.suggestions.flow_temp || [];
+  assert.equal(flowMatches[0]?.entity_id, "sensor.hp_1");
+  assert.equal(flowMatches[0]?.name, "Heat Pump Flow Temperature");
 });

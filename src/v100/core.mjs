@@ -176,8 +176,10 @@ export function deriveOperationalState(item, states, options = {}) {
 const normalizeText = (s) => lower(s).normalize("NFKD").replace(/[^a-z0-9]+/g, " ");
 const words = (s) => new Set(normalizeText(s).split(/\s+/).filter(Boolean));
 
-export function scoreEntityForSlot(entityId, state, slotSpec, equipment = {}) {
-  const name = state?.attributes?.friendly_name || entityId;
+import { formatEntityDisplayName } from "./entity-bridge.mjs";
+
+export function scoreEntityForSlot(entityId, state, slotSpec, equipment = {}, options = {}) {
+  const name = formatEntityDisplayName(state, options.hass ?? null, entityId);
   const hay = words(`${entityId} ${name} ${equipment.name || ""}`);
   const slotWords = words(`${slotSpec.id} ${slotSpec.label}`);
   let score = 0;
@@ -197,21 +199,28 @@ export function scoreEntityForSlot(entityId, state, slotSpec, equipment = {}) {
   return score;
 }
 
-export function autoMapEquipment(equipment, hassStates = {}) {
+export function autoMapEquipment(equipment, hassStates = {}, options = {}) {
   const profile = profileForEquipment(equipment);
   const entries = Object.entries(hassStates || {});
+  const hass = options.hass ?? null;
   const suggestions = {};
   for (const s of profile.slots || []) {
-    suggestions[s.id] = entries.map(([entity_id, st]) => ({ entity_id, score: scoreEntityForSlot(entity_id, st, s, equipment), name: st?.attributes?.friendly_name || entity_id, unit: st?.attributes?.unit_of_measurement || "" }))
+    suggestions[s.id] = entries.map(([entity_id, st]) => ({
+      entity_id,
+      score: scoreEntityForSlot(entity_id, st, s, equipment, options),
+      name: formatEntityDisplayName(st, hass, entity_id),
+      unit: st?.attributes?.unit_of_measurement || "",
+    }))
       .filter((x) => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
   }
   for (const c of profile.controls || []) {
     suggestions[`control:${c.id}`] = entries.map(([entity_id, st]) => {
       const domain = entity_id.split(".")[0];
       let score = c.domains?.includes(domain) ? 50 : 0;
-      const t = normalizeText(`${entity_id} ${st?.attributes?.friendly_name || ""} ${equipment.name || ""}`);
+      const name = formatEntityDisplayName(st, hass, entity_id);
+      const t = normalizeText(`${entity_id} ${name} ${equipment.name || ""}`);
       for (const w of words(`${c.id} ${c.label}`)) if (t.includes(w)) score += 15;
-      return { entity_id, score, name: st?.attributes?.friendly_name || entity_id };
+      return { entity_id, score, name };
     }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
   }
   return { profile: profile.id, suggestions };
@@ -443,4 +452,4 @@ export function symbolCatalogStats() {
   };
 }
 
-export { entityExportPayload, normalizeEntityImport } from "./entity-bridge.mjs";
+export { entityExportPayload, formatEntityDisplayName, normalizeEntityImport } from "./entity-bridge.mjs";

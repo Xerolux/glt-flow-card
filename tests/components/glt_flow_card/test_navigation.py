@@ -15,7 +15,7 @@ from typing import Any
 
 import pytest
 from homeassistant.core import HomeAssistant
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from .panel_factory import RESTRICTED_EQUIPMENT, RESTRICTED_PROJECT_ID
 from .panel_seed import PROJECT_ID, declared_route, seed_operations_project

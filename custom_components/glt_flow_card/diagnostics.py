@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from collections import Counter
 from hashlib import sha256
+import json
 from pathlib import Path
 import re
 from typing import Any
@@ -23,7 +24,20 @@ from .const import (
 )
 from .project_migrations import CURRENT_PROJECT_SCHEMA_VERSION
 
-INTEGRATION_VERSION = "1.0.0"
+def _integration_version() -> str:
+    """Read the integration version from the bundled manifest."""
+    manifest_path = Path(__file__).with_name("manifest.json")
+    try:
+        data = json.loads(manifest_path.read_text(encoding="utf-8"))
+        version = data.get("version")
+        if isinstance(version, str) and version:
+            return version
+    except (OSError, ValueError):
+        pass
+    return "0.0.0"
+
+
+INTEGRATION_VERSION = _integration_version()
 _DIGEST_PREFIX = re.compile(r"^[0-9a-fA-F]{12}")
 _JOURNAL_STATES = {"PREPARED", "COMMITTED", "ABORTED"}
 _RECOVERY_RESULTS = {"verified_old_head", "verified_new_head"}

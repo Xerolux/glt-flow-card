@@ -1,8 +1,8 @@
 /**
  * Resolve the interpreter for cross-runtime parity gates.
  *
- * Home Assistant 2026.10 requires Python 3.14, so the lane prefers 3.14 and
- * still accepts 3.13 for checkouts pinned to the previous lane. Windows
+ * Home Assistant 2026.11+ (including 2026.12.2) requires Python >= 3.14.2, so
+ * the lane prefers 3.14 and still accepts 3.13 for legacy checkouts. Windows
  * developers use the `py` launcher, while CI containers and Linux checkouts
  * expose a versioned interpreter or a virtual environment. Every gate resolves
  * the interpreter through this module so the same command works on all

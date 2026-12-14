@@ -3,6 +3,7 @@ import { join, basename } from "node:path";
 import { marked } from "marked";
 
 const root = process.cwd();
+const pkgVersion = JSON.parse(readFileSync(join(root, "package.json"), "utf8")).version;
 const out = join(root, "_site");
 for (const dir of ["", "wiki", "editor", "vendor", "images", "examples"]) mkdirSync(join(out, dir), { recursive: true });
 
@@ -13,7 +14,7 @@ writeFileSync(join(out, "site.css"), siteCss);
 
 const rail = `<aside class="rail"><a class="rail-logo" href="/glt-flow-card/">G</a><nav class="rail-nav"><a class="active" href="/glt-flow-card/">⌂<span>Übersicht</span></a><a href="/glt-flow-card/editor/">✎<span>Designer</span></a><a href="#features">◫<span>Funktionen</span></a><a href="#analytics">⌁<span>Trends</span></a><a href="/glt-flow-card/wiki/Home.html">≡<span>Wiki</span></a></nav><div class="rail-foot"><a class="rail-logo" style="width:40px;height:40px;font-size:15px" href="https://github.com/Xerolux/glt-flow-card">GH</a></div></aside>`;
 const langSwitch = `<div class="mode-switch lang-switch" data-lang-switch><button data-lang-btn="de">DE</button><button data-lang-btn="en">EN</button></div>`;
-const topbar = `<header class="topbar"><a class="brand" href="/glt-flow-card/"><span class="brand-mark">G</span><span><strong>GLT Flow Card</strong><small>Professional GLT / BMS Engineering for Home Assistant</small></span></a><div class="top-actions"><div class="status-pill"><i></i> v1.1.0 · Online</div>${langSwitch}<div class="mode-switch"><button data-theme-btn="neo" class="active">Neo 2030</button><button data-theme-btn="clean">Clean</button><button data-theme-btn="classic">Classic SCADA</button></div></div></header>`;
+const topbar = `<header class="topbar"><a class="brand" href="/glt-flow-card/"><span class="brand-mark">G</span><span><strong>GLT Flow Card</strong><small>Professional GLT / BMS Engineering for Home Assistant</small></span></a><div class="top-actions"><div class="status-pill"><i></i> v${pkgVersion} · Online</div>${langSwitch}<div class="mode-switch"><button data-theme-btn="neo" class="active">Neo 2030</button><button data-theme-btn="clean">Clean</button><button data-theme-btn="classic">Classic SCADA</button></div></div></header>`;
 const nav = `${rail}<div class="main">${topbar}`;
 /* The English rail keeps the same geometry; only labels and the wiki entry
  * point move, so EN pages never dead-link into the German wiki. */

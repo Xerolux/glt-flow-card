@@ -9,7 +9,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const RESOLVER = path.join(ROOT, "tools/resolve-ha-lanes.mjs");
 const RUNNER = path.join(ROOT, "tools/test-ha-artifacts.mjs");
-const FLOOR = "2024.8.0";
+const FLOOR = "2026.11.0";
 
 async function loadResolver() {
   assert.equal(existsSync(RESOLVER), true, "resolve-ha-lanes.mjs must implement immutable lane resolution");
@@ -29,42 +29,40 @@ function response(body, { status = 200, headers = {} } = {}) {
 
 function registryFetch(fixtures = {}) {
   const digest = (character) => `sha256:${character.repeat(64)}`;
-  const versions = fixtures.versions ?? ["2024.8.0", "2024.8.1", "2024.9.0b1", "2026.8.3"];
+  const versions = fixtures.versions ?? ["2026.11.0", "2026.11.1", "2026.12.0b1", "2026.12.2"];
   return async (url, options = {}) => {
     const target = String(url);
     if (target === "https://pypi.org/pypi/homeassistant/json") {
       return response({
-        info: { version: fixtures.current ?? "2026.8.3" },
+        info: { version: fixtures.current ?? "2026.12.2" },
         releases: Object.fromEntries(versions.map((version, index) => [version, [{
-          upload_time_iso_8601: new Date(Date.UTC(2024 + index, 7, 7)).toISOString(),
+          upload_time_iso_8601: new Date(Date.UTC(2026, 10 + index, 7)).toISOString(),
           yanked: false,
         }]])),
       });
     }
     if (/pypi\.org\/pypi\/homeassistant\/[^/]+\/json$/u.test(target)) {
       const version = target.split("/").at(-2);
-      const upload = version === "2026.8.3" ? "2026-08-21T00:00:00Z" : "2024-08-07T00:00:00Z";
+      const upload = version === "2026.12.2" ? "2026-12-10T00:00:00Z" : "2026-11-04T00:00:00Z";
       return response({ info: { version }, urls: [{ upload_time_iso_8601: upload }] });
     }
-    if (target === "https://pypi.org/pypi/pytest-homeassistant-custom-component/json") {
+    if (target === "https://pypi.org/pypi/pytest-homeassistant/json") {
       return response({ releases: {
-        "0.13.151": [{ upload_time_iso_8601: "2024-08-07T00:00:00Z" }],
-        "0.13.152": [{ upload_time_iso_8601: "2024-08-08T00:00:00Z" }],
-        "0.13.153": [{ upload_time_iso_8601: "2024-08-09T00:00:00Z" }],
-        "0.13.357": [{ upload_time_iso_8601: "2026-08-22T00:00:00Z" }],
+        "2026.11.0": [{ upload_time_iso_8601: "2026-11-04T00:00:00Z" }],
+        "2026.11.1": [{ upload_time_iso_8601: "2026-11-12T00:00:00Z" }],
+        "2026.11.2": [{ upload_time_iso_8601: "2026-11-19T00:00:00Z" }],
+        "2026.12.2": [{ upload_time_iso_8601: "2026-12-10T00:00:00Z" }],
       } });
     }
-    if (target.endsWith("pytest-homeassistant-custom-component/0.13.151/json")) {
-      return response({ info: { requires_dist: ["homeassistant==2024.7.4"] } });
-    }
-    if (target.endsWith("pytest-homeassistant-custom-component/0.13.152/json")) {
-      return response({ info: { requires_dist: ["homeassistant==2024.8.0"] } });
-    }
-    if (target.endsWith("pytest-homeassistant-custom-component/0.13.153/json")) {
-      return response({ info: { requires_dist: ["homeassistant==2024.8.1"] } });
-    }
-    if (target.endsWith("pytest-homeassistant-custom-component/0.13.357/json")) {
-      return response({ info: { requires_dist: ["homeassistant==2026.8.3"] } });
+    for (const [harness, pinned] of [
+      ["2026.11.0", "2026.11.0"],
+      ["2026.11.1", "2026.11.1"],
+      ["2026.11.2", "2026.11.2"],
+      ["2026.12.2", "2026.12.2"],
+    ]) {
+      if (target.endsWith(`/pytest-homeassistant/${harness}/json`)) {
+        return response({ info: { requires_dist: [`homeassistant==${pinned}`] } });
+      }
     }
     if (target.startsWith("https://ghcr.io/token?")) return response({ token: "read-only-token" });
     if (target.includes("/manifests/")) {
@@ -89,17 +87,17 @@ function registryFetch(fixtures = {}) {
 
 test("stable official candidates start at the advertised floor and stay bounded", async () => {
   const { enumerateCandidates, parseHaVersion } = await loadResolver();
-  assert.deepEqual(parseHaVersion("2024.8.0"), { major: 2024, minor: 8, patch: 0, version: "2024.8.0" });
-  assert.equal(parseHaVersion("2026.9.0b4"), null);
+  assert.deepEqual(parseHaVersion("2026.11.0"), { major: 2026, minor: 11, patch: 0, version: "2026.11.0" });
+  assert.equal(parseHaVersion("2026.12.0b4"), null);
   assert.deepEqual(
     enumerateCandidates(
-      ["2026.8.3", "2024.9.0b1", "2024.8.2", "2024.8.1", "2024.8.0", "2024.7.4"],
+      ["2026.12.2", "2026.12.0b1", "2026.11.2", "2026.11.1", "2026.11.0", "2026.10.4"],
       FLOOR,
       2,
     ),
-    ["2024.8.0", "2024.8.1"],
+    ["2026.11.0", "2026.11.1"],
   );
-  assert.throws(() => enumerateCandidates(["2024.8.1"], FLOOR, 12), /advertised floor/u);
+  assert.throws(() => enumerateCandidates(["2026.11.1"], FLOOR, 12), /advertised floor/u);
   assert.throws(() => enumerateCandidates([FLOOR], FLOOR, 13), /at most 12/u);
 });
 
@@ -126,7 +124,7 @@ test("official GHCR evidence pins the runner architecture and immutable image di
 
 test("pytest harness version is discovered from exact official dependency metadata", async () => {
   const { resolveHarnessVersion } = await loadResolver();
-  assert.equal(await resolveHarnessVersion(FLOOR, { fetchImpl: registryFetch() }), "0.13.152");
+  assert.equal(await resolveHarnessVersion(FLOOR, { fetchImpl: registryFetch() }), "2026.11.0");
 });
 
 test("minimum resolution selects the first passing official lane and current independently", async () => {
@@ -134,7 +132,7 @@ test("minimum resolution selects the first passing official lane and current ind
   const attempts = [];
   const plan = await resolveLanePlan({
     architecture: "amd64",
-    fetchImpl: registryFetch({ versions: [FLOOR, "2024.8.1", "2026.8.3"] }),
+    fetchImpl: registryFetch({ versions: [FLOOR, "2026.11.1", "2026.12.2"] }),
     floor: FLOOR,
     maxCandidates: 12,
     probe: async (lane) => {
@@ -142,9 +140,9 @@ test("minimum resolution selects the first passing official lane and current ind
       return { passed: lane.tag !== FLOOR, reason: lane.tag === FLOOR ? "fixture failure" : null };
     },
   });
-  assert.deepEqual(attempts, [FLOOR, "2024.8.1"]);
-  assert.equal(plan.minimum.tag, "2024.8.1");
-  assert.equal(plan.current.tag, "2026.8.3");
+  assert.deepEqual(attempts, [FLOOR, "2026.11.1"]);
+  assert.equal(plan.minimum.tag, "2026.11.1");
+  assert.equal(plan.current.tag, "2026.12.2");
   assert.equal(plan.minimum_raised, true);
   assert.equal(plan.attempts[0].passed, false);
   assert.match(plan.minimum.digest, /^sha256:[a-f0-9]{64}$/u);
@@ -164,10 +162,10 @@ test("all owned minimum declarations contain one replaceable advertised floor", 
   ]);
   for (const relativePath of minimumDeclarationFiles) {
     const source = await readFile(path.join(ROOT, relativePath), "utf8");
-    const replaced = replaceMinimumVersion(source, FLOOR, "2024.8.1", relativePath);
+    const replaced = replaceMinimumVersion(source, FLOOR, "2026.11.1", relativePath);
     assert.notEqual(replaced, source, `${relativePath} must own the advertised HA floor`);
     assert.equal(replaced.includes(FLOOR), false, `${relativePath} retained the old floor`);
-    assert.equal(replaced.includes("2024.8.1"), true);
+    assert.equal(replaced.includes("2026.11.1"), true);
   }
 });
 

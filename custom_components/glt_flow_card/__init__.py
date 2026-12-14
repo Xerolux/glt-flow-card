@@ -3608,12 +3608,13 @@ async def async_setup(hass: HomeAssistant, config: dict[str, Any]) -> bool:
     return True
 
 
-async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
+async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Set up one Companion runtime, or raise a translated Config Entry error."""
     data = _component_data(hass)
     _register_commands_once(hass)
     await _serve_bundled_frontend_once(hass)
     if _runtime_for(hass, entry.entry_id) is not None:
-        return True
+        return
 
     pending = data["pending_options"].get(entry.entry_id)
     # `migrate_options` rather than `normalize_options`: an installation whose
@@ -3753,16 +3754,15 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     data["runtimes"][entry.entry_id] = runtime
     data["manager"] = manager
     entry.async_on_unload(entry.add_update_listener(_async_options_updated))
-    return True
 
 
-async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
+async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Release the runtime's listeners, tasks and stores, or raise on failure."""
     data = hass.data.get(DOMAIN)
     if not isinstance(data, dict):
-        return True
+        return
     runtimes = data.get("runtimes")
     runtime = runtimes.pop(entry.entry_id, None) if isinstance(runtimes, dict) else None
     data.pop("manager", None)
     if isinstance(runtime, CompanionRuntime):
         await runtime.async_close()
-    return True

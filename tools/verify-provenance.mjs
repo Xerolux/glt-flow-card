@@ -7,11 +7,11 @@ import { pathToFileURL } from "node:url";
 
 const DEFAULT_ALLOWLIST_URL = new URL("./provenance-allowlist.json", import.meta.url);
 const EXPECTED_IDENTITIES = new Map([
-  ["@playwright/test", { ecosystem: "npm", version: "1.62.1", owner: "microsoft", repository: "playwright", lifecycle_scripts: {} }],
-  ["@zip.js/zip.js", { ecosystem: "npm", version: "2.8.30", owner: "gildas-lormeau", repository: "zip.js", lifecycle_scripts: {} }],
+  ["@playwright/test", { ecosystem: "npm", version: "1.66.0", owner: "microsoft", repository: "playwright", lifecycle_scripts: {} }],
+  ["@zip.js/zip.js", { ecosystem: "npm", version: "2.27.0", owner: "gildas-lormeau", repository: "zip.js", lifecycle_scripts: {} }],
   ["ajv", { ecosystem: "npm", version: "8.20.0", owner: "ajv-validator", repository: "ajv", lifecycle_scripts: { prepublish: "npm run build" } }],
   ["jsonschema", { ecosystem: "pypi", version: "4.26.0", owner: "python-jsonschema", repository: "jsonschema", lifecycle_scripts: {} }],
-  ["pytest-homeassistant-custom-component", { ecosystem: "pypi", version: "0.13.316", owner: "MatthewFlamm", repository: "pytest-homeassistant-custom-component", lifecycle_scripts: {} }],
+  ["pytest-homeassistant", { ecosystem: "pypi", version: "2026.12.2", owner: "home-assistant", repository: "core", lifecycle_scripts: {} }],
 ]);
 const TOP_LEVEL_KEYS = ["packages", "policy_version"];
 const PACKAGE_KEYS = ["artifacts", "ecosystem", "hash_policy", "lifecycle_scripts", "name", "registry_url", "source", "version"];
