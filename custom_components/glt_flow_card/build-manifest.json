@@ -62,13 +62,13 @@
     },
     {
       "path": "custom_components/glt_flow_card/www/glt-flow-card.js",
-      "sha256": "53eb5bcdcb61d42aab20bc093fcb82c846b560e9b6185ec50ac3e58ce37f4f5e",
-      "size": 3222764
+      "sha256": "13d84b717e9ceab8181cc1c470cf63049b0ca0be2e41d2e640d141fe290cb0c3",
+      "size": 3312561
     },
     {
       "path": "dist/glt-flow-card.js",
-      "sha256": "53eb5bcdcb61d42aab20bc093fcb82c846b560e9b6185ec50ac3e58ce37f4f5e",
-      "size": 3222764
+      "sha256": "13d84b717e9ceab8181cc1c470cf63049b0ca0be2e41d2e640d141fe290cb0c3",
+      "size": 3312561
     },
     {
       "path": "dist/schemas/bundle-manifest.schema.json",
@@ -132,12 +132,12 @@
     },
     {
       "path": "docs/editor/app.js",
-      "sha256": "b2c156bfd356996320cda20ef48c5f451cbca98c9bc9039e7efe22d54e7999ad",
-      "size": 172919
+      "sha256": "fb59933cf009d922a16bff32469270d66f08b1188b734ff6f18179bd95bea4f5",
+      "size": 172924
     }
   ],
   "build": {
-    "commit": "04619da25041bb0a75aff3ed20c0978d6f6552d0",
+    "commit": "de95ce2dbbacbb0e5bbd75cf5627afa33b8fdbfe",
     "dirty": false
   },
   "format": "glt-flow-card-build-manifest",
@@ -159,18 +159,18 @@
   "sources": [
     {
       "path": "custom_components/glt_flow_card/manifest.json",
-      "sha256": "fcf8c6584cbe2ba30a3dc9799a1ac2b64e992134ea4ed4728ba748fa4b7184fb",
-      "size": 347
+      "sha256": "ece3eda6ff37f792b268fd7676804e0dd9d834cb218046b659cbead81c344228",
+      "size": 440
     },
     {
       "path": "package-lock.json",
-      "sha256": "c7352bd408a9261a942297ab5b42d73b50911e03bdde2605906d5e75ea9cd0df",
-      "size": 21085
+      "sha256": "0aa9d01b5d70dd97ae515c7c5c48c3815ed171e8ccded390b67a96fc002407c6",
+      "size": 20685
     },
     {
       "path": "package.json",
-      "sha256": "833bfd91eb0f86196b83bbd9a9837e01c2ab3b8d69989c5b6cc24453cda5d355",
-      "size": 5365
+      "sha256": "296663ffdb1ca02be997e323298208506f76d718cea8384229cb053f89ba88a4",
+      "size": 5360
     },
     {
       "path": "schemas/bundle-manifest.schema.json",
@@ -204,13 +204,13 @@
     },
     {
       "path": "src/generated-bases/editor-app.base.js",
-      "sha256": "925b33766865aec4e6a496ad1ba9430d8f49f7c5976183f9569f14495bfb29d0",
-      "size": 28733
+      "sha256": "0f930e81827c210e006f79ce71c968d8a79177554a14f79dddcb710e6a0babbb",
+      "size": 28738
     },
     {
       "path": "src/generated-bases/glt-flow-card.base.js",
-      "sha256": "f9761176e23e3b6fb010127430224660befeeb3c5cf9ee6bf5d3e7f21493f02d",
-      "size": 307111
+      "sha256": "8dce3ec927392cc5893ec800721fd036cea593942a3e42e437608a0c4edf9fcf",
+      "size": 307268
     },
     {
       "path": "src/v100/alarm-vocabulary.mjs",
@@ -254,8 +254,8 @@
     },
     {
       "path": "src/v100/core.mjs",
-      "sha256": "158fdac0756e732e1643df8a7738fa7e6a2551f305d08939f41bd1997b01eff0",
-      "size": 23763
+      "sha256": "9d68cd73dc94cae251531e15ba2bd73ded3986a7bf00e354d0101be6cf763eb8",
+      "size": 23965
     },
     {
       "path": "src/v100/designer-clipboard.mjs",
@@ -279,8 +279,8 @@
     },
     {
       "path": "src/v100/entity-bridge.mjs",
-      "sha256": "2ad1c3865dd7ae77d97fc8b42a10652fa389babb6a32e24957069ffa842eb975",
-      "size": 2517
+      "sha256": "5468d51923dd71a51d4bea00764cc6838c21cf9f323cdae16468732e388811f0",
+      "size": 3377
     },
     {
       "path": "src/v100/entity-mapping.mjs",
@@ -299,8 +299,8 @@
     },
     {
       "path": "src/v100/index.js",
-      "sha256": "90f216b46ff5a5a173eb978de3205b286a4f9cff48fc00212bcb34bf9a3b5c11",
-      "size": 81109
+      "sha256": "557fc9ee47703acaee10e2f6dca3ca905421ef9e96bfec506b3ca77d5f07d4df",
+      "size": 81228
     },
     {
       "path": "src/v100/interface-styles.mjs",
@@ -504,8 +504,8 @@
     },
     {
       "path": "tools/apply-v100.mjs",
-      "sha256": "60029da8712c4f2ca0fc340f4b95497599458d97e9a86a08185f2c0986d695d2",
-      "size": 351
+      "sha256": "58657de0c825f6cd45e5595554e11f2e3956f0c3746c0385dda69aa5af7128ec",
+      "size": 408
     },
     {
       "path": "tools/build.mjs",
@@ -520,7 +520,7 @@
   ],
   "tools": {
     "ajv": "8.20.0",
-    "esbuild": "0.25.12",
+    "esbuild": "0.28.2",
     "node": "22"
   },
   "validator": {
@@ -528,9 +528,9 @@
     "size": 1532613
   },
   "versions": {
-    "card": "1.2.0",
-    "companion": "1.2.0",
-    "package": "1.2.0",
+    "card": "1.3.0",
+    "companion": "1.3.0",
+    "package": "1.3.0",
     "project_schema": [
       0,
       1,

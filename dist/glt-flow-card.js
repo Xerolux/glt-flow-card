@@ -60,7 +60,7 @@ function gltText(key) {
 (() => {
   "use strict";
 
-  const VERSION = "1.2.0";
+  const VERSION = "1.3.0";
   const CARD_TYPE = "glt-flow-card";
   const SVG_NS = "http://www.w3.org/2000/svg";
 
@@ -1373,7 +1373,7 @@ function gltText(key) {
     .glt-header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 18px 10px; }
     .glt-heading { display:flex; align-items:center; gap:12px; min-width:0; }
     .glt-logo { width:42px; height:42px; border-radius:13px; background:linear-gradient(145deg, var(--glt-accent), color-mix(in srgb, var(--glt-accent) 55%, #0f172a)); color:#fff; display:grid; place-items:center; box-shadow:0 8px 18px color-mix(in srgb, var(--glt-accent) 25%, transparent); }
-    .glt-logo ha-icon { --mdc-icon-size:24px; }
+    .glt-logo ha-icon { --ha-icon-size:24px; --mdc-icon-size:24px; }
     .glt-heading h2 { margin:0; font-size:18px; line-height:1.2; color:var(--primary-text-color); }
     .glt-heading span { display:block; margin-top:3px; font-size:12px; color:var(--secondary-text-color); }
     .glt-status-block { display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end; }
@@ -1385,7 +1385,7 @@ function gltText(key) {
     .glt-kpi-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; padding:0 18px 12px; }
     .glt-kpi { display:flex; align-items:center; gap:10px; min-width:0; padding:10px 12px; border:1px solid var(--glt-border); border-radius:13px; background:var(--glt-panel); color:var(--primary-text-color); text-align:left; cursor:pointer; transition:.18s ease; }
     .glt-kpi:hover { transform:translateY(-1px); box-shadow:0 5px 16px rgba(15,23,42,.08); }
-    .glt-kpi ha-icon { color:var(--glt-accent); --mdc-icon-size:21px; }
+    .glt-kpi ha-icon { color:var(--glt-accent); --ha-icon-size:21px; --mdc-icon-size:21px; }
     .glt-kpi span { min-width:0; }
     .glt-kpi small { display:block; color:var(--secondary-text-color); font-size:10px; text-transform:uppercase; letter-spacing:.45px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
     .glt-kpi strong { display:block; margin-top:2px; font-size:15px; font-variant-numeric:tabular-nums; }
@@ -1398,9 +1398,9 @@ function gltText(key) {
     .glt-view-switch button, .glt-tool-btn { display:flex; align-items:center; gap:6px; padding:7px 10px; border-radius:9px; font-size:12px; font-weight:650; }
     .glt-view-switch button:hover, .glt-tool-btn:hover, .glt-icon-btn:hover { background:var(--glt-accent-soft); color:var(--glt-accent); }
     .glt-view-switch button.active, .glt-tool-btn.active { color:var(--glt-accent); background:var(--glt-accent-soft); border-color:color-mix(in srgb, var(--glt-accent) 25%, transparent); }
-    .glt-view-switch ha-icon, .glt-tool-btn ha-icon { --mdc-icon-size:17px; }
+    .glt-view-switch ha-icon, .glt-tool-btn ha-icon { --ha-icon-size:17px; --mdc-icon-size:17px; }
     .glt-icon-btn { width:34px; height:34px; display:grid; place-items:center; border-radius:9px; }
-    .glt-icon-btn ha-icon { --mdc-icon-size:19px; }
+    .glt-icon-btn ha-icon { --ha-icon-size:19px; --mdc-icon-size:19px; }
     .glt-icon-btn:disabled { opacity:.34; cursor:default; }
     .glt-menu { position:relative; margin-left:auto; }
     .glt-menu-panel { display:none; position:absolute; right:0; top:calc(100% + 6px); z-index:60; min-width:240px; background:var(--card-background-color); border:1px solid var(--glt-border); border-radius:12px; box-shadow:0 18px 50px #0007; padding:6px; }
@@ -1409,7 +1409,7 @@ function gltText(key) {
     .glt-menu-group + .glt-menu-group { border-top:1px solid var(--glt-border); margin-top:4px; padding-top:2px; }
     .glt-menu-item { display:flex; align-items:center; gap:8px; width:100%; text-align:left; padding:8px 10px; border:0; background:transparent; color:var(--primary-text-color); border-radius:8px; font-size:12px; font-weight:600; cursor:pointer; }
     .glt-menu-item:hover, .glt-menu-item.active { background:var(--glt-accent-soft); color:var(--glt-accent); }
-    .glt-menu-item ha-icon { --mdc-icon-size:17px; }
+    .glt-menu-item ha-icon { --ha-icon-size:17px; --mdc-icon-size:17px; }
     .glt-menu-panel .glt-style-switch { display:flex; gap:4px; padding:4px 10px 8px; flex-wrap:wrap; }
     .glt-viewport { position:relative; overflow:hidden; background:color-mix(in srgb, var(--card-background-color) 92%, #64748b 8%); touch-action:none; cursor:grab; }
     .glt-viewport-auto { height:calc(100dvh - 250px); min-height:340px; }
@@ -1431,7 +1431,7 @@ function gltText(key) {
     .glt-equipment:hover { border-color:color-mix(in srgb, var(--glt-accent) 42%, var(--glt-border)); }
     .glt-eq-head { display:flex; align-items:center; gap:10px; }
     .glt-eq-symbol { width:54px; height:54px; flex:0 0 54px; display:grid; place-items:center; border-radius:12px; background:var(--glt-accent-soft); color:var(--glt-accent); overflow:hidden; }
-    .glt-eq-icon { --mdc-icon-size:24px; }
+    .glt-eq-icon { --ha-icon-size:24px; --mdc-icon-size:24px; }
     .glt-eq-image { width:100%; height:100%; object-fit:contain; }
     .glt-eq-title { min-width:0; flex:1; }
     .glt-eq-title strong { display:block; font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
@@ -1454,7 +1454,7 @@ function gltText(key) {
     .glt-datapoint { display:flex; align-items:center; gap:7px; min-width:102px; padding:7px 9px; border-radius:11px; text-align:left; }
     .glt-datapoint:hover, .glt-datapoint.is-selected { border-color:color-mix(in srgb, var(--glt-accent) 50%, transparent); background:color-mix(in srgb,var(--card-background-color,#fff) 87%,var(--glt-accent) 13%); }
     .glt-dp-icon { width:26px; height:26px; flex:0 0 26px; display:grid; place-items:center; border-radius:8px; color:var(--glt-accent); background:var(--glt-accent-soft); }
-    .glt-dp-icon ha-icon { --mdc-icon-size:17px; }
+    .glt-dp-icon ha-icon { --ha-icon-size:17px; --mdc-icon-size:17px; }
     .glt-dp-text { min-width:0; }
     .glt-dp-text small { display:block; max-width:95px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--secondary-text-color); font-size:9px; }
     .glt-dp-text strong { display:block; margin-top:1px; font-size:12px; font-variant-numeric:tabular-nums; white-space:nowrap; }
@@ -1595,7 +1595,7 @@ function gltText(key) {
     _ef(l,v,p,domains=[]){return`<div class="f"><label>${esc(l)}</label><ha-entity-picker data-ep data-e="${p}" data-v="${esc(v||'')}" data-domains="${esc(domains.join(','))}"></ha-entity-picker></div>`}
     _equipmentDomains(o){let t=o?.type||'';if(['fan','ahu'].includes(t))return['fan','switch','binary_sensor','sensor'];if(['room','heating_circuit','radiator','underfloor','fancoil'].includes(t))return['climate','sensor','switch','binary_sensor'];if(['valve','damper'].includes(t))return['valve','cover','switch','binary_sensor','sensor'];if(['pump'].includes(t))return['switch','binary_sensor','sensor','number'];return['switch','binary_sensor','sensor','climate','water_heater','fan','valve','number']}
     _insp(){let v=this._view(),o=this._obj(),m=this._config.appearance?.mode||'neo2030',base=`<div class="sec"><div class="st">Ansicht <span class="chip">${esc(v.kind||'schematic')}</span></div>${this._f('Name',v.name,'@v.name')}${this._s('Typ',v.kind||'schematic','@v.kind',[['schematic','Anlagenschema'],['image','Anlagenbild']])}${this._f('Hintergrundbild (optional)',v.background||'','@v.background')}</div><div class="sec"><div class="st">Optik <span class="chip">${esc(m)}</span></div>${this._s('Design',m,'@c.appearance.mode',[['neo2030',gltText("symbols.style_neo2030")],['clean',gltText("legacy.style_clean_light")],['classic_scada',gltText("symbols.style_classic_scada")]])}</div>`;if(!o)return base+`<div class="sec"><div class="st">Karte <span class="chip">Global</span></div>${this._f('Titel',this._config.title,'@c.title')}<div class="g2">${this._f('Breite',this._config.canvas.width,'@a.width','number')}${this._f(gltText("legacy.height"),this._config.canvas.height,'@a.height','number')}</div></div><div class="help">Bauteile, Leitungen und Datenpunkte links auf die Zeichenfläche ziehen. Entitäten werden direkt aus Home Assistant über den nativen Entity-Picker ausgewählt.</div>`;let p=this._pos(o),body='';if(this._sel.k==='equipment'){o.fields=o.fields||[];while(o.fields.length<2)o.fields.push({label:'',entity:''});body=this._f('Name',o.name,'name')+this._s('Symbol',o.symbol||symbolById(null,o.type).id,'symbol',SYMBOL_LIBRARY.map(x=>[x.id,`${x.category} · ${symbolLabel(x,cardLanguage(this._hass))}`]))+this._s('Typ',o.type,'type',[...new Set(SYMBOL_LIBRARY.map(x=>x.type))].map(x=>[x,x.replaceAll('_',' ')]))+this._ef(gltText("legacy.main_entity"),entityField(o.entity)?.entity||o.entity||'','entity',this._equipmentDomains(o))+this._ef(gltText("legacy.state_entity"),entityField(o.state_entity)?.entity||o.state_entity||'','state_entity',['binary_sensor','switch','sensor'])+this._f(gltText("legacy.custom_image_optional"),o.image||'','image')+`<div class="g2">${this._f('X',p.x,'x','number')}${this._f('Y',p.y,'y','number')}${this._f('Breite',p.width||o.width,'width','number')}${this._f(gltText("legacy.height"),p.height||o.height,'height','number')}</div>`+this._f(gltText("legacy.value1_label"),o.fields[0].label,'fields.0.label')+this._ef(gltText("legacy.value1_entity"),entityField(o.fields[0].entity)?.entity||o.fields[0].entity||'','fields.0.entity',['sensor','number','climate','water_heater'])+this._f(gltText("legacy.value2_label"),o.fields[1].label,'fields.1.label')+this._ef(gltText("legacy.value2_entity"),entityField(o.fields[1].entity)?.entity||o.fields[1].entity||'','fields.1.entity',['sensor','number','climate','water_heater'])}else if(this._sel.k==='datapoint')body=this._f('Label',o.label,'label')+this._ef(gltText("legacy.entity"),entityField(o.entity)?.entity||o.entity||'','entity',['sensor','binary_sensor','number','climate','water_heater'])+`<div class="g2">${this._f(gltText("legacy.x_in_view"),p.x,'x','number')}${this._f(gltText("legacy.y_in_view"),p.y,'y','number')}</div><div class="help">Der Datenpunkt kann im Schema und im Anlagenfoto separat positioniert werden.</div>`;else if(this._sel.k==='path')body=this._s('Medium',o.medium||'neutral','medium',Object.entries(MEDIUMS).map(([k,x])=>[k,mediumLabel(x,cardLanguage(this._hass))]))+this._ef('Aktiv / Fluss',entityField(o.flow)?.entity||o.flow||'','flow',['binary_sensor','switch','fan','sensor','number','valve'])+this._ef('Temperatur / Wert',entityField(o.temperature)?.entity||o.temperature||'','temperature',['sensor','number','climate'])+`<div class="g2">${this._f('Breite',o.width||8,'width','number')}${this._f('Geschwindigkeit',o.speed||1.3,'speed','number')}</div><div class="acts"><button class="act" data-act="addpoint">Punkt hinzufügen</button></div>`;else body=this._f('KPI Name',o.name,'name')+this._ef(gltText("legacy.entity"),entityField(o.entity)?.entity||o.entity||'','entity',['sensor','binary_sensor','number']);return base+`<div class="sec"><div class="st">${this._sel.k} <span class="chip">${o.id}</span></div>${body}</div><div class="acts"><button class="act" data-act="dup">Duplizieren</button><button class="act" data-act="del">Löschen</button></div>`}
-    _render(){if(!this.shadowRoot)return;let v=this._view(),mode=this._config.appearance?.mode||'neo2030',entityCount=Object.keys(this._hass?.states||{}).length;this.shadowRoot.innerHTML=`<style>${EDITOR_STYLES}</style><div class="de"><div class="dt"><div class="brand"><i><ha-icon icon="mdi:vector-square-edit"></ha-icon></i><span><b>GLT Flow Card Designer</b><small>Neo 2030 · Drag & Drop · ${esc(v?.name||'Anlage')}</small></span></div><div class="tools"><div class="seg"><button data-style="neo2030" class="${mode==='neo2030'?'on':''}">Neo 2030</button><button data-style="clean" class="${mode==='clean'?'on':''}">Clean</button><button data-style="classic_scada" class="${mode==='classic_scada'?'on':''}">Classic SCADA</button></div><button class="tb" data-act="undo" ${this._undoS.length?'':'disabled'}>↶ Undo</button><button class="tb" data-act="redo" ${this._redoS.length?'':'disabled'}>↷ Redo</button><button class="tb ${this._snap?'on':''}" data-act="snap">Snap</button><button class="tb ${this._grid?'on':''}" data-act="grid">Raster</button><button class="tb ${this._preview?'on':''}" data-act="preview">Vorschau</button><button class="tb ${this._yamlOpen?'on':''}" data-act="yaml">YAML</button></div></div><div class="work"><aside class="left"><div class="ph">Bausteine <span class="chip">${SYMBOL_LIBRARY.length}+ Symbole</span></div><div class="search"><input data-search placeholder=gltText("legacy.search_component") value="${esc(this._search)}"></div><div class="pal">${this._palette()}</div></aside><main class="center"><div class="vb"><div class="views">${this._config.views.map(x=>`<button class="tab ${x.id===this._viewId?'on':''}" data-view="${x.id}">${esc(x.name||x.id)}</button>`).join('')}<button class="mini" data-act="addview">＋</button></div><div class="tools"><span class="entity-stat">${entityCount?`${entityCount} HA-Entities verfügbar`:gltText("legacy.loading_entities")}</span><button class="mini" data-act="zout">−</button><button class="mini" data-act="fit">Fit</button><button class="mini" data-act="zin">＋</button></div></div><div class="stage" data-stage>${this._canvas()}</div></main><aside class="right"><div class="ph">Eigenschaften <span class="chip">${this._sel?this._sel.k:'Ansicht'}</span></div><div class="insp">${this._insp()}</div></aside></div>${this._yamlOpen?`<div class="drawer"><div class="drawer-head"><b>Lovelace YAML</b><div class="tools"><span class="notice">Direkt in eine manuelle Dashboard-Karte kopierbar</span><button class="act" data-act="copyyaml">${this._copied?'Kopiert ✓':'YAML kopieren'}</button><button class="act" data-act="downloadyaml">${gltText("legacy.download_yaml")}</button></div></div><pre class="yaml">${esc(configToYaml(this._config))}</pre></div>`:''}<div class="bottom"><span>Änderungen werden direkt in die Kartenkonfiguration übernommen · Entity-Auswahl aus Home Assistant · <a href="https://github.com/sponsors/Xerolux" target="_blank" rel="noopener" style="color:inherit">♥ ${gltText("legacy.sponsor")}</a></span><span>${Math.round(this._zoom*100)} %</span></div></div>`;this._bind();requestAnimationFrame(()=>{this._wireEntityPickers();this._live();this._wirePreview()})}
+    _render(){if(!this.shadowRoot)return;let v=this._view(),mode=this._config.appearance?.mode||'neo2030',entityCount=Object.keys(this._hass?.states||{}).length;this.shadowRoot.innerHTML=`<style>${EDITOR_STYLES}</style><div class="de"><div class="dt"><div class="brand"><i><ha-icon icon="mdi:vector-square-edit"></ha-icon></i><span><b>GLT Flow Card Designer</b><small>Neo 2030 · Drag & Drop · ${esc(v?.name||'Anlage')}</small></span></div><div class="tools"><div class="seg"><button data-style="neo2030" class="${mode==='neo2030'?'on':''}">Neo 2030</button><button data-style="clean" class="${mode==='clean'?'on':''}">Clean</button><button data-style="classic_scada" class="${mode==='classic_scada'?'on':''}">Classic SCADA</button></div><button class="tb" data-act="undo" ${this._undoS.length?'':'disabled'}>↶ Undo</button><button class="tb" data-act="redo" ${this._redoS.length?'':'disabled'}>↷ Redo</button><button class="tb ${this._snap?'on':''}" data-act="snap">Snap</button><button class="tb ${this._grid?'on':''}" data-act="grid">Raster</button><button class="tb ${this._preview?'on':''}" data-act="preview">Vorschau</button><button class="tb ${this._yamlOpen?'on':''}" data-act="yaml">YAML</button></div></div><div class="work"><aside class="left"><div class="ph">Bausteine <span class="chip">${SYMBOL_LIBRARY.length}+ Symbole</span></div><div class="search"><input data-search placeholder="${esc(gltText("legacy.search_component"))}" value="${esc(this._search)}"></div><div class="pal">${this._palette()}</div></aside><main class="center"><div class="vb"><div class="views">${this._config.views.map(x=>`<button class="tab ${x.id===this._viewId?'on':''}" data-view="${x.id}">${esc(x.name||x.id)}</button>`).join('')}<button class="mini" data-act="addview">＋</button></div><div class="tools"><span class="entity-stat">${entityCount?`${entityCount} HA-Entities verfügbar`:gltText("legacy.loading_entities")}</span><button class="mini" data-act="zout">−</button><button class="mini" data-act="fit">Fit</button><button class="mini" data-act="zin">＋</button></div></div><div class="stage" data-stage>${this._canvas()}</div></main><aside class="right"><div class="ph">Eigenschaften <span class="chip">${this._sel?this._sel.k:'Ansicht'}</span></div><div class="insp">${this._insp()}</div></aside></div>${this._yamlOpen?`<div class="drawer"><div class="drawer-head"><b>Lovelace YAML</b><div class="tools"><span class="notice">Direkt in eine manuelle Dashboard-Karte kopierbar</span><button class="act" data-act="copyyaml">${this._copied?'Kopiert ✓':'YAML kopieren'}</button><button class="act" data-act="downloadyaml">${gltText("legacy.download_yaml")}</button></div></div><pre class="yaml">${esc(configToYaml(this._config))}</pre></div>`:''}<div class="bottom"><span>Änderungen werden direkt in die Kartenkonfiguration übernommen · Entity-Auswahl aus Home Assistant · <a href="https://github.com/sponsors/Xerolux" target="_blank" rel="noopener" style="color:inherit">♥ ${gltText("legacy.sponsor")}</a></span><span>${Math.round(this._zoom*100)} %</span></div></div>`;this._bind();requestAnimationFrame(()=>{this._wireEntityPickers();this._live();this._wirePreview()})}
     _wirePreview(){let p=this.shadowRoot?.querySelector('[data-preview]');if(p){p.hass=this._hass;p.setConfig?.(deepClone(this._config))}}
     _wireEntityPickers(){this.shadowRoot?.querySelectorAll('[data-ep]').forEach(p=>{p.hass=this._hass;p.value=p.dataset.v||'';p.allowCustomEntity=true;let d=(p.dataset.domains||'').split(',').filter(Boolean);if(d.length)p.includeDomains=d;if(!p.dataset.bound){p.dataset.bound='1';p.addEventListener('value-changed',e=>{let value=e.detail?.value??'';this._entityEdit(p.dataset.e,value)})}})}
     _entityEdit(path,value){this._remember();if(path.startsWith('@'))return;let o=this._obj();if(!o)return;this._set(o,path,value);this._emit();this._render()}
@@ -5914,8 +5914,20 @@ function gltText(key) {
   var __getOwnPropNames = Object.getOwnPropertyNames;
   var __getProtoOf = Object.getPrototypeOf;
   var __hasOwnProp = Object.prototype.hasOwnProperty;
+  var __esm = (fn, res, err) => function __init() {
+    if (err) throw err[0];
+    try {
+      return fn && (res = (0, fn[__getOwnPropNames(fn)[0]])(fn = 0)), res;
+    } catch (e2) {
+      throw err = [e2], e2;
+    }
+  };
   var __commonJS = (cb, mod) => function __require() {
-    return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
+    try {
+      return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
+    } catch (e2) {
+      throw mod = 0, e2;
+    }
   };
   var __export = (target, all) => {
     for (var name in all)
@@ -5964,6 +5976,4640 @@ function gltText(key) {
     }
   });
 
+  // node_modules/@zip.js/zip.js/lib/core/constants.js
+  var MAX_32_BITS, MAX_16_BITS, MAX_8_BITS, COMPRESSION_METHOD_DEFLATE, COMPRESSION_METHOD_DEFLATE_64, COMPRESSION_METHOD_STORE, COMPRESSION_METHOD_AES, LOCAL_FILE_HEADER_SIGNATURE, SPLIT_ZIP_FILE_SIGNATURE, TEMPORARY_SPLIT_ZIP_FILE_SIGNATURE, DATA_DESCRIPTOR_RECORD_SIGNATURE, ARCHIVE_EXTRA_DATA_SIGNATURE, DIGITAL_SIGNATURE_RECORD_SIGNATURE, CENTRAL_FILE_HEADER_SIGNATURE, END_OF_CENTRAL_DIR_SIGNATURE, ZIP64_END_OF_CENTRAL_DIR_SIGNATURE, ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE, CENTRAL_FILE_HEADER_LENGTH, END_OF_CENTRAL_DIR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH, DATA_DESCRIPTOR_RECORD_LENGTH, DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH, DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH, SPLIT_ZIP_FILE_SIGNATURE_LENGTH, EXTRAFIELD_TYPE_ZIP64, EXTRAFIELD_TYPE_AES, EXTRAFIELD_TYPE_NTFS, EXTRAFIELD_TYPE_NTFS_TAG1, EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP, EXTRAFIELD_TYPE_UNICODE_PATH, EXTRAFIELD_TYPE_UNICODE_COMMENT, EXTRAFIELD_TYPE_USDZ, EXTRAFIELD_TYPE_INFOZIP, EXTRAFIELD_TYPE_UNIX, EXTRAFIELD_TYPE_UNIX_TYPE1, EXTRAFIELD_TYPE_PKWARE_UNIX, BITFLAG_ENCRYPTED, BITFLAG_LEVEL, BITFLAG_LEVEL_MAX_MASK, BITFLAG_LEVEL_FAST_MASK, BITFLAG_LEVEL_SUPER_FAST_MASK, BITFLAG_DATA_DESCRIPTOR, BITFLAG_COMPRESSED_PATCHED_DATA, BITFLAG_STRONG_ENCRYPTION, BITFLAG_LANG_ENCODING_FLAG, BITFLAG_MASKED_LOCAL_HEADERS, FILE_ATTR_MSDOS_DIR_MASK, FILE_ATTR_MSDOS_READONLY_MASK, FILE_ATTR_MSDOS_HIDDEN_MASK, FILE_ATTR_MSDOS_SYSTEM_MASK, FILE_ATTR_MSDOS_ARCHIVE_MASK, FILE_ATTR_UNIX_TYPE_MASK, FILE_ATTR_UNIX_TYPE_DIR, FILE_ATTR_UNIX_TYPE_SYMLINK, FILE_ATTR_UNIX_TYPE_FILE, FILE_ATTR_UNIX_EXECUTABLE_MASK, FILE_ATTR_UNIX_DEFAULT_MASK, FILE_ATTR_UNIX_SETUID_MASK, FILE_ATTR_UNIX_SETGID_MASK, FILE_ATTR_UNIX_STICKY_MASK, VERSION_STORE, VERSION_DEFLATE, VERSION_ZIP64, VERSION_AES, VERSION_MADE_BY_MSDOS, VERSION_MADE_BY_UNIX, DIRECTORY_SIGNATURE, HEADER_SIZE, HEADER_OFFSET_VERSION, HEADER_OFFSET_SIGNATURE, HEADER_OFFSET_COMPRESSED_SIZE, HEADER_OFFSET_UNCOMPRESSED_SIZE, HEADER_OFFSET_FILENAME_LENGTH, HEADER_OFFSET_EXTRAFIELD_LENGTH, LOCAL_HEADER_COMMON_OFFSET, MAX_DATE, MIN_DATE, UNDEFINED_VALUE, INFINITY_VALUE, ERR_LOCAL_FILE_HEADER_NOT_FOUND, ERR_OVERLAPPING_ENTRY, ERR_EXTRAFIELD_ZIP64_NOT_FOUND, ERR_UNSUPPORTED_ENCRYPTION, UNDEFINED_TYPE, FUNCTION_TYPE, OBJECT_TYPE, STRING_TYPE, NUMBER_TYPE, BOOLEAN_TYPE, EMPTY_UINT8_ARRAY, SYMBOL_ASYNC_DISPOSE, GET_LOCAL_METADATA, PARENT_DIRECTORY_REGEXP, DRIVE_LETTER_REGEXP;
+  var init_constants = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/constants.js"() {
+      MAX_32_BITS = 4294967295;
+      MAX_16_BITS = 65535;
+      MAX_8_BITS = 255;
+      COMPRESSION_METHOD_DEFLATE = 8;
+      COMPRESSION_METHOD_DEFLATE_64 = 9;
+      COMPRESSION_METHOD_STORE = 0;
+      COMPRESSION_METHOD_AES = 99;
+      LOCAL_FILE_HEADER_SIGNATURE = 67324752;
+      SPLIT_ZIP_FILE_SIGNATURE = 134695760;
+      TEMPORARY_SPLIT_ZIP_FILE_SIGNATURE = 808471376;
+      DATA_DESCRIPTOR_RECORD_SIGNATURE = SPLIT_ZIP_FILE_SIGNATURE;
+      ARCHIVE_EXTRA_DATA_SIGNATURE = 134630224;
+      DIGITAL_SIGNATURE_RECORD_SIGNATURE = 84233040;
+      CENTRAL_FILE_HEADER_SIGNATURE = 33639248;
+      END_OF_CENTRAL_DIR_SIGNATURE = 101010256;
+      ZIP64_END_OF_CENTRAL_DIR_SIGNATURE = 101075792;
+      ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE = 117853008;
+      CENTRAL_FILE_HEADER_LENGTH = 46;
+      END_OF_CENTRAL_DIR_LENGTH = 22;
+      ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH = 20;
+      ZIP64_END_OF_CENTRAL_DIR_LENGTH = 56;
+      ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH = END_OF_CENTRAL_DIR_LENGTH + ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH + ZIP64_END_OF_CENTRAL_DIR_LENGTH;
+      DATA_DESCRIPTOR_RECORD_LENGTH = 12;
+      DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH = 20;
+      DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH = 4;
+      SPLIT_ZIP_FILE_SIGNATURE_LENGTH = 4;
+      EXTRAFIELD_TYPE_ZIP64 = 1;
+      EXTRAFIELD_TYPE_AES = 39169;
+      EXTRAFIELD_TYPE_NTFS = 10;
+      EXTRAFIELD_TYPE_NTFS_TAG1 = 1;
+      EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP = 21589;
+      EXTRAFIELD_TYPE_UNICODE_PATH = 28789;
+      EXTRAFIELD_TYPE_UNICODE_COMMENT = 25461;
+      EXTRAFIELD_TYPE_USDZ = 6534;
+      EXTRAFIELD_TYPE_INFOZIP = 30837;
+      EXTRAFIELD_TYPE_UNIX = 30805;
+      EXTRAFIELD_TYPE_UNIX_TYPE1 = 22613;
+      EXTRAFIELD_TYPE_PKWARE_UNIX = 13;
+      BITFLAG_ENCRYPTED = 1;
+      BITFLAG_LEVEL = 6;
+      BITFLAG_LEVEL_MAX_MASK = 2;
+      BITFLAG_LEVEL_FAST_MASK = 4;
+      BITFLAG_LEVEL_SUPER_FAST_MASK = 6;
+      BITFLAG_DATA_DESCRIPTOR = 8;
+      BITFLAG_COMPRESSED_PATCHED_DATA = 32;
+      BITFLAG_STRONG_ENCRYPTION = 64;
+      BITFLAG_LANG_ENCODING_FLAG = 2048;
+      BITFLAG_MASKED_LOCAL_HEADERS = 8192;
+      FILE_ATTR_MSDOS_DIR_MASK = 16;
+      FILE_ATTR_MSDOS_READONLY_MASK = 1;
+      FILE_ATTR_MSDOS_HIDDEN_MASK = 2;
+      FILE_ATTR_MSDOS_SYSTEM_MASK = 4;
+      FILE_ATTR_MSDOS_ARCHIVE_MASK = 32;
+      FILE_ATTR_UNIX_TYPE_MASK = 61440;
+      FILE_ATTR_UNIX_TYPE_DIR = 16384;
+      FILE_ATTR_UNIX_TYPE_SYMLINK = 40960;
+      FILE_ATTR_UNIX_TYPE_FILE = 32768;
+      FILE_ATTR_UNIX_EXECUTABLE_MASK = 73;
+      FILE_ATTR_UNIX_DEFAULT_MASK = 420;
+      FILE_ATTR_UNIX_SETUID_MASK = 2048;
+      FILE_ATTR_UNIX_SETGID_MASK = 1024;
+      FILE_ATTR_UNIX_STICKY_MASK = 512;
+      VERSION_STORE = 10;
+      VERSION_DEFLATE = 20;
+      VERSION_ZIP64 = 45;
+      VERSION_AES = 51;
+      VERSION_MADE_BY_MSDOS = 20;
+      VERSION_MADE_BY_UNIX = 768;
+      DIRECTORY_SIGNATURE = "/";
+      HEADER_SIZE = 30;
+      HEADER_OFFSET_VERSION = 0;
+      HEADER_OFFSET_SIGNATURE = 10;
+      HEADER_OFFSET_COMPRESSED_SIZE = 14;
+      HEADER_OFFSET_UNCOMPRESSED_SIZE = 18;
+      HEADER_OFFSET_FILENAME_LENGTH = 22;
+      HEADER_OFFSET_EXTRAFIELD_LENGTH = 24;
+      LOCAL_HEADER_COMMON_OFFSET = 4;
+      MAX_DATE = new Date(2107, 11, 31, 23, 59, 58);
+      MIN_DATE = new Date(1980, 0, 1);
+      UNDEFINED_VALUE = void 0;
+      INFINITY_VALUE = Infinity;
+      ERR_LOCAL_FILE_HEADER_NOT_FOUND = "Local file header not found";
+      ERR_OVERLAPPING_ENTRY = "Overlapping entry found";
+      ERR_EXTRAFIELD_ZIP64_NOT_FOUND = "Zip64 extra field not found";
+      ERR_UNSUPPORTED_ENCRYPTION = "Encryption method not supported";
+      UNDEFINED_TYPE = "undefined";
+      FUNCTION_TYPE = "function";
+      OBJECT_TYPE = "object";
+      STRING_TYPE = "string";
+      NUMBER_TYPE = "number";
+      BOOLEAN_TYPE = "boolean";
+      EMPTY_UINT8_ARRAY = new Uint8Array();
+      SYMBOL_ASYNC_DISPOSE = Symbol.asyncDispose || /* @__PURE__ */ Symbol();
+      GET_LOCAL_METADATA = /* @__PURE__ */ Symbol();
+      PARENT_DIRECTORY_REGEXP = /(^|[\\/])\.\.([\\/]|$)/;
+      DRIVE_LETTER_REGEXP = /^[a-zA-Z]:/;
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/options.js
+  function checkFunctionOption(value) {
+    if (value && typeof value != FUNCTION_TYPE) {
+      throw new Error(ERR_INVALID_FUNCTION_OPTION);
+    }
+    return value;
+  }
+  function checkReaderOptionsObject(readerOptions) {
+    if (readerOptions && (typeof readerOptions != OBJECT_TYPE || Array.isArray(readerOptions))) {
+      throw new Error(ERR_INVALID_READER_OPTIONS);
+    }
+    return readerOptions;
+  }
+  function checkSignalOption(signal) {
+    if (signal && (typeof signal.addEventListener != FUNCTION_TYPE || typeof signal.aborted != BOOLEAN_TYPE || !signal.aborted && typeof signal.removeEventListener != FUNCTION_TYPE)) {
+      throw new Error(ERR_INVALID_SIGNAL);
+    }
+    return signal || UNDEFINED_VALUE;
+  }
+  function throwIfAborted(signal) {
+    if (signal && signal.aborted) {
+      throw signal.reason === UNDEFINED_VALUE ? new DOMException(ERR_ABORTED, ABORT_ERROR_NAME) : signal.reason;
+    }
+  }
+  function checkPasswordOption(password, rawPassword) {
+    if (password && typeof password != STRING_TYPE || rawPassword && !(rawPassword instanceof Uint8Array)) {
+      throw new Error(ERR_INVALID_PASSWORD_TYPE);
+    }
+  }
+  function checkPassThroughOption(passThrough) {
+    if (passThrough !== UNDEFINED_VALUE && typeof passThrough != BOOLEAN_TYPE && passThrough !== PASS_THROUGH_COMPRESSED) {
+      throw new Error(ERR_INVALID_PASS_THROUGH_VALUE);
+    }
+    return passThrough;
+  }
+  function checkInteger(value, maxValue, errorMessage) {
+    if (!Number.isInteger(value) || value < 0 || value > maxValue) {
+      throw new Error(errorMessage);
+    }
+  }
+  function checkIntegerOption(value, maxValue, errorMessage) {
+    if (value !== UNDEFINED_VALUE) {
+      checkInteger(value, maxValue, errorMessage);
+    }
+  }
+  function toNumber(value) {
+    return typeof value == STRING_TYPE && value.trim() ? Number(value) : value;
+  }
+  var OPTION_FILENAME_ENCODING, OPTION_COMMENT_ENCODING, OPTION_DECODE_TEXT, OPTION_EXTRACT_PREPENDED_DATA, OPTION_EXTRACT_APPENDED_DATA, OPTION_PASSWORD, OPTION_RAW_PASSWORD, OPTION_PASS_THROUGH, OPTION_SIGNAL, OPTION_CHECK_PASSWORD_ONLY, OPTION_CHECK_OVERLAPPING_ENTRY_ONLY, OPTION_CHECK_OVERLAPPING_ENTRY, OPTION_CHECK_AMBIGUITY, OPTION_CHECK_LOCAL_DIRECTORY, OPTION_CHECK_LOCAL_FILENAME, OPTION_CHECK_SIGNATURE, OPTION_CHECK_CRC32, OPTION_CHECK_AUTHENTICATION_CODE, OPTION_USE_WEB_WORKERS, OPTION_USE_COMPRESSION_STREAM, OPTION_PREVENT_CLOSE, OPTION_ENCRYPTION_STRENGTH, OPTION_EXTENDED_TIMESTAMP, OPTION_NTFS_TIMESTAMP, OPTION_KEEP_ORDER, OPTION_LEVEL, OPTION_BUFFERED_WRITE, OPTION_CREATE_TEMP_STREAM, OPTION_DATA_DESCRIPTOR_SIGNATURE, OPTION_USE_UNICODE_FILE_NAMES, OPTION_DATA_DESCRIPTOR, OPTION_SUPPORT_ZIP64_SPLIT_FILE, OPTION_ENCODE_TEXT, OPTION_OFFSET, OPTION_USDZ, OPTION_UNIX_EXTRA_FIELD_TYPE, OPTION_LOCAL_EXTRA_FIELD, OPTION_CENTRAL_EXTRA_FIELD, OPTION_STRICTNESS, OPTION_FILENAME_VALIDATION, OPTION_NORMALIZE_FILENAME, OPTION_MAX_APPENDED_DATA_SIZE, OPTION_DECRYPT_CENTRAL_DIRECTORY, OPTION_SIGN_CENTRAL_DIRECTORY, OPTION_ENTRY, TEXT_TYPE_FILENAME, TEXT_TYPE_COMMENT, STRICTNESS_STRICT, STRICTNESS_BALANCED, STRICTNESS_TOLERANT, PASS_THROUGH_COMPRESSED, ERR_INVALID_FUNCTION_OPTION, ERR_INVALID_SIGNAL, ERR_INVALID_PASSWORD_TYPE, ERR_INVALID_PASS_THROUGH_VALUE, ERR_INVALID_READER_OPTIONS, ERR_ABORTED, ABORT_ERROR_NAME;
+  var init_options = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/options.js"() {
+      init_constants();
+      OPTION_FILENAME_ENCODING = "filenameEncoding";
+      OPTION_COMMENT_ENCODING = "commentEncoding";
+      OPTION_DECODE_TEXT = "decodeText";
+      OPTION_EXTRACT_PREPENDED_DATA = "extractPrependedData";
+      OPTION_EXTRACT_APPENDED_DATA = "extractAppendedData";
+      OPTION_PASSWORD = "password";
+      OPTION_RAW_PASSWORD = "rawPassword";
+      OPTION_PASS_THROUGH = "passThrough";
+      OPTION_SIGNAL = "signal";
+      OPTION_CHECK_PASSWORD_ONLY = "checkPasswordOnly";
+      OPTION_CHECK_OVERLAPPING_ENTRY_ONLY = "checkOverlappingEntryOnly";
+      OPTION_CHECK_OVERLAPPING_ENTRY = "checkOverlappingEntry";
+      OPTION_CHECK_AMBIGUITY = "checkAmbiguity";
+      OPTION_CHECK_LOCAL_DIRECTORY = "checkLocalDirectory";
+      OPTION_CHECK_LOCAL_FILENAME = "checkLocalFilename";
+      OPTION_CHECK_SIGNATURE = "checkSignature";
+      OPTION_CHECK_CRC32 = "checkCrc32";
+      OPTION_CHECK_AUTHENTICATION_CODE = "checkAuthenticationCode";
+      OPTION_USE_WEB_WORKERS = "useWebWorkers";
+      OPTION_USE_COMPRESSION_STREAM = "useCompressionStream";
+      OPTION_PREVENT_CLOSE = "preventClose";
+      OPTION_ENCRYPTION_STRENGTH = "encryptionStrength";
+      OPTION_EXTENDED_TIMESTAMP = "extendedTimestamp";
+      OPTION_NTFS_TIMESTAMP = "ntfsTimestamp";
+      OPTION_KEEP_ORDER = "keepOrder";
+      OPTION_LEVEL = "level";
+      OPTION_BUFFERED_WRITE = "bufferedWrite";
+      OPTION_CREATE_TEMP_STREAM = "createTempStream";
+      OPTION_DATA_DESCRIPTOR_SIGNATURE = "dataDescriptorSignature";
+      OPTION_USE_UNICODE_FILE_NAMES = "useUnicodeFileNames";
+      OPTION_DATA_DESCRIPTOR = "dataDescriptor";
+      OPTION_SUPPORT_ZIP64_SPLIT_FILE = "supportZip64SplitFile";
+      OPTION_ENCODE_TEXT = "encodeText";
+      OPTION_OFFSET = "offset";
+      OPTION_USDZ = "usdz";
+      OPTION_UNIX_EXTRA_FIELD_TYPE = "unixExtraFieldType";
+      OPTION_LOCAL_EXTRA_FIELD = "localExtraField";
+      OPTION_CENTRAL_EXTRA_FIELD = "centralExtraField";
+      OPTION_STRICTNESS = "strictness";
+      OPTION_FILENAME_VALIDATION = "filenameValidation";
+      OPTION_NORMALIZE_FILENAME = "normalizeFilename";
+      OPTION_MAX_APPENDED_DATA_SIZE = "maxAppendedDataSize";
+      OPTION_DECRYPT_CENTRAL_DIRECTORY = "decryptCentralDirectory";
+      OPTION_SIGN_CENTRAL_DIRECTORY = "signCentralDirectory";
+      OPTION_ENTRY = "entry";
+      TEXT_TYPE_FILENAME = "filename";
+      TEXT_TYPE_COMMENT = "comment";
+      STRICTNESS_STRICT = "strict";
+      STRICTNESS_BALANCED = "balanced";
+      STRICTNESS_TOLERANT = "tolerant";
+      PASS_THROUGH_COMPRESSED = "compressed";
+      ERR_INVALID_FUNCTION_OPTION = "Invalid option (must be a function)";
+      ERR_INVALID_SIGNAL = "Invalid signal (must be an AbortSignal instance)";
+      ERR_INVALID_PASSWORD_TYPE = "Invalid password (password must be a string, rawPassword must be a Uint8Array)";
+      ERR_INVALID_PASS_THROUGH_VALUE = "Invalid passThrough option (must be a boolean or 'compressed')";
+      ERR_INVALID_READER_OPTIONS = "Invalid readerOptions (must be an object)";
+      ERR_ABORTED = "The operation was aborted";
+      ABORT_ERROR_NAME = "AbortError";
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/configuration.js
+  function getConfiguration() {
+    return config;
+  }
+  function getChunkSize(config2) {
+    return normalizeChunkSize(config2.chunkSize);
+  }
+  function normalizeChunkSize(chunkSize) {
+    chunkSize = toNumber(chunkSize);
+    return Number.isInteger(chunkSize) && chunkSize >= MINIMUM_PROPERTY_VALUE ? Math.max(chunkSize, MINIMUM_CHUNK_SIZE) : DEFAULT_CHUNK_SIZE;
+  }
+  function checkConfiguration(configuration) {
+    const checkedConfiguration = {};
+    for (const propertyName of CONFIGURABLE_PROPERTY_NAMES) {
+      const propertyValue = configuration[propertyName];
+      if (propertyValue !== UNDEFINED_VALUE) {
+        checkedConfiguration[propertyName] = checkPropertyValue(propertyName, propertyValue);
+      }
+    }
+    return checkedConfiguration;
+  }
+  function checkPropertyValue(propertyName, propertyValue) {
+    if (NUMBER_PROPERTY_NAMES.includes(propertyName)) {
+      propertyValue = toNumber(propertyValue);
+      if (propertyName == PROPERTY_NAME_MAX_WORKERS && (!Number.isInteger(propertyValue) || propertyValue < MINIMUM_PROPERTY_VALUE)) {
+        throw new Error(ERR_INVALID_MAX_WORKERS);
+      }
+    } else if (FUNCTION_PROPERTY_NAMES.includes(propertyName)) {
+      checkFunctionOption(propertyValue);
+    } else if (propertyName == PROPERTY_NAME_BASE_URI) {
+      if (propertyValue && typeof propertyValue != STRING_TYPE) {
+        throw new Error(ERR_INVALID_BASE_URI);
+      }
+    } else if (URI_PROPERTY_NAMES.includes(propertyName)) {
+      if (propertyValue && typeof propertyValue != STRING_TYPE && typeof propertyValue != FUNCTION_TYPE) {
+        throw new Error(ERR_INVALID_URI);
+      }
+    }
+    return propertyValue;
+  }
+  function normalizeConfiguration(configuration) {
+    configuration = configuration || {};
+    const { CompressionStreamZlib, DecompressionStreamZlib } = configuration;
+    if (CompressionStreamZlib === UNDEFINED_VALUE && DecompressionStreamZlib === UNDEFINED_VALUE) {
+      return configuration;
+    }
+    const normalizedConfiguration = Object.assign({}, configuration);
+    if (normalizedConfiguration.CompressionStreamFallback === UNDEFINED_VALUE) {
+      normalizedConfiguration.CompressionStreamFallback = CompressionStreamZlib;
+    }
+    if (normalizedConfiguration.DecompressionStreamFallback === UNDEFINED_VALUE) {
+      normalizedConfiguration.DecompressionStreamFallback = DecompressionStreamZlib;
+    }
+    return normalizedConfiguration;
+  }
+  function setDefaultConfiguration(configuration) {
+    const checkedConfiguration = checkConfiguration(normalizeConfiguration(configuration));
+    Object.assign(DEFAULT_CONFIGURATION, checkedConfiguration);
+    Object.assign(config, checkedConfiguration);
+  }
+  var DEFAULT_CHUNK_SIZE, MINIMUM_CHUNK_SIZE, MINIMUM_PROPERTY_VALUE, ERR_INVALID_MAX_WORKERS, ERR_INVALID_BASE_URI, ERR_INVALID_URI, maxWorkers, DEFAULT_CONFIGURATION, PROPERTY_NAME_MAX_WORKERS, PROPERTY_NAME_BASE_URI, URI_PROPERTY_NAMES, BOOLEAN_PROPERTY_NAMES, NUMBER_PROPERTY_NAMES, FUNCTION_PROPERTY_NAMES, CONFIGURABLE_PROPERTY_NAMES, config;
+  var init_configuration = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/configuration.js"() {
+      init_constants();
+      init_options();
+      DEFAULT_CHUNK_SIZE = 256 * 1024;
+      MINIMUM_CHUNK_SIZE = 64;
+      MINIMUM_PROPERTY_VALUE = 1;
+      ERR_INVALID_MAX_WORKERS = "Invalid maxWorkers (must be an integer greater than 0)";
+      ERR_INVALID_BASE_URI = "Invalid baseURI (must be a string)";
+      ERR_INVALID_URI = "Invalid URI (must be a string or a function returning a string)";
+      maxWorkers = 2;
+      try {
+        if (typeof navigator != UNDEFINED_TYPE && navigator.hardwareConcurrency) {
+          maxWorkers = navigator.hardwareConcurrency;
+        }
+      } catch {
+      }
+      DEFAULT_CONFIGURATION = {
+        workerURI: "./core/web-worker-wasm.js",
+        wasmURI: "./core/streams/zlib-wasm/zlib-streams.wasm",
+        chunkSize: DEFAULT_CHUNK_SIZE,
+        maxWorkers,
+        terminateWorkerTimeout: 5e3,
+        workerStarvationTimeout: 5e3,
+        workerStartupTimeout: 5e3,
+        useWebWorkers: true,
+        useCompressionStream: true,
+        CompressionStream: typeof CompressionStream != UNDEFINED_TYPE && CompressionStream,
+        DecompressionStream: typeof DecompressionStream != UNDEFINED_TYPE && DecompressionStream
+      };
+      PROPERTY_NAME_MAX_WORKERS = "maxWorkers";
+      PROPERTY_NAME_BASE_URI = "baseURI";
+      URI_PROPERTY_NAMES = [
+        "wasmURI",
+        "workerURI"
+      ];
+      BOOLEAN_PROPERTY_NAMES = [
+        "useCompressionStream",
+        "useWebWorkers"
+      ];
+      NUMBER_PROPERTY_NAMES = [
+        "chunkSize",
+        PROPERTY_NAME_MAX_WORKERS,
+        "terminateWorkerTimeout",
+        "workerStarvationTimeout",
+        "workerStartupTimeout"
+      ];
+      FUNCTION_PROPERTY_NAMES = [
+        "createWorker",
+        "CompressionStream",
+        "DecompressionStream",
+        "CompressionStreamFallback",
+        "DecompressionStreamFallback"
+      ];
+      CONFIGURABLE_PROPERTY_NAMES = [
+        PROPERTY_NAME_BASE_URI,
+        ...URI_PROPERTY_NAMES,
+        ...BOOLEAN_PROPERTY_NAMES,
+        ...NUMBER_PROPERTY_NAMES,
+        ...FUNCTION_PROPERTY_NAMES
+      ];
+      config = { ...DEFAULT_CONFIGURATION };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/array.js
+  function concat(first, second) {
+    const result2 = new Uint8Array(first.length + second.length);
+    result2.set(first);
+    result2.set(second, first.length);
+    return result2;
+  }
+  function toExactUint8Array(array) {
+    return array.byteOffset || array.byteLength != array.buffer.byteLength ? new Uint8Array(array) : array;
+  }
+  function getDataView(array) {
+    return new DataView(array.buffer, array.byteOffset, array.byteLength);
+  }
+  var init_array = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/array.js"() {
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/error.js
+  function isErrorObject(error) {
+    return Boolean(error) && typeof error == "object";
+  }
+  var init_error = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/error.js"() {
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/codecs/crc32.js
+  var T, T0, T1, T2, T3, T4, T5, T6, T7, Crc32;
+  var init_crc32 = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/codecs/crc32.js"() {
+      T = [[], [], [], [], [], [], [], []];
+      for (let n2 = 0; n2 < 256; n2++) {
+        let t2 = n2;
+        for (let j2 = 0; j2 < 8; j2++) {
+          t2 = t2 & 1 ? t2 >>> 1 ^ 3988292384 : t2 >>> 1;
+        }
+        T[0][n2] = t2;
+      }
+      for (let n2 = 0; n2 < 256; n2++) {
+        for (let k2 = 1; k2 < 8; k2++) {
+          const previous = T[k2 - 1][n2];
+          T[k2][n2] = previous >>> 8 ^ T[0][previous & 255];
+        }
+      }
+      [T0, T1, T2, T3, T4, T5, T6, T7] = T;
+      Crc32 = class {
+        constructor(crc) {
+          this.crc = crc || -1;
+        }
+        append(data) {
+          let crc = this.crc | 0;
+          const length = data.length | 0;
+          let offset = 0;
+          if (length >= 8 && data.buffer) {
+            const view = new DataView(data.buffer, data.byteOffset, length);
+            const end = length - 8;
+            for (; offset <= end; offset += 8) {
+              const a2 = crc ^ view.getInt32(offset, true);
+              const b = view.getInt32(offset + 4, true);
+              crc = T7[a2 & 255] ^ T6[a2 >>> 8 & 255] ^ T5[a2 >>> 16 & 255] ^ T4[a2 >>> 24 & 255] ^ T3[b & 255] ^ T2[b >>> 8 & 255] ^ T1[b >>> 16 & 255] ^ T0[b >>> 24 & 255];
+            }
+          }
+          for (; offset < length; offset++) {
+            crc = crc >>> 8 ^ T0[(crc ^ data[offset]) & 255];
+          }
+          this.crc = crc;
+        }
+        get() {
+          return ~this.crc;
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/crc32-stream.js
+  var Crc32Stream;
+  var init_crc32_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/crc32-stream.js"() {
+      init_crc32();
+      Crc32Stream = class extends TransformStream {
+        constructor() {
+          let stream;
+          const crc32 = new Crc32();
+          super({
+            transform(chunk, controller) {
+              crc32.append(chunk);
+              controller.enqueue(chunk);
+            },
+            flush() {
+              const value = new Uint8Array(4);
+              const dataView = new DataView(value.buffer);
+              dataView.setUint32(0, crc32.get());
+              stream.value = value;
+            }
+          });
+          stream = this;
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/encode-text.js
+  function encodeText(value) {
+    if (typeof TextEncoder == UNDEFINED_TYPE) {
+      value = unescape(encodeURIComponent(value));
+      const result2 = new Uint8Array(value.length);
+      for (let i = 0; i < result2.length; i++) {
+        result2[i] = value.charCodeAt(i);
+      }
+      return result2;
+    } else {
+      return new TextEncoder().encode(value);
+    }
+  }
+  var init_encode_text = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/encode-text.js"() {
+      init_constants();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/codecs/aes-hmac-sha1.js
+  function createEngine(key, authenticationKey) {
+    initTables();
+    const roundKeys = new Int32Array(ROUND_KEYS_LENGTH);
+    const rounds = expandKey(key, roundKeys);
+    const keystream = new Int32Array(BLOCK_LENGTH / 4);
+    const hmac = createHmac(authenticationKey);
+    let counter0 = 0;
+    let counter1 = 0;
+    let counter2 = 0;
+    let counter3 = 0;
+    return {
+      process(data, decrypt2) {
+        if (decrypt2) {
+          hmac.update(data, 0, data.length);
+        }
+        encrypt2(data);
+        if (!decrypt2) {
+          hmac.update(data, 0, data.length);
+        }
+      },
+      digest() {
+        return hmac.digest();
+      }
+    };
+    function encrypt2(data) {
+      const view = new DataView(data.buffer, data.byteOffset, data.byteLength);
+      const length = data.length;
+      let offset = 0;
+      for (; offset + BLOCK_LENGTH <= length; offset += BLOCK_LENGTH) {
+        nextKeystream();
+        view.setInt32(offset, view.getInt32(offset) ^ keystream[0]);
+        view.setInt32(offset + 4, view.getInt32(offset + 4) ^ keystream[1]);
+        view.setInt32(offset + 8, view.getInt32(offset + 8) ^ keystream[2]);
+        view.setInt32(offset + 12, view.getInt32(offset + 12) ^ keystream[3]);
+      }
+      if (offset < length) {
+        nextKeystream();
+        for (let indexByte = 0; offset < length; offset++, indexByte++) {
+          data[offset] ^= keystream[indexByte >> 2] >>> 24 - 8 * (indexByte & 3);
+        }
+      }
+    }
+    function nextKeystream() {
+      counter0 = counter0 + 1 | 0;
+      if (!counter0) {
+        counter1 = counter1 + 1 | 0;
+        if (!counter1) {
+          counter2 = counter2 + 1 | 0;
+          if (!counter2) {
+            counter3 = counter3 + 1 | 0;
+          }
+        }
+      }
+      let s0 = swapBytes(counter0) ^ roundKeys[0];
+      let s1 = swapBytes(counter1) ^ roundKeys[1];
+      let s2 = swapBytes(counter2) ^ roundKeys[2];
+      let s3 = swapBytes(counter3) ^ roundKeys[3];
+      let t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s2 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[4];
+      let t1 = T02[s1 >>> 24] ^ T12[s2 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[5];
+      let t2 = T02[s2 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[6];
+      let t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s2 & 255] ^ roundKeys[7];
+      s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t2 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[8];
+      s1 = T02[t1 >>> 24] ^ T12[t2 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[9];
+      s2 = T02[t2 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[10];
+      s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t2 & 255] ^ roundKeys[11];
+      t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s2 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[12];
+      t1 = T02[s1 >>> 24] ^ T12[s2 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[13];
+      t2 = T02[s2 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[14];
+      t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s2 & 255] ^ roundKeys[15];
+      s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t2 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[16];
+      s1 = T02[t1 >>> 24] ^ T12[t2 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[17];
+      s2 = T02[t2 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[18];
+      s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t2 & 255] ^ roundKeys[19];
+      t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s2 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[20];
+      t1 = T02[s1 >>> 24] ^ T12[s2 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[21];
+      t2 = T02[s2 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[22];
+      t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s2 & 255] ^ roundKeys[23];
+      s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t2 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[24];
+      s1 = T02[t1 >>> 24] ^ T12[t2 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[25];
+      s2 = T02[t2 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[26];
+      s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t2 & 255] ^ roundKeys[27];
+      t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s2 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[28];
+      t1 = T02[s1 >>> 24] ^ T12[s2 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[29];
+      t2 = T02[s2 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[30];
+      t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s2 & 255] ^ roundKeys[31];
+      s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t2 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[32];
+      s1 = T02[t1 >>> 24] ^ T12[t2 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[33];
+      s2 = T02[t2 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[34];
+      s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t2 & 255] ^ roundKeys[35];
+      t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s2 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[36];
+      t1 = T02[s1 >>> 24] ^ T12[s2 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[37];
+      t2 = T02[s2 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[38];
+      t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s2 & 255] ^ roundKeys[39];
+      let indexKey = 40;
+      if (rounds > 10) {
+        s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t2 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[40];
+        s1 = T02[t1 >>> 24] ^ T12[t2 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[41];
+        s2 = T02[t2 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[42];
+        s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t2 & 255] ^ roundKeys[43];
+        t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s2 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[44];
+        t1 = T02[s1 >>> 24] ^ T12[s2 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[45];
+        t2 = T02[s2 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[46];
+        t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s2 & 255] ^ roundKeys[47];
+        indexKey = 48;
+      }
+      if (rounds > 12) {
+        s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t2 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[48];
+        s1 = T02[t1 >>> 24] ^ T12[t2 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[49];
+        s2 = T02[t2 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[50];
+        s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t2 & 255] ^ roundKeys[51];
+        t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s2 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[52];
+        t1 = T02[s1 >>> 24] ^ T12[s2 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[53];
+        t2 = T02[s2 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[54];
+        t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s2 & 255] ^ roundKeys[55];
+        indexKey = 56;
+      }
+      keystream[0] = (S_BOX[t0 >>> 24] << 24 | S_BOX[t1 >>> 16 & 255] << 16 | S_BOX[t2 >>> 8 & 255] << 8 | S_BOX[t3 & 255]) ^ roundKeys[indexKey];
+      keystream[1] = (S_BOX[t1 >>> 24] << 24 | S_BOX[t2 >>> 16 & 255] << 16 | S_BOX[t3 >>> 8 & 255] << 8 | S_BOX[t0 & 255]) ^ roundKeys[indexKey + 1];
+      keystream[2] = (S_BOX[t2 >>> 24] << 24 | S_BOX[t3 >>> 16 & 255] << 16 | S_BOX[t0 >>> 8 & 255] << 8 | S_BOX[t1 & 255]) ^ roundKeys[indexKey + 2];
+      keystream[3] = (S_BOX[t3 >>> 24] << 24 | S_BOX[t0 >>> 16 & 255] << 16 | S_BOX[t1 >>> 8 & 255] << 8 | S_BOX[t2 & 255]) ^ roundKeys[indexKey + 3];
+    }
+  }
+  function pbkdf2(password, salt, iterations, length) {
+    const hmac = createHmac(password);
+    const result2 = new Uint8Array(length);
+    const block = new Uint8Array(salt.length + 4);
+    const blockView = new DataView(block.buffer);
+    block.set(salt);
+    for (let indexBlock = 1, offset = 0; offset < length; indexBlock++, offset += SHA1_DIGEST_LENGTH) {
+      blockView.setUint32(salt.length, indexBlock);
+      hmac.update(block, 0, block.length);
+      let previous = hmac.digest();
+      const output = previous.slice();
+      for (let iteration = 1; iteration < iterations; iteration++) {
+        hmac.update(previous, 0, SHA1_DIGEST_LENGTH);
+        previous = hmac.digest();
+        for (let indexByte = 0; indexByte < SHA1_DIGEST_LENGTH; indexByte++) {
+          output[indexByte] ^= previous[indexByte];
+        }
+      }
+      result2.set(output.subarray(0, Math.min(SHA1_DIGEST_LENGTH, length - offset)), offset);
+    }
+    return result2;
+  }
+  function createHmac(key) {
+    const sha1 = createSha1();
+    const innerKey = new Uint8Array(SHA1_BLOCK_LENGTH);
+    const outerKey = new Uint8Array(SHA1_BLOCK_LENGTH);
+    if (key.length > SHA1_BLOCK_LENGTH) {
+      sha1.update(key, 0, key.length);
+      key = sha1.digest();
+    }
+    for (let indexByte = 0; indexByte < SHA1_BLOCK_LENGTH; indexByte++) {
+      const keyByte = indexByte < key.length ? key[indexByte] : 0;
+      innerKey[indexByte] = keyByte ^ HMAC_INNER_PADDING;
+      outerKey[indexByte] = keyByte ^ HMAC_OUTER_PADDING;
+    }
+    sha1.update(innerKey, 0, SHA1_BLOCK_LENGTH);
+    return {
+      update(data, offset, length) {
+        sha1.update(data, offset, length);
+      },
+      digest() {
+        const innerDigest = sha1.digest();
+        sha1.update(outerKey, 0, SHA1_BLOCK_LENGTH);
+        sha1.update(innerDigest, 0, SHA1_DIGEST_LENGTH);
+        const result2 = sha1.digest();
+        sha1.update(innerKey, 0, SHA1_BLOCK_LENGTH);
+        return result2;
+      }
+    };
+  }
+  function createSha1() {
+    const state = new Int32Array(SHA1_INITIAL_STATE);
+    const schedule = new Int32Array(SHA1_SCHEDULE_LENGTH);
+    const block = new Uint8Array(SHA1_BLOCK_LENGTH);
+    const blockView = new DataView(block.buffer);
+    const lengthBytes = new Uint8Array(8);
+    let blockLength = 0;
+    let totalLength = 0;
+    return {
+      update,
+      digest
+    };
+    function update(data, offset, length) {
+      const end = offset + length;
+      totalLength += length;
+      if (blockLength) {
+        while (offset < end && blockLength < SHA1_BLOCK_LENGTH) {
+          block[blockLength++] = data[offset++];
+        }
+        if (blockLength == SHA1_BLOCK_LENGTH) {
+          compress(blockView, 0);
+          blockLength = 0;
+        }
+      }
+      if (offset + SHA1_BLOCK_LENGTH <= end) {
+        const view = new DataView(data.buffer, data.byteOffset, data.byteLength);
+        for (; offset + SHA1_BLOCK_LENGTH <= end; offset += SHA1_BLOCK_LENGTH) {
+          compress(view, offset);
+        }
+      }
+      while (offset < end) {
+        block[blockLength++] = data[offset++];
+      }
+    }
+    function digest() {
+      const bits = totalLength * 8;
+      const high = Math.floor(bits / 4294967296);
+      const low = bits >>> 0;
+      update(SHA1_PADDING, 0, 1);
+      while (blockLength != SHA1_LENGTH_OFFSET) {
+        update(SHA1_ZERO, 0, 1);
+      }
+      lengthBytes[0] = high >>> 24;
+      lengthBytes[1] = high >>> 16;
+      lengthBytes[2] = high >>> 8;
+      lengthBytes[3] = high;
+      lengthBytes[4] = low >>> 24;
+      lengthBytes[5] = low >>> 16;
+      lengthBytes[6] = low >>> 8;
+      lengthBytes[7] = low;
+      update(lengthBytes, 0, 8);
+      const result2 = new Uint8Array(SHA1_DIGEST_LENGTH);
+      const resultView = new DataView(result2.buffer);
+      for (let indexWord = 0; indexWord < state.length; indexWord++) {
+        resultView.setInt32(4 * indexWord, state[indexWord]);
+      }
+      state.set(SHA1_INITIAL_STATE);
+      blockLength = 0;
+      totalLength = 0;
+      return result2;
+    }
+    function compress(view, offset) {
+      for (let index = 0; index < 16; index++) {
+        schedule[index] = view.getInt32(offset + 4 * index);
+      }
+      let a2 = state[0];
+      let b = state[1];
+      let c2 = state[2];
+      let d = state[3];
+      let e2 = state[4];
+      let t2;
+      for (let index = 0; index < 15; index += 5) {
+        e2 = (a2 << 5 | a2 >>> 27) + ((c2 ^ d) & b ^ d) + e2 + 1518500249 + schedule[index] | 0;
+        b = b << 30 | b >>> 2;
+        d = (e2 << 5 | e2 >>> 27) + ((b ^ c2) & a2 ^ c2) + d + 1518500249 + schedule[index + 1] | 0;
+        a2 = a2 << 30 | a2 >>> 2;
+        c2 = (d << 5 | d >>> 27) + ((a2 ^ b) & e2 ^ b) + c2 + 1518500249 + schedule[index + 2] | 0;
+        e2 = e2 << 30 | e2 >>> 2;
+        b = (c2 << 5 | c2 >>> 27) + ((e2 ^ a2) & d ^ a2) + b + 1518500249 + schedule[index + 3] | 0;
+        d = d << 30 | d >>> 2;
+        a2 = (b << 5 | b >>> 27) + ((d ^ e2) & c2 ^ e2) + a2 + 1518500249 + schedule[index + 4] | 0;
+        c2 = c2 << 30 | c2 >>> 2;
+      }
+      e2 = (a2 << 5 | a2 >>> 27) + ((c2 ^ d) & b ^ d) + e2 + 1518500249 + schedule[15] | 0;
+      b = b << 30 | b >>> 2;
+      t2 = schedule[13] ^ schedule[8] ^ schedule[2] ^ schedule[0];
+      t2 = t2 << 1 | t2 >>> 31;
+      schedule[0] = t2;
+      d = (e2 << 5 | e2 >>> 27) + ((b ^ c2) & a2 ^ c2) + d + 1518500249 + t2 | 0;
+      a2 = a2 << 30 | a2 >>> 2;
+      t2 = schedule[14] ^ schedule[9] ^ schedule[3] ^ schedule[1];
+      t2 = t2 << 1 | t2 >>> 31;
+      schedule[1] = t2;
+      c2 = (d << 5 | d >>> 27) + ((a2 ^ b) & e2 ^ b) + c2 + 1518500249 + t2 | 0;
+      e2 = e2 << 30 | e2 >>> 2;
+      t2 = schedule[15] ^ schedule[10] ^ schedule[4] ^ schedule[2];
+      t2 = t2 << 1 | t2 >>> 31;
+      schedule[2] = t2;
+      b = (c2 << 5 | c2 >>> 27) + ((e2 ^ a2) & d ^ a2) + b + 1518500249 + t2 | 0;
+      d = d << 30 | d >>> 2;
+      t2 = schedule[0] ^ schedule[11] ^ schedule[5] ^ schedule[3];
+      t2 = t2 << 1 | t2 >>> 31;
+      schedule[3] = t2;
+      a2 = (b << 5 | b >>> 27) + ((d ^ e2) & c2 ^ e2) + a2 + 1518500249 + t2 | 0;
+      c2 = c2 << 30 | c2 >>> 2;
+      for (let index = 20; index < 40; index += 5) {
+        t2 = schedule[index - 3 & 15] ^ schedule[index - 8 & 15] ^ schedule[index - 14 & 15] ^ schedule[index & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index & 15] = t2;
+        e2 = (a2 << 5 | a2 >>> 27) + (b ^ c2 ^ d) + e2 + 1859775393 + t2 | 0;
+        b = b << 30 | b >>> 2;
+        t2 = schedule[index - 2 & 15] ^ schedule[index - 7 & 15] ^ schedule[index - 13 & 15] ^ schedule[index + 1 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 1 & 15] = t2;
+        d = (e2 << 5 | e2 >>> 27) + (a2 ^ b ^ c2) + d + 1859775393 + t2 | 0;
+        a2 = a2 << 30 | a2 >>> 2;
+        t2 = schedule[index - 1 & 15] ^ schedule[index - 6 & 15] ^ schedule[index - 12 & 15] ^ schedule[index + 2 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 2 & 15] = t2;
+        c2 = (d << 5 | d >>> 27) + (e2 ^ a2 ^ b) + c2 + 1859775393 + t2 | 0;
+        e2 = e2 << 30 | e2 >>> 2;
+        t2 = schedule[index & 15] ^ schedule[index - 5 & 15] ^ schedule[index - 11 & 15] ^ schedule[index + 3 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 3 & 15] = t2;
+        b = (c2 << 5 | c2 >>> 27) + (d ^ e2 ^ a2) + b + 1859775393 + t2 | 0;
+        d = d << 30 | d >>> 2;
+        t2 = schedule[index + 1 & 15] ^ schedule[index - 4 & 15] ^ schedule[index - 10 & 15] ^ schedule[index + 4 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 4 & 15] = t2;
+        a2 = (b << 5 | b >>> 27) + (c2 ^ d ^ e2) + a2 + 1859775393 + t2 | 0;
+        c2 = c2 << 30 | c2 >>> 2;
+      }
+      for (let index = 40; index < 60; index += 5) {
+        t2 = schedule[index - 3 & 15] ^ schedule[index - 8 & 15] ^ schedule[index - 14 & 15] ^ schedule[index & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index & 15] = t2;
+        e2 = (a2 << 5 | a2 >>> 27) + (b & c2 | (b | c2) & d) + e2 + 2400959708 + t2 | 0;
+        b = b << 30 | b >>> 2;
+        t2 = schedule[index - 2 & 15] ^ schedule[index - 7 & 15] ^ schedule[index - 13 & 15] ^ schedule[index + 1 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 1 & 15] = t2;
+        d = (e2 << 5 | e2 >>> 27) + (a2 & b | (a2 | b) & c2) + d + 2400959708 + t2 | 0;
+        a2 = a2 << 30 | a2 >>> 2;
+        t2 = schedule[index - 1 & 15] ^ schedule[index - 6 & 15] ^ schedule[index - 12 & 15] ^ schedule[index + 2 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 2 & 15] = t2;
+        c2 = (d << 5 | d >>> 27) + (e2 & a2 | (e2 | a2) & b) + c2 + 2400959708 + t2 | 0;
+        e2 = e2 << 30 | e2 >>> 2;
+        t2 = schedule[index & 15] ^ schedule[index - 5 & 15] ^ schedule[index - 11 & 15] ^ schedule[index + 3 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 3 & 15] = t2;
+        b = (c2 << 5 | c2 >>> 27) + (d & e2 | (d | e2) & a2) + b + 2400959708 + t2 | 0;
+        d = d << 30 | d >>> 2;
+        t2 = schedule[index + 1 & 15] ^ schedule[index - 4 & 15] ^ schedule[index - 10 & 15] ^ schedule[index + 4 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 4 & 15] = t2;
+        a2 = (b << 5 | b >>> 27) + (c2 & d | (c2 | d) & e2) + a2 + 2400959708 + t2 | 0;
+        c2 = c2 << 30 | c2 >>> 2;
+      }
+      for (let index = 60; index < 80; index += 5) {
+        t2 = schedule[index - 3 & 15] ^ schedule[index - 8 & 15] ^ schedule[index - 14 & 15] ^ schedule[index & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index & 15] = t2;
+        e2 = (a2 << 5 | a2 >>> 27) + (b ^ c2 ^ d) + e2 + 3395469782 + t2 | 0;
+        b = b << 30 | b >>> 2;
+        t2 = schedule[index - 2 & 15] ^ schedule[index - 7 & 15] ^ schedule[index - 13 & 15] ^ schedule[index + 1 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 1 & 15] = t2;
+        d = (e2 << 5 | e2 >>> 27) + (a2 ^ b ^ c2) + d + 3395469782 + t2 | 0;
+        a2 = a2 << 30 | a2 >>> 2;
+        t2 = schedule[index - 1 & 15] ^ schedule[index - 6 & 15] ^ schedule[index - 12 & 15] ^ schedule[index + 2 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 2 & 15] = t2;
+        c2 = (d << 5 | d >>> 27) + (e2 ^ a2 ^ b) + c2 + 3395469782 + t2 | 0;
+        e2 = e2 << 30 | e2 >>> 2;
+        t2 = schedule[index & 15] ^ schedule[index - 5 & 15] ^ schedule[index - 11 & 15] ^ schedule[index + 3 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 3 & 15] = t2;
+        b = (c2 << 5 | c2 >>> 27) + (d ^ e2 ^ a2) + b + 3395469782 + t2 | 0;
+        d = d << 30 | d >>> 2;
+        t2 = schedule[index + 1 & 15] ^ schedule[index - 4 & 15] ^ schedule[index - 10 & 15] ^ schedule[index + 4 & 15];
+        t2 = t2 << 1 | t2 >>> 31;
+        schedule[index + 4 & 15] = t2;
+        a2 = (b << 5 | b >>> 27) + (c2 ^ d ^ e2) + a2 + 3395469782 + t2 | 0;
+        c2 = c2 << 30 | c2 >>> 2;
+      }
+      state[0] = state[0] + a2 | 0;
+      state[1] = state[1] + b | 0;
+      state[2] = state[2] + c2 | 0;
+      state[3] = state[3] + d | 0;
+      state[4] = state[4] + e2 | 0;
+    }
+  }
+  function initTables() {
+    if (!tablesInitialized) {
+      let p2 = 1;
+      let q2 = 1;
+      do {
+        p2 = (p2 ^ p2 << 1 ^ (p2 & 128 ? 27 : 0)) & 255;
+        q2 = (q2 ^ q2 << 1) & 255;
+        q2 = (q2 ^ q2 << 2) & 255;
+        q2 = (q2 ^ q2 << 4) & 255;
+        if (q2 & 128) {
+          q2 ^= 9;
+        }
+        S_BOX[p2] = (q2 ^ (q2 << 1 | q2 >> 7) ^ (q2 << 2 | q2 >> 6) ^ (q2 << 3 | q2 >> 5) ^ (q2 << 4 | q2 >> 4) ^ 99) & 255;
+      } while (p2 != 1);
+      S_BOX[0] = 99;
+      for (let index = 0; index < 256; index++) {
+        const s2 = S_BOX[index];
+        const s22 = multiplyByTwo(s2);
+        const t2 = s22 << 24 | s2 << 16 | s2 << 8 | s22 ^ s2;
+        T02[index] = t2;
+        T12[index] = t2 >>> 8 | t2 << 24;
+        T22[index] = t2 >>> 16 | t2 << 16;
+        T32[index] = t2 >>> 24 | t2 << 8;
+      }
+      tablesInitialized = true;
+    }
+  }
+  function expandKey(key, roundKeys) {
+    const keyWords = key.length >> 2;
+    const rounds = keyWords + 6;
+    const total = 4 * (rounds + 1);
+    let roundConstant = 1;
+    for (let index = 0; index < keyWords; index++) {
+      roundKeys[index] = key[4 * index] << 24 | key[4 * index + 1] << 16 | key[4 * index + 2] << 8 | key[4 * index + 3];
+    }
+    for (let index = keyWords; index < total; index++) {
+      let word = roundKeys[index - 1];
+      if (index % keyWords == 0) {
+        word = substituteWord(word << 8 | word >>> 24) ^ roundConstant << 24;
+        roundConstant = multiplyByTwo(roundConstant);
+      } else if (keyWords > 6 && index % keyWords == 4) {
+        word = substituteWord(word);
+      }
+      roundKeys[index] = roundKeys[index - keyWords] ^ word;
+    }
+    return rounds;
+  }
+  function substituteWord(word) {
+    return S_BOX[word >>> 24] << 24 | S_BOX[word >>> 16 & 255] << 16 | S_BOX[word >>> 8 & 255] << 8 | S_BOX[word & 255];
+  }
+  function swapBytes(value) {
+    return value << 24 | (value & 65280) << 8 | value >>> 8 & 65280 | value >>> 24;
+  }
+  function multiplyByTwo(value) {
+    return (value << 1 ^ (value >> 7) * 27) & 255;
+  }
+  var BLOCK_LENGTH, ROUND_KEYS_LENGTH, SHA1_BLOCK_LENGTH, SHA1_DIGEST_LENGTH, SHA1_SCHEDULE_LENGTH, SHA1_LENGTH_OFFSET, SHA1_PADDING, SHA1_ZERO, SHA1_INITIAL_STATE, HMAC_INNER_PADDING, HMAC_OUTER_PADDING, S_BOX, T02, T12, T22, T32, tablesInitialized;
+  var init_aes_hmac_sha1 = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/codecs/aes-hmac-sha1.js"() {
+      BLOCK_LENGTH = 16;
+      ROUND_KEYS_LENGTH = 60;
+      SHA1_BLOCK_LENGTH = 64;
+      SHA1_DIGEST_LENGTH = 20;
+      SHA1_SCHEDULE_LENGTH = 16;
+      SHA1_LENGTH_OFFSET = 56;
+      SHA1_PADDING = new Uint8Array([128]);
+      SHA1_ZERO = new Uint8Array(1);
+      SHA1_INITIAL_STATE = new Int32Array([1732584193, 4023233417, 2562383102, 271733878, 3285377520]);
+      HMAC_INNER_PADDING = 54;
+      HMAC_OUTER_PADDING = 92;
+      S_BOX = new Uint8Array(256);
+      T02 = new Int32Array(256);
+      T12 = new Int32Array(256);
+      T22 = new Int32Array(256);
+      T32 = new Int32Array(256);
+      tablesInitialized = false;
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/common-crypto.js
+  function getRandomValues(array) {
+    if (GET_RANDOM_VALUES_SUPPORTED) {
+      return crypto.getRandomValues(array);
+    } else {
+      throw new Error(ERR_UNSUPPORTED_CRYPTO_API);
+    }
+  }
+  var GET_RANDOM_VALUES_SUPPORTED, ERR_INVALID_PASSWORD, ERR_INVALID_AUTHENTICATION_CODE, ERR_ABORT_CHECK_PASSWORD, ERR_UNSUPPORTED_CRYPTO_API;
+  var init_common_crypto = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/common-crypto.js"() {
+      init_constants();
+      GET_RANDOM_VALUES_SUPPORTED = typeof crypto != UNDEFINED_TYPE && typeof crypto.getRandomValues == FUNCTION_TYPE;
+      ERR_INVALID_PASSWORD = "Invalid password";
+      ERR_INVALID_AUTHENTICATION_CODE = "Invalid authentication code";
+      ERR_ABORT_CHECK_PASSWORD = "zipjs-abort-check-password";
+      ERR_UNSUPPORTED_CRYPTO_API = "Crypto API not supported";
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/aes-crypto-stream.js
+  function initAesCrypto(aesCrypto, password, rawPassword, encryptionStrength) {
+    Object.assign(aesCrypto, {
+      ready: new Promise((resolve) => aesCrypto.resolveReady = resolve),
+      password: encodePassword(password, rawPassword),
+      strength: encryptionStrength - 1,
+      pendingInput: EMPTY_UINT8_ARRAY,
+      discarded: false
+    });
+  }
+  function setDisposingReadable(stream, aesCrypto) {
+    const reader = stream.readable.getReader();
+    const readable = new ReadableStream({
+      async pull(controller) {
+        try {
+          const { value, done } = await reader.read();
+          if (done) {
+            controller.close();
+          } else {
+            controller.enqueue(value);
+          }
+        } catch (error) {
+          disposeEngine(aesCrypto);
+          reader.cancel(error).catch(() => {
+          });
+          throw error;
+        }
+      },
+      cancel(reason) {
+        disposeEngine(aesCrypto);
+        return reader.cancel(reason);
+      }
+    });
+    Object.defineProperty(stream, "readable", {
+      get() {
+        return readable;
+      }
+    });
+  }
+  function append(aesCrypto, input, output, paddingStart, paddingEnd, decrypt2) {
+    const {
+      engine,
+      pendingInput
+    } = aesCrypto;
+    if (pendingInput.length) {
+      input = concat(pendingInput, input);
+    }
+    const inputLength = input.length - paddingEnd;
+    const alignedLength = inputLength - inputLength % BLOCK_LENGTH2;
+    output = expand(output, paddingStart + alignedLength);
+    if (alignedLength) {
+      const chunk = subarray(output, paddingStart, paddingStart + alignedLength);
+      chunk.set(subarray(input, 0, alignedLength));
+      engine.process(chunk, decrypt2);
+    }
+    aesCrypto.pendingInput = subarray(input, alignedLength);
+    return output;
+  }
+  async function createDecryptionKeys(decrypt2, strength, password, preamble) {
+    const passwordVerificationKey = await createKeys(decrypt2, strength, password, subarray(preamble, 0, SALT_LENGTH[strength]));
+    const passwordVerification = subarray(preamble, SALT_LENGTH[strength]);
+    if (passwordVerificationKey[0] != passwordVerification[0] || passwordVerificationKey[1] != passwordVerification[1]) {
+      disposeEngine(decrypt2);
+      throw new Error(ERR_INVALID_PASSWORD);
+    }
+  }
+  function disposeEngine(aesCrypto) {
+    const { engine } = aesCrypto;
+    aesCrypto.discarded = true;
+    if (engine && engine.dispose) {
+      engine.dispose();
+    }
+  }
+  async function createEncryptionKeys(encrypt2, strength, password) {
+    const salt = getRandomValues(new Uint8Array(SALT_LENGTH[strength]));
+    const passwordVerification = await createKeys(encrypt2, strength, password, salt);
+    return concat(salt, passwordVerification);
+  }
+  async function createKeys(aesCrypto, strength, password, salt) {
+    aesCrypto.password = null;
+    const keyLength = KEY_LENGTH[strength];
+    const compositeKey = await deriveKey(password, salt, keyLength * 2 + PASSWORD_VERIFICATION_LENGTH);
+    aesCrypto.engine = createEngine2(subarray(compositeKey, 0, keyLength), subarray(compositeKey, keyLength, keyLength * 2));
+    if (aesCrypto.discarded) {
+      disposeEngine(aesCrypto);
+    }
+    return subarray(compositeKey, keyLength * 2);
+  }
+  async function deriveKey(password, salt, length) {
+    if (DERIVE_BITS_SUPPORTED) {
+      try {
+        const baseKey = await subtle.importKey(RAW_FORMAT, password, BASE_KEY_ALGORITHM, false, DERIVED_BITS_USAGE);
+        return new Uint8Array(await subtle.deriveBits(Object.assign({ salt }, DERIVED_BITS_ALGORITHM), baseKey, length * 8));
+      } catch {
+        DERIVE_BITS_SUPPORTED = false;
+      }
+    }
+    return pbkdf2(password, salt, PBKDF2_ITERATIONS, length);
+  }
+  function encodePassword(password, rawPassword) {
+    if (rawPassword === UNDEFINED_VALUE) {
+      return encodeText(password);
+    } else {
+      return rawPassword;
+    }
+  }
+  function expand(inputArray, length) {
+    if (length && length > inputArray.length) {
+      const array = inputArray;
+      inputArray = new Uint8Array(length);
+      inputArray.set(array, 0);
+    }
+    return inputArray;
+  }
+  function subarray(array, begin, end) {
+    return array.subarray(begin, end);
+  }
+  var BLOCK_LENGTH2, RAW_FORMAT, PBKDF2_ALGORITHM, HASH_ALGORITHM, HASH_FUNCTION, PBKDF2_ITERATIONS, BASE_KEY_ALGORITHM, DERIVED_BITS_ALGORITHM, DERIVED_BITS_USAGE, SALT_LENGTH, KEY_LENGTH, AUTHENTICATION_CODE_LENGTH, PASSWORD_VERIFICATION_LENGTH, CRYPTO_API_SUPPORTED, subtle, SUBTLE_API_SUPPORTED, DERIVE_BITS_SUPPORTED, createEngine2, AESDecryptionStream, AESEncryptionStream;
+  var init_aes_crypto_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/aes-crypto-stream.js"() {
+      init_constants();
+      init_encode_text();
+      init_array();
+      init_aes_hmac_sha1();
+      init_common_crypto();
+      BLOCK_LENGTH2 = 16;
+      RAW_FORMAT = "raw";
+      PBKDF2_ALGORITHM = { name: "PBKDF2" };
+      HASH_ALGORITHM = { name: "HMAC" };
+      HASH_FUNCTION = "SHA-1";
+      PBKDF2_ITERATIONS = 1e3;
+      BASE_KEY_ALGORITHM = Object.assign({ hash: HASH_ALGORITHM }, PBKDF2_ALGORITHM);
+      DERIVED_BITS_ALGORITHM = Object.assign({ iterations: PBKDF2_ITERATIONS, hash: { name: HASH_FUNCTION } }, PBKDF2_ALGORITHM);
+      DERIVED_BITS_USAGE = ["deriveBits"];
+      SALT_LENGTH = [8, 12, 16];
+      KEY_LENGTH = [16, 24, 32];
+      AUTHENTICATION_CODE_LENGTH = 10;
+      PASSWORD_VERIFICATION_LENGTH = 2;
+      CRYPTO_API_SUPPORTED = typeof crypto != UNDEFINED_TYPE;
+      subtle = CRYPTO_API_SUPPORTED && crypto.subtle;
+      SUBTLE_API_SUPPORTED = CRYPTO_API_SUPPORTED && typeof subtle != UNDEFINED_TYPE;
+      DERIVE_BITS_SUPPORTED = SUBTLE_API_SUPPORTED && typeof subtle.importKey == FUNCTION_TYPE && typeof subtle.deriveBits == FUNCTION_TYPE;
+      createEngine2 = createEngine;
+      AESDecryptionStream = class extends TransformStream {
+        constructor({ password, rawPassword, encryptionStrength, checkPasswordOnly, checkAuthenticationCode = true }) {
+          const aesCrypto = {};
+          super({
+            start() {
+              initAesCrypto(aesCrypto, password, rawPassword, encryptionStrength);
+            },
+            async transform(chunk, controller) {
+              const {
+                password: password2,
+                strength,
+                resolveReady,
+                ready
+              } = aesCrypto;
+              if (password2) {
+                await createDecryptionKeys(aesCrypto, strength, password2, subarray(chunk, 0, SALT_LENGTH[strength] + PASSWORD_VERIFICATION_LENGTH));
+                chunk = subarray(chunk, SALT_LENGTH[strength] + PASSWORD_VERIFICATION_LENGTH);
+                if (checkPasswordOnly) {
+                  disposeEngine(aesCrypto);
+                  controller.error(new Error(ERR_ABORT_CHECK_PASSWORD));
+                } else {
+                  resolveReady();
+                }
+              } else {
+                await ready;
+              }
+              if (aesCrypto.discarded) {
+                return;
+              }
+              const output = new Uint8Array(chunk.length - AUTHENTICATION_CODE_LENGTH - (chunk.length - AUTHENTICATION_CODE_LENGTH) % BLOCK_LENGTH2);
+              controller.enqueue(append(aesCrypto, chunk, output, 0, AUTHENTICATION_CODE_LENGTH, true));
+            },
+            async flush(controller) {
+              const {
+                engine,
+                pendingInput,
+                ready
+              } = aesCrypto;
+              if (engine) {
+                await ready;
+                if (aesCrypto.discarded) {
+                  return;
+                }
+                const originalAuthenticationCode = subarray(pendingInput, pendingInput.length - AUTHENTICATION_CODE_LENGTH);
+                const decryptedChunkArray = new Uint8Array(subarray(pendingInput, 0, pendingInput.length - AUTHENTICATION_CODE_LENGTH));
+                engine.process(decryptedChunkArray, true);
+                const authenticationCode = engine.digest();
+                let invalidAuthenticationCode = pendingInput.length < AUTHENTICATION_CODE_LENGTH ? 1 : 0;
+                for (let indexByte = 0; indexByte < AUTHENTICATION_CODE_LENGTH; indexByte++) {
+                  invalidAuthenticationCode |= authenticationCode[indexByte] ^ originalAuthenticationCode[indexByte];
+                }
+                if (invalidAuthenticationCode && checkAuthenticationCode) {
+                  controller.error(new Error(ERR_INVALID_AUTHENTICATION_CODE));
+                  return;
+                }
+                controller.enqueue(decryptedChunkArray);
+              }
+            }
+          });
+          setDisposingReadable(this, aesCrypto);
+        }
+      };
+      AESEncryptionStream = class extends TransformStream {
+        constructor({ password, rawPassword, encryptionStrength }) {
+          const aesCrypto = {};
+          super({
+            start() {
+              initAesCrypto(aesCrypto, password, rawPassword, encryptionStrength);
+            },
+            async transform(chunk, controller) {
+              const {
+                password: password2,
+                strength,
+                resolveReady,
+                ready
+              } = aesCrypto;
+              let preamble = EMPTY_UINT8_ARRAY;
+              if (password2) {
+                preamble = await createEncryptionKeys(aesCrypto, strength, password2);
+                resolveReady();
+              } else {
+                await ready;
+              }
+              if (aesCrypto.discarded) {
+                return;
+              }
+              const output = new Uint8Array(preamble.length + chunk.length - chunk.length % BLOCK_LENGTH2);
+              output.set(preamble, 0);
+              controller.enqueue(append(aesCrypto, chunk, output, preamble.length, 0, false));
+            },
+            async flush(controller) {
+              const {
+                engine,
+                pendingInput,
+                ready
+              } = aesCrypto;
+              if (engine) {
+                await ready;
+                if (aesCrypto.discarded) {
+                  return;
+                }
+                const encryptedChunkArray = new Uint8Array(pendingInput);
+                engine.process(encryptedChunkArray, false);
+                const authenticationCode = subarray(engine.digest(), 0, AUTHENTICATION_CODE_LENGTH);
+                controller.enqueue(concat(encryptedChunkArray, authenticationCode));
+              }
+            }
+          });
+          setDisposingReadable(this, aesCrypto);
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/zip-crypto-stream.js
+  function initZipCrypto(zipCrypto, password, rawPassword, passwordVerification) {
+    Object.assign(zipCrypto, {
+      password,
+      rawPassword,
+      passwordVerification
+    });
+    createKeys2(zipCrypto, password, rawPassword);
+  }
+  function decrypt(target, input) {
+    const output = new Uint8Array(input.length);
+    for (let index = 0; index < input.length; index++) {
+      output[index] = getByte(target) ^ input[index];
+      updateKeys(target, output[index]);
+    }
+    return output;
+  }
+  function encrypt(target, input) {
+    const output = new Uint8Array(input.length);
+    for (let index = 0; index < input.length; index++) {
+      output[index] = getByte(target) ^ input[index];
+      updateKeys(target, input[index]);
+    }
+    return output;
+  }
+  function createKeys2(target, password, rawPassword) {
+    const cryptoKeys = [305419896, 591751049, 878082192];
+    Object.assign(target, {
+      cryptoKeys,
+      crcKey0: new Crc32(cryptoKeys[0]),
+      crcKey2: new Crc32(cryptoKeys[2])
+    });
+    if (rawPassword) {
+      for (let index = 0; index < rawPassword.length; index++) {
+        updateKeys(target, rawPassword[index]);
+      }
+    } else {
+      for (let index = 0; index < password.length; index++) {
+        updateKeys(target, password.charCodeAt(index));
+      }
+    }
+  }
+  function updateKeys(target, byte) {
+    let [, key1] = target.cryptoKeys;
+    target.crcKey0.append([byte]);
+    const key0 = ~target.crcKey0.get();
+    key1 = getInt32(Math.imul(getInt32(key1 + getInt8(key0)), 134775813) + 1);
+    target.crcKey2.append([key1 >>> 24]);
+    const key2 = ~target.crcKey2.get();
+    target.cryptoKeys = [key0, key1, key2];
+  }
+  function getByte(target) {
+    const temp = target.cryptoKeys[2] | 2;
+    return getInt8(Math.imul(temp, temp ^ 1) >>> 8);
+  }
+  function getInt8(number) {
+    return number & 255;
+  }
+  function getInt32(number) {
+    return number & 4294967295;
+  }
+  var HEADER_LENGTH, ZipCryptoDecryptionStream, ZipCryptoEncryptionStream;
+  var init_zip_crypto_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/zip-crypto-stream.js"() {
+      init_crc32();
+      init_common_crypto();
+      HEADER_LENGTH = 12;
+      ZipCryptoDecryptionStream = class extends TransformStream {
+        constructor({ password, rawPassword, passwordVerification, checkPasswordOnly }) {
+          super({
+            start() {
+              initZipCrypto(this, password, rawPassword, passwordVerification);
+            },
+            transform(chunk, controller) {
+              const zipCrypto = this;
+              if (zipCrypto.password || zipCrypto.rawPassword) {
+                const decryptedHeader = decrypt(zipCrypto, chunk.subarray(0, HEADER_LENGTH));
+                zipCrypto.password = zipCrypto.rawPassword = null;
+                if ((decryptedHeader[HEADER_LENGTH - 1] ^ zipCrypto.passwordVerification) != 0) {
+                  throw new Error(ERR_INVALID_PASSWORD);
+                }
+                chunk = chunk.subarray(HEADER_LENGTH);
+              }
+              if (checkPasswordOnly) {
+                controller.error(new Error(ERR_ABORT_CHECK_PASSWORD));
+              } else {
+                controller.enqueue(decrypt(zipCrypto, chunk));
+              }
+            }
+          });
+        }
+      };
+      ZipCryptoEncryptionStream = class extends TransformStream {
+        constructor({ password, rawPassword, passwordVerification }) {
+          super({
+            start() {
+              initZipCrypto(this, password, rawPassword, passwordVerification);
+            },
+            transform(chunk, controller) {
+              const zipCrypto = this;
+              let output;
+              let offset;
+              if (zipCrypto.password || zipCrypto.rawPassword) {
+                zipCrypto.password = zipCrypto.rawPassword = null;
+                const header = getRandomValues(new Uint8Array(HEADER_LENGTH));
+                header[HEADER_LENGTH - 1] = zipCrypto.passwordVerification;
+                output = new Uint8Array(chunk.length + header.length);
+                output.set(encrypt(zipCrypto, header), 0);
+                offset = HEADER_LENGTH;
+              } else {
+                output = new Uint8Array(chunk.length);
+                offset = 0;
+              }
+              output.set(encrypt(zipCrypto, chunk), offset);
+              controller.enqueue(output);
+            }
+          });
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/compatible-streams.js
+  function toCompatibleReadable(readable) {
+    if (readable instanceof ReadableStream) {
+      return readable;
+    }
+    const reader = readable.getReader();
+    return new ReadableStream({
+      async pull(controller) {
+        try {
+          const { value, done } = await reader.read();
+          if (done) {
+            controller.close();
+          } else {
+            controller.enqueue(value);
+          }
+        } catch (error) {
+          reader.cancel(error).catch(() => {
+          });
+          throw error;
+        }
+      },
+      cancel(reason) {
+        return reader.cancel(reason);
+      }
+    });
+  }
+  function streamToBlob(readable, contentType) {
+    readable = toCompatibleReadable(readable);
+    const blobOptions = contentType ? { type: contentType } : {};
+    if (responseSupportsGlobalReadable()) {
+      return new Response(readable).blob().then((blob) => contentType ? new Blob([blob], blobOptions) : blob);
+    }
+    const chunks = [];
+    return readable.pipeTo(new WritableStream({
+      write(chunk) {
+        chunks.push(chunk);
+      }
+    })).then(() => new Blob(chunks, blobOptions));
+  }
+  function responseSupportsGlobalReadable() {
+    return typeof Blob.prototype.stream != FUNCTION_TYPE || new Blob([]).stream() instanceof ReadableStream;
+  }
+  function toCompatibleWritable(writable) {
+    if (writable instanceof WritableStream) {
+      return writable;
+    }
+    const writer = writable.getWriter();
+    return new WritableStream({
+      write(chunk) {
+        return writer.write(chunk);
+      },
+      close() {
+        return writer.close();
+      },
+      abort(reason) {
+        return writer.abort(reason);
+      }
+    });
+  }
+  var init_compatible_streams = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/compatible-streams.js"() {
+      init_constants();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/codec-registry.js
+  function getRegisteredCodec(compressionMethod) {
+    return registeredCodecs.get(compressionMethod);
+  }
+  function getCodecStreams(format) {
+    return codecStreams.get(format);
+  }
+  function setCodecStreams(format, streams) {
+    const { CompressionStream: CompressionStream2, DecompressionStream: DecompressionStream2 } = streams;
+    if (typeof CompressionStream2 != FUNCTION_TYPE && typeof DecompressionStream2 != FUNCTION_TYPE) {
+      throw new Error(ERR_INVALID_CODEC_MODULE);
+    }
+    codecStreams.set(format, { CompressionStream: CompressionStream2, DecompressionStream: DecompressionStream2 });
+  }
+  async function ensureCodecStreams(format, codecURI) {
+    if (!codecStreams.has(format) && codecURI) {
+      setCodecStreams(format, await import(
+        /* webpackIgnore: true */
+        /* @vite-ignore */
+        codecURI
+      ));
+    }
+  }
+  var ERR_INVALID_CODEC_MODULE, ERR_UNSUPPORTED_COMPRESSION, registeredCodecs, codecStreams;
+  var init_codec_registry = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/codec-registry.js"() {
+      init_constants();
+      ERR_INVALID_CODEC_MODULE = "Invalid codec module";
+      ERR_UNSUPPORTED_COMPRESSION = "Compression method not supported";
+      registeredCodecs = /* @__PURE__ */ new Map();
+      codecStreams = /* @__PURE__ */ new Map();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/zip-entry-stream.js
+  function pipeThroughGzipDecompressionStream(readable, gzipStream, outputSize, crc32, sourceErrors) {
+    const writer = gzipStream.writable.getWriter();
+    const reader = gzipStream.readable.getReader();
+    const outputCrc32 = crc32 === UNDEFINED_VALUE ? new Crc32() : UNDEFINED_VALUE;
+    let outputLength = 0;
+    let trailerWritten = false;
+    let settled = false;
+    let resolvePull, controller;
+    const output = new ReadableStream({
+      start(streamController) {
+        controller = streamController;
+      },
+      pull() {
+        resumePump();
+      },
+      cancel(reason) {
+        settled = true;
+        resumePump();
+        return reader.cancel(reason);
+      }
+    });
+    pump();
+    drain();
+    return output;
+    async function pump() {
+      const inputReader = readable.getReader();
+      try {
+        const header = new Uint8Array(GZIP_HEADER_LENGTH);
+        header.set(GZIP_HEADER_BYTES);
+        await writer.write(header);
+        for (; ; ) {
+          await outputCapacity();
+          await writer.ready;
+          const { value, done } = await readSource(inputReader, sourceErrors);
+          if (done) {
+            break;
+          }
+          await writer.write(value);
+        }
+        if (outputCrc32) {
+          await writer.write(new Uint8Array(0));
+        }
+        const trailer = new Uint8Array(GZIP_TRAILER_LENGTH);
+        const dataView = getDataView(trailer);
+        dataView.setUint32(0, outputCrc32 ? outputCrc32.get() : crc32, true);
+        dataView.setUint32(4, outputSize, true);
+        trailerWritten = true;
+        await writer.write(trailer);
+        await writer.close();
+      } catch (error) {
+        await abort(writer, error);
+        await cancel(inputReader, error);
+      }
+    }
+    async function drain() {
+      try {
+        for (; ; ) {
+          const { value, done } = await read();
+          if (done) {
+            break;
+          }
+          outputLength += value.length;
+          if (outputLength > outputSize) {
+            throw new Error(ERR_INVALID_UNCOMPRESSED_SIZE);
+          }
+          if (outputCrc32) {
+            outputCrc32.append(value);
+          }
+          controller.enqueue(value);
+        }
+        if (!settled) {
+          settled = true;
+          controller.close();
+        }
+      } catch (error) {
+        fail2(error);
+        await cancel(reader, error);
+      }
+    }
+    function read() {
+      return reader.read().catch((error) => {
+        if (trailerWritten) {
+          if (!outputCrc32) {
+            throw mapError(error, ERR_INVALID_CRC32);
+          }
+          if (outputLength != outputSize) {
+            throw mapError(error, ERR_INVALID_UNCOMPRESSED_SIZE);
+          }
+          return { done: true };
+        }
+        throw mapCodecError(error, sourceErrors);
+      });
+    }
+    function outputCapacity() {
+      if (!settled && controller.desiredSize <= 0) {
+        return new Promise((resolve) => resolvePull = resolve);
+      }
+    }
+    function resumePump() {
+      if (resolvePull) {
+        const resolve = resolvePull;
+        resolvePull = UNDEFINED_VALUE;
+        resolve();
+      }
+    }
+    function fail2(error) {
+      if (!settled) {
+        settled = true;
+        controller.error(error);
+        resumePump();
+      }
+    }
+  }
+  function supportsFormat(StreamClass, format) {
+    if (!StreamClass) {
+      return false;
+    }
+    let supportByFormat = formatSupportByStream.get(StreamClass);
+    if (!supportByFormat) {
+      supportByFormat = /* @__PURE__ */ new Map();
+      formatSupportByStream.set(StreamClass, supportByFormat);
+    }
+    let supported = supportByFormat.get(format);
+    if (supported === UNDEFINED_VALUE) {
+      try {
+        new StreamClass(format);
+        supported = true;
+      } catch {
+        supported = false;
+      }
+      supportByFormat.set(format, supported);
+    }
+    return supported;
+  }
+  function supportsDeflateRaw(StreamClass) {
+    return supportsFormat(StreamClass, FORMAT_DEFLATE_RAW);
+  }
+  function supportsGzip(StreamClass) {
+    return supportsFormat(StreamClass, FORMAT_GZIP);
+  }
+  function setReadable(stream, readable, flush) {
+    readable = pipeThrough(readable, new TransformStream({ flush }));
+    Object.defineProperty(stream, "readable", {
+      get() {
+        return readable;
+      }
+    });
+  }
+  function createCodecStream(CodecStreamClass, format, options) {
+    if (!CodecStreamClass) {
+      throw new Error(ERR_UNSUPPORTED_COMPRESSION);
+    }
+    return new CodecStreamClass(format, options);
+  }
+  function getGzipCodecStream(useCompressionStream, CodecStreamNative, CodecStreamFallback) {
+    if (useCompressionStream && CodecStreamNative) {
+      return CodecStreamNative;
+    } else if (CodecStreamFallback && CodecStreamFallback.requiresModule) {
+      return CodecStreamFallback;
+    }
+  }
+  function pipeThroughCompressionStream(readable, useCompressionStream, options, CompressionStreamNative, CompressionStreamFallback, sourceErrors) {
+    const Stream2 = useCompressionStream && CompressionStreamNative ? CompressionStreamNative : CompressionStreamFallback || CompressionStreamNative;
+    const format = options.deflate64 ? FORMAT_DEFLATE64_RAW : FORMAT_DEFLATE_RAW;
+    let codecStream;
+    try {
+      codecStream = new Stream2(format, options);
+    } catch (error) {
+      if (useCompressionStream && CompressionStreamFallback && Stream2 != CompressionStreamFallback) {
+        codecStream = new CompressionStreamFallback(format, options);
+      } else {
+        throw error;
+      }
+    }
+    return pipeThroughBackpressured(readable, codecStream, sourceErrors);
+  }
+  function pipeThrough(readable, transformStream) {
+    return toCompatibleReadable(readable).pipeThrough(transformStream);
+  }
+  function pipeThroughBackpressured(readable, transformStream, sourceErrors) {
+    const writer = transformStream.writable.getWriter();
+    const reader = readable.getReader();
+    pump();
+    return transformStream.readable;
+    async function pump() {
+      try {
+        for (; ; ) {
+          await writer.ready;
+          const result2 = await readSource(reader, sourceErrors);
+          if (result2.done) {
+            await writer.close();
+            break;
+          }
+          await writer.write(result2.value);
+        }
+      } catch (error) {
+        await abort(writer, error);
+        await cancel(reader, error);
+      }
+    }
+  }
+  async function abort(writer, error) {
+    try {
+      await writer.abort(error);
+    } catch {
+    }
+  }
+  async function cancel(reader, error) {
+    try {
+      await reader.cancel(error);
+    } catch {
+    }
+  }
+  function readSource(reader, sourceErrors) {
+    const result2 = reader.read();
+    return sourceErrors ? result2.catch((error) => {
+      sourceErrors.add(error);
+      throw error;
+    }) : result2;
+  }
+  function mapCodecError(error, sourceErrors) {
+    if (sourceErrors.has(error)) {
+      return error;
+    }
+    return mapError(error, isMemoryError(error) ? ERR_CODEC_OUT_OF_MEMORY : ERR_INVALID_COMPRESSED_DATA);
+  }
+  function mapMemoryError(error) {
+    return isMemoryError(error) ? mapError(error, ERR_CODEC_OUT_OF_MEMORY) : error;
+  }
+  function isMemoryError(error) {
+    return isErrorObject(error) && error.code == Z_MEM_ERROR_CODE;
+  }
+  function mapError(error, message) {
+    const mappedError = new Error(message);
+    mappedError.cause = error;
+    return mappedError;
+  }
+  function mapInflateStreamError(readable, sourceErrors) {
+    const reader = readable.getReader();
+    return new ReadableStream({
+      async pull(controller) {
+        try {
+          const { value, done } = await reader.read();
+          if (done) {
+            controller.close();
+          } else {
+            controller.enqueue(value);
+          }
+        } catch (error) {
+          await cancel(reader, error);
+          throw mapCodecError(error, sourceErrors);
+        }
+      },
+      cancel(reason) {
+        return reader.cancel(reason);
+      }
+    });
+  }
+  var ERR_INVALID_UNCOMPRESSED_SIZE, ERR_INVALID_COMPRESSED_DATA, ERR_CODEC_OUT_OF_MEMORY, ERR_INVALID_CRC32, Z_MEM_ERROR_CODE, FORMAT_DEFLATE_RAW, FORMAT_DEFLATE64_RAW, FORMAT_GZIP, GZIP_HEADER_LENGTH, GZIP_TRAILER_LENGTH, GZIP_HEADER_BYTES, DeflateStream, GzipToRawDeflateStream, InflateStream, formatSupportByStream;
+  var init_zip_entry_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/zip-entry-stream.js"() {
+      init_crc32();
+      init_crc32_stream();
+      init_aes_crypto_stream();
+      init_zip_crypto_stream();
+      init_common_crypto();
+      init_constants();
+      init_array();
+      init_compatible_streams();
+      init_error();
+      init_codec_registry();
+      ERR_INVALID_UNCOMPRESSED_SIZE = "Invalid uncompressed size";
+      ERR_INVALID_COMPRESSED_DATA = "Invalid compressed data";
+      ERR_CODEC_OUT_OF_MEMORY = "Codec out of memory";
+      ERR_INVALID_CRC32 = "Invalid CRC32";
+      Z_MEM_ERROR_CODE = "Z_MEM_ERROR";
+      FORMAT_DEFLATE_RAW = "deflate-raw";
+      FORMAT_DEFLATE64_RAW = "deflate64-raw";
+      FORMAT_GZIP = "gzip";
+      GZIP_HEADER_LENGTH = 10;
+      GZIP_TRAILER_LENGTH = 8;
+      GZIP_HEADER_BYTES = [31, 139, 8];
+      DeflateStream = class extends TransformStream {
+        constructor(options, { chunkSize, CompressionStreamFallback, CompressionStream: CompressionStream2 }) {
+          super({});
+          const { compressed, encrypted, useCompressionStream, zipCrypto, computeCrc32, level, deflate64, format, compressionMethod, inputSize } = options;
+          const stream = this;
+          let crc32Stream, encryptionStream, gzipCrc32Stream;
+          let readable = super.readable;
+          const codecStreams2 = format && getCodecStreams(format);
+          const GzipCompressionStream = getGzipCodecStream(useCompressionStream, CompressionStream2, CompressionStreamFallback);
+          const useGzipCrc32 = computeCrc32 && compressed && !deflate64 && !codecStreams2 && (!encrypted || zipCrypto) && Boolean(GzipCompressionStream);
+          if ((!encrypted || zipCrypto) && computeCrc32 && !useGzipCrc32) {
+            crc32Stream = new Crc32Stream();
+            readable = pipeThrough(readable, crc32Stream);
+          }
+          if (compressed) {
+            if (codecStreams2) {
+              readable = pipeThroughBackpressured(readable, createCodecStream(codecStreams2.CompressionStream, format, { level, chunkSize, compressionMethod, uncompressedSize: inputSize }));
+            } else if (useGzipCrc32) {
+              gzipCrc32Stream = new GzipToRawDeflateStream();
+              readable = pipeThroughBackpressured(readable, new GzipCompressionStream(FORMAT_GZIP, { level, chunkSize }));
+              readable = pipeThrough(readable, gzipCrc32Stream);
+            } else {
+              try {
+                readable = pipeThroughCompressionStream(readable, useCompressionStream, { level, chunkSize }, CompressionStream2, CompressionStreamFallback);
+              } catch (error) {
+                if (!useCompressionStream && CompressionStreamFallback) {
+                  throw mapMemoryError(error);
+                }
+                let gzipStream;
+                try {
+                  gzipStream = new CompressionStream2(FORMAT_GZIP);
+                } catch {
+                  throw mapMemoryError(error);
+                }
+                readable = pipeThroughBackpressured(readable, gzipStream);
+                readable = pipeThrough(readable, new GzipToRawDeflateStream());
+              }
+            }
+          }
+          if (encrypted) {
+            if (zipCrypto) {
+              readable = pipeThrough(readable, new ZipCryptoEncryptionStream(options));
+            } else {
+              encryptionStream = new AESEncryptionStream(options);
+              readable = pipeThrough(readable, encryptionStream);
+            }
+          }
+          setReadable(stream, readable, () => {
+            if ((!encrypted || zipCrypto) && computeCrc32) {
+              stream.crc32 = useGzipCrc32 ? gzipCrc32Stream.crc32 : new DataView(crc32Stream.value.buffer).getUint32(0);
+            }
+          });
+        }
+      };
+      GzipToRawDeflateStream = class extends TransformStream {
+        constructor() {
+          let stream;
+          let headerBytesLeft = GZIP_HEADER_LENGTH;
+          let trailerCandidate = new Uint8Array(0);
+          super({
+            transform(chunk, controller) {
+              if (headerBytesLeft) {
+                const droppedLength = Math.min(headerBytesLeft, chunk.length);
+                headerBytesLeft -= droppedLength;
+                chunk = chunk.subarray(droppedLength);
+                if (!chunk.length) {
+                  return;
+                }
+              }
+              const availableLength = trailerCandidate.length + chunk.length;
+              if (availableLength <= GZIP_TRAILER_LENGTH) {
+                trailerCandidate = concat(trailerCandidate, chunk);
+                return;
+              }
+              const emitLength = availableLength - GZIP_TRAILER_LENGTH;
+              const emittedFromTrailer = Math.min(emitLength, trailerCandidate.length);
+              controller.enqueue(concat(
+                trailerCandidate.subarray(0, emittedFromTrailer),
+                chunk.subarray(0, emitLength - emittedFromTrailer)
+              ));
+              trailerCandidate = concat(
+                trailerCandidate.subarray(emittedFromTrailer),
+                chunk.subarray(emitLength - emittedFromTrailer)
+              );
+            },
+            flush() {
+              const dataView = getDataView(trailerCandidate);
+              stream.crc32 = dataView.getUint32(0, true);
+              stream.uncompressedSize = dataView.getUint32(4, true);
+            }
+          });
+          stream = this;
+        }
+      };
+      InflateStream = class extends TransformStream {
+        constructor(options, { chunkSize, DecompressionStreamFallback, DecompressionStream: DecompressionStream2 }) {
+          super({});
+          const { zipCrypto, encrypted, checkCrc32, crc32, compressed, useCompressionStream, deflate64, format, compressionMethod, rawBitFlag, outputSize } = options;
+          let crc32Stream, decryptionStream, gzipCrc32;
+          let readable = super.readable;
+          if (encrypted) {
+            if (zipCrypto) {
+              readable = pipeThrough(readable, new ZipCryptoDecryptionStream(options));
+            } else {
+              decryptionStream = new AESDecryptionStream(options);
+              readable = pipeThrough(readable, decryptionStream);
+            }
+          }
+          if (compressed) {
+            const sourceErrors = /* @__PURE__ */ new Set();
+            const codecStreams2 = format && getCodecStreams(format);
+            let gzipStream;
+            if (codecStreams2) {
+              readable = pipeThroughBackpressured(readable, createCodecStream(codecStreams2.DecompressionStream, format, { chunkSize, compressionMethod, rawBitFlag, uncompressedSize: outputSize }), sourceErrors);
+            } else {
+              const GzipDecompressionStream = getGzipCodecStream(useCompressionStream, DecompressionStream2, DecompressionStreamFallback);
+              if (checkCrc32 && !deflate64 && crc32 !== UNDEFINED_VALUE && outputSize !== UNDEFINED_VALUE && GzipDecompressionStream) {
+                try {
+                  gzipStream = new GzipDecompressionStream(FORMAT_GZIP, { chunkSize });
+                } catch {
+                  gzipStream = UNDEFINED_VALUE;
+                }
+              }
+              if (!gzipStream) {
+                try {
+                  readable = pipeThroughCompressionStream(readable, useCompressionStream, { chunkSize, deflate64 }, DecompressionStream2, DecompressionStreamFallback, sourceErrors);
+                } catch (error) {
+                  if (deflate64 || outputSize === UNDEFINED_VALUE || !useCompressionStream && DecompressionStreamFallback) {
+                    throw mapMemoryError(error);
+                  }
+                  try {
+                    gzipStream = new DecompressionStream2(FORMAT_GZIP);
+                  } catch {
+                    throw mapMemoryError(error);
+                  }
+                }
+              }
+            }
+            if (gzipStream) {
+              gzipCrc32 = true;
+              readable = pipeThroughGzipDecompressionStream(readable, gzipStream, outputSize, crc32, sourceErrors);
+            } else {
+              readable = mapInflateStreamError(readable, sourceErrors);
+            }
+          }
+          if (checkCrc32 && !gzipCrc32) {
+            crc32Stream = new Crc32Stream();
+            readable = pipeThrough(readable, crc32Stream);
+          }
+          setReadable(this, readable, () => {
+            if (crc32Stream) {
+              const computedCrc32 = new DataView(crc32Stream.value.buffer).getUint32(0, false);
+              if (crc32 != computedCrc32) {
+                throw new Error(ERR_INVALID_CRC32);
+              }
+            }
+          });
+        }
+      };
+      formatSupportByStream = /* @__PURE__ */ new Map();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/codec-stream.js
+  var DEFAULT_CHUNK_SIZE2, MESSAGE_EVENT_TYPE, MESSAGE_START, MESSAGE_PULL, MESSAGE_DATA, MESSAGE_ACK_DATA, MESSAGE_CLOSE, CODEC_DEFLATE, CODEC_INFLATE, CodecStream, ChunkStream;
+  var init_codec_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/codec-stream.js"() {
+      init_constants();
+      init_zip_entry_stream();
+      DEFAULT_CHUNK_SIZE2 = 256 * 1024;
+      MESSAGE_EVENT_TYPE = "message";
+      MESSAGE_START = "start";
+      MESSAGE_PULL = "pull";
+      MESSAGE_DATA = "data";
+      MESSAGE_ACK_DATA = "ack";
+      MESSAGE_CLOSE = "close";
+      CODEC_DEFLATE = "deflate";
+      CODEC_INFLATE = "inflate";
+      CodecStream = class extends TransformStream {
+        constructor(options, config2) {
+          super({});
+          const codec = this;
+          const { codecType } = options;
+          let Stream2;
+          if (codecType.startsWith(CODEC_DEFLATE)) {
+            Stream2 = DeflateStream;
+          } else if (codecType.startsWith(CODEC_INFLATE)) {
+            Stream2 = InflateStream;
+          }
+          codec.outputSize = 0;
+          let inputSize = 0;
+          const stream = new Stream2(options, config2);
+          const readable = super.readable;
+          const inputSizeStream = new TransformStream({
+            transform(chunk, controller) {
+              if (chunk && chunk.length) {
+                inputSize += chunk.length;
+                controller.enqueue(chunk);
+              }
+            },
+            flush() {
+              Object.assign(codec, {
+                inputSize
+              });
+            }
+          });
+          const outputSizeStream = new TransformStream({
+            transform(chunk, controller) {
+              if (chunk && chunk.length) {
+                controller.enqueue(chunk);
+                codec.outputSize += chunk.length;
+                if (options.outputSize !== UNDEFINED_VALUE && codec.outputSize > options.outputSize) {
+                  throw new Error(ERR_INVALID_UNCOMPRESSED_SIZE);
+                }
+              }
+            },
+            flush() {
+              const { crc32 } = stream;
+              Object.assign(codec, {
+                crc32,
+                inputSize
+              });
+            }
+          });
+          Object.defineProperty(codec, "readable", {
+            get() {
+              return readable.pipeThrough(inputSizeStream).pipeThrough(stream).pipeThrough(outputSizeStream);
+            }
+          });
+        }
+      };
+      ChunkStream = class extends TransformStream {
+        constructor(chunkSize) {
+          const pendingChunks = [];
+          let pendingLength = 0;
+          let outputSize = 0;
+          if (!Number.isFinite(chunkSize) || chunkSize < 1) {
+            chunkSize = DEFAULT_CHUNK_SIZE2;
+          }
+          super({
+            transform(chunk, controller) {
+              pendingChunks.push(chunk);
+              pendingLength += chunk.length;
+              while (pendingLength > chunkSize) {
+                outputSize += chunkSize;
+                controller.enqueue(shiftChunk());
+              }
+            },
+            flush(controller) {
+              if (pendingLength) {
+                outputSize += pendingLength;
+                controller.enqueue(concatChunks(pendingChunks, pendingLength));
+              }
+            }
+          });
+          Object.defineProperty(this, "outputSize", {
+            get: () => outputSize
+          });
+          function shiftChunk() {
+            const result2 = new Uint8Array(chunkSize);
+            let resultOffset = 0;
+            while (resultOffset < chunkSize) {
+              const firstChunk = pendingChunks[0];
+              const remainingLength = chunkSize - resultOffset;
+              if (firstChunk.length <= remainingLength) {
+                result2.set(firstChunk, resultOffset);
+                resultOffset += firstChunk.length;
+                pendingChunks.shift();
+              } else {
+                result2.set(firstChunk.subarray(0, remainingLength), resultOffset);
+                pendingChunks[0] = firstChunk.subarray(remainingLength);
+                resultOffset += remainingLength;
+              }
+            }
+            pendingLength -= chunkSize;
+            return result2;
+          }
+          function concatChunks(chunks, length) {
+            const result2 = new Uint8Array(length);
+            let offset = 0;
+            for (const chunk of chunks) {
+              result2.set(chunk, offset);
+              offset += chunk.length;
+            }
+            return result2;
+          }
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/codec-worker.js
+  function setWebWorkerBackend(backend) {
+    webWorkerBackend = backend;
+  }
+  async function supportsDeflate(config2) {
+    const { CompressionStream: NativeStream, CompressionStreamFallback: FallbackStream } = config2;
+    if (FallbackStream && !FallbackStream.requiresModule) {
+      return true;
+    }
+    if (supportsDeflateRaw(NativeStream) || supportsGzip(NativeStream)) {
+      return true;
+    }
+    if (FallbackStream) {
+      return await loadModule(config2);
+    }
+    return false;
+  }
+  async function loadModule(config2) {
+    if (initModule) {
+      try {
+        await initModule(config2);
+        return true;
+      } catch {
+      }
+    }
+    return false;
+  }
+  function disableWebWorker(workerData) {
+    if (workerData.createWorker) {
+      createWorkerFailed = true;
+    } else {
+      webWorkerSupported = false;
+    }
+  }
+  async function callHandler(handler, ...parameters) {
+    try {
+      await handler(...parameters);
+    } catch {
+    }
+  }
+  function createWorkerInterface(workerData, config2) {
+    return {
+      run: () => runWorker(workerData, config2)
+    };
+  }
+  async function runWorker({ options, readable, writable, onTaskFinished, workerOptions }, config2) {
+    let codecStream, chunkStream, modulePromise;
+    try {
+      if (options.compressed && !options.format) {
+        const deflate = options.codecType.startsWith(CODEC_DEFLATE);
+        const FallbackStream = deflate ? config2.CompressionStreamFallback : config2.DecompressionStreamFallback;
+        const NativeStream = deflate ? config2.CompressionStream : config2.DecompressionStream;
+        if (!options.useCompressionStream) {
+          if (!await moduleLoaded() && (!FallbackStream || FallbackStream.requiresModule)) {
+            options.useCompressionStream = true;
+          }
+        } else if (FallbackStream && FallbackStream.requiresModule && !supportsDeflateRaw(NativeStream)) {
+          await moduleLoaded();
+        }
+      }
+      if (options.encrypted && !options.zipCrypto) {
+        await moduleLoaded();
+      }
+      codecStream = new CodecStream(options, config2);
+      chunkStream = new ChunkStream(getChunkSize(config2));
+      const { signal } = workerOptions.streamOptions;
+      await readable.pipeThrough(codecStream).pipeThrough(chunkStream).pipeTo(writable, { preventClose: true, preventAbort: true, signal });
+      const {
+        crc32,
+        inputSize,
+        outputSize
+      } = codecStream;
+      return {
+        crc32,
+        inputSize,
+        outputSize
+      };
+    } catch (error) {
+      if (codecStream) {
+        const outputSize = chunkStream ? chunkStream.outputSize : 0;
+        workerOptions.outputSize = outputSize;
+        if (isErrorObject(error)) {
+          try {
+            error.outputSize = outputSize;
+          } catch {
+          }
+        }
+      }
+      throw error;
+    } finally {
+      onTaskFinished();
+    }
+    function moduleLoaded() {
+      if (!modulePromise) {
+        modulePromise = loadModule(config2);
+      }
+      return modulePromise;
+    }
+  }
+  var ERR_WORKER_STARTUP_TIMEOUT, webWorkerSupported, createWorkerFailed, webWorkerBackend, initModule, CodecWorker, ProgressWatcherStream;
+  var init_codec_worker = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/codec-worker.js"() {
+      init_constants();
+      init_configuration();
+      init_error();
+      init_codec_stream();
+      ERR_WORKER_STARTUP_TIMEOUT = "Worker startup timeout";
+      initModule = () => {
+      };
+      CodecWorker = class {
+        constructor(workerData, { readable, writable }, workerOptions, onTaskFinished) {
+          const { options, config: config2, streamOptions, useWebWorkers, workerURI } = workerOptions;
+          let { createWorker } = workerOptions;
+          const { signal } = streamOptions;
+          if (createWorkerFailed) {
+            createWorker = UNDEFINED_VALUE;
+          }
+          Object.assign(workerData, {
+            busy: true,
+            generation: (workerData.generation || 0) + 1,
+            readable: readable.pipeThrough(new ChunkStream(getChunkSize(config2))).pipeThrough(new ProgressWatcherStream(streamOptions), { signal }),
+            writable,
+            options: Object.assign({}, options),
+            workerOptions,
+            workerURI,
+            createWorker,
+            terminate() {
+              return new Promise((resolve) => {
+                const { worker, busy } = workerData;
+                if (busy) {
+                  workerData.terminateResolvers = workerData.terminateResolvers || [];
+                  workerData.terminateResolvers.push(resolve);
+                } else {
+                  if (worker) {
+                    worker.terminate();
+                    workerData.worker = null;
+                  }
+                  resolve();
+                }
+                workerData.interface = null;
+              });
+            },
+            onTaskFinished() {
+              if (workerData.busy) {
+                const { terminateResolvers, worker } = workerData;
+                if (terminateResolvers) {
+                  workerData.terminateResolvers = null;
+                  if (worker) {
+                    workerData.terminated = true;
+                    worker.terminate();
+                  }
+                }
+                workerData.busy = false;
+                const pendingTasks = onTaskFinished(workerData);
+                if (terminateResolvers) {
+                  terminateResolvers.forEach((resolve) => resolve(pendingTasks));
+                }
+              }
+            }
+          });
+          if (webWorkerSupported === UNDEFINED_VALUE) {
+            webWorkerSupported = typeof Worker != UNDEFINED_TYPE;
+          }
+          return (useWebWorkers && webWorkerBackend && (webWorkerSupported && workerURI || createWorker) ? webWorkerBackend : createWorkerInterface)(workerData, config2);
+        }
+      };
+      ProgressWatcherStream = class extends TransformStream {
+        constructor({ onstart, onprogress, size, onend }) {
+          let chunkOffset = 0;
+          super({
+            async start() {
+              if (onstart) {
+                await callHandler(onstart, size);
+              }
+            },
+            async transform(chunk, controller) {
+              chunkOffset += chunk.length;
+              if (onprogress) {
+                await callHandler(onprogress, chunkOffset, size);
+              }
+              controller.enqueue(chunk);
+            },
+            async flush() {
+              if (onend) {
+                await callHandler(onend, chunkOffset);
+              }
+            }
+          });
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/codec-pool.js
+  async function runWorker2(stream, workerOptions) {
+    const { options, config: config2 } = workerOptions;
+    const { useWebWorkers, useCompressionStream, compressed, checkCrc32, computeCrc32, encrypted, format, codecURI } = options;
+    const { workerURI, createWorker, maxWorkers: maxWorkers2 } = config2;
+    if (format) {
+      if (codecURI) {
+        options.codecURI = resolveCodecURI(codecURI, config2.baseURI);
+      }
+      await ensureCodecStreams(format, options.codecURI);
+    }
+    const streamCopy = !compressed && !checkCrc32 && !computeCrc32 && !encrypted;
+    const workerSupported = format === UNDEFINED_VALUE || Boolean(options.codecURI);
+    workerOptions.useWebWorkers = !streamCopy && workerSupported && (useWebWorkers || useWebWorkers === UNDEFINED_VALUE && config2.useWebWorkers);
+    workerOptions.workerURI = workerOptions.useWebWorkers && workerURI ? workerURI : UNDEFINED_VALUE;
+    workerOptions.createWorker = workerOptions.useWebWorkers && createWorker ? createWorker : UNDEFINED_VALUE;
+    options.useCompressionStream = useCompressionStream || useCompressionStream === UNDEFINED_VALUE && config2.useCompressionStream;
+    return (await getWorker()).run();
+    async function getWorker() {
+      const workerData = pool.find((workerData2) => !workerData2.busy);
+      if (workerData) {
+        clearTerminateTimeout(workerData);
+        return new CodecWorker(workerData, stream, workerOptions, onTaskFinished);
+      } else if (pool.length < maxWorkers2) {
+        const workerData2 = { indexWorker };
+        indexWorker++;
+        pool.push(workerData2);
+        return new CodecWorker(workerData2, stream, workerOptions, onTaskFinished);
+      } else {
+        return new Promise((resolve) => {
+          pendingRequests.push({ resolve, stream, workerOptions });
+          starvationDelay = config2.workerStarvationTimeout;
+          armStarvationTimeout();
+        });
+      }
+    }
+    function onTaskFinished(workerData) {
+      clearStarvationTimeout();
+      if (workerData.terminated) {
+        workerData.terminated = false;
+        return runPendingRequestsInline();
+      } else if (pendingRequests.length) {
+        const [{ resolve, stream: stream2, workerOptions: workerOptions2 }] = pendingRequests.splice(0, 1);
+        resolve(new CodecWorker(workerData, stream2, workerOptions2, onTaskFinished));
+        armStarvationTimeout();
+      } else if (workerData.worker) {
+        clearTerminateTimeout(workerData);
+        terminateWorker2(workerData, workerOptions);
+      } else {
+        pool = pool.filter((data) => data != workerData);
+      }
+    }
+  }
+  function resolveCodecURI(codecURI, baseURI) {
+    try {
+      return new URL(codecURI, baseURI).toString();
+    } catch {
+      return codecURI;
+    }
+  }
+  function armStarvationTimeout() {
+    if (!starvationTimeout && pendingRequests.length && Number.isFinite(starvationDelay) && starvationDelay >= 0) {
+      starvationTimeout = setTimeout(onWorkerStarvation, starvationDelay);
+    }
+  }
+  function clearStarvationTimeout() {
+    if (starvationTimeout) {
+      clearTimeout(starvationTimeout);
+      starvationTimeout = null;
+    }
+  }
+  function onWorkerStarvation() {
+    starvationTimeout = null;
+    if (pendingRequests.length) {
+      const [{ resolve, stream, workerOptions }] = pendingRequests.splice(0, 1);
+      resolve(new CodecWorker({}, stream, getInlineWorkerOptions(workerOptions), onInlineTaskFinished));
+      armStarvationTimeout();
+    }
+  }
+  function runPendingRequestsInline() {
+    const tasks = pendingRequests.splice(0).map(({ resolve, stream, workerOptions }) => new Promise((resolveTask) => {
+      resolve(new CodecWorker({}, stream, getInlineWorkerOptions(workerOptions), () => {
+        onInlineTaskFinished();
+        resolveTask();
+      }));
+    }));
+    clearStarvationTimeout();
+    return Promise.all(tasks);
+  }
+  function getInlineWorkerOptions(workerOptions) {
+    return Object.assign({}, workerOptions, { useWebWorkers: false, workerURI: UNDEFINED_VALUE, createWorker: UNDEFINED_VALUE });
+  }
+  function onInlineTaskFinished() {
+    clearStarvationTimeout();
+    armStarvationTimeout();
+  }
+  function terminateWorker2(workerData, workerOptions) {
+    const { config: config2 } = workerOptions;
+    const { terminateWorkerTimeout } = config2;
+    if (Number.isFinite(terminateWorkerTimeout) && terminateWorkerTimeout >= 0) {
+      workerData.terminateTimeout = setTimeout(async () => {
+        pool = pool.filter((data) => data != workerData);
+        try {
+          await workerData.terminate();
+        } catch {
+        }
+      }, terminateWorkerTimeout);
+    }
+  }
+  function clearTerminateTimeout(workerData) {
+    const { terminateTimeout } = workerData;
+    if (terminateTimeout) {
+      clearTimeout(terminateTimeout);
+      workerData.terminateTimeout = null;
+    }
+  }
+  var pool, pendingRequests, starvationTimeout, starvationDelay, indexWorker;
+  var init_codec_pool = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/codec-pool.js"() {
+      init_constants();
+      init_codec_stream();
+      init_codec_registry();
+      init_codec_worker();
+      pool = [];
+      pendingRequests = [];
+      indexWorker = 0;
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/decode-cp437.js
+  function decodeCP437(stringValue) {
+    let result2 = "";
+    for (let indexCharacter = 0; indexCharacter < stringValue.length; indexCharacter++) {
+      result2 += CP437[stringValue[indexCharacter]];
+    }
+    return result2;
+  }
+  var CP437;
+  var init_decode_cp437 = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/decode-cp437.js"() {
+      CP437 = "\0☺☻♥♦♣♠•◘○◙♂♀♪♫☼►◄↕‼¶§▬↨↑↓→←∟↔▲▼ !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~⌂ÇüéâäàåçêëèïîìÄÅÉæÆôöòûùÿÖÜ¢£¥₧ƒáíóúñÑªº¿⌐¬½¼¡«»░▒▓│┤╡╢╖╕╣║╗╝╜╛┐└┴┬├─┼╞╟╚╔╩╦╠═╬╧╨╤╥╙╘╒╓╫╪┘┌█▄▌▐▀αßΓπΣσµτΦΘΩδ∞φε∩≡±≥≤⌠⌡÷≈°∙·√ⁿ²■ ".split("");
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/decode-text.js
+  function decodeText(value, encoding) {
+    return decode(value, encoding, true);
+  }
+  function isUTF8Text(value) {
+    if (value.some((byte) => byte > 127)) {
+      try {
+        new TextDecoder("utf-8", { fatal: true }).decode(value);
+        return true;
+      } catch {
+        return false;
+      }
+    } else {
+      return false;
+    }
+  }
+  function decode(value, encoding, ignoreBOM) {
+    if (encoding && encoding.trim().toLowerCase() == "cp437") {
+      return decodeCP437(value);
+    } else {
+      return new TextDecoder(encoding, { ignoreBOM }).decode(value);
+    }
+  }
+  var init_decode_text = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/decode-text.js"() {
+      init_decode_cp437();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/io.js
+  function probeBlobSliceReliability() {
+    blobSliceProbe = (async () => {
+      try {
+        const slicedBlob = new Blob([new Uint8Array(3)]).slice(1, 2);
+        const streamReader = slicedBlob.stream().getReader();
+        let streamedLength = 0;
+        let result2 = await streamReader.read();
+        while (!result2.done) {
+          streamedLength += result2.value.length;
+          result2 = await streamReader.read();
+        }
+        blobSliceReliable = streamedLength == 1;
+      } catch {
+        blobSliceReliable = false;
+      }
+    })();
+  }
+  function ownsWritable(writer) {
+    return Boolean(writer && writer.getData);
+  }
+  async function initStream(stream, initSize) {
+    if (stream.init && !stream.initialized) {
+      await stream.init(initSize);
+    } else {
+      return Promise.resolve();
+    }
+  }
+  async function initDiskReader(diskReader) {
+    diskReader = new GenericReader(diskReader);
+    await initStream(diskReader);
+    if (diskReader.size === UNDEFINED_VALUE || !diskReader.readUint8Array) {
+      diskReader = new BlobReader(await streamToBlob(diskReader.readable));
+      await initStream(diskReader);
+    }
+    return diskReader;
+  }
+  function readUint8Array(reader, offset, size) {
+    return reader.readUint8Array(offset, size);
+  }
+  function createReadable(reader, options) {
+    if (reader.createReadable) {
+      return reader.createReadable(options);
+    } else if (reader.readUint8Array) {
+      return Reader.prototype.createReadable.call(reader, options);
+    } else {
+      return reader.readable;
+    }
+  }
+  var ERR_ITERATOR_COMPLETED_TOO_SOON, ERR_WRITER_NOT_INITIALIZED, ERR_WRITER_SIZE_NOT_WRITABLE, DEFAULT_BUFFER_SIZE, DEFAULT_MAXIMUM_RANGE_SIZE, END_OF_CENTRAL_DIR_SEARCH_LENGTH, PROPERTY_NAME_WRITABLE, DISK_BOUNDARY, Stream, Reader, Writer, blobSliceReliable, blobSliceProbe, BlobReader, Uint8ArrayReader, Uint8ArrayWriter, SplitDataReader, SplitDataWriter, GenericReader, GenericWriter;
+  var init_io = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/io.js"() {
+      init_constants();
+      init_configuration();
+      init_array();
+      init_compatible_streams();
+      init_decode_text();
+      ERR_ITERATOR_COMPLETED_TOO_SOON = "Writer iterator completed too soon";
+      ERR_WRITER_NOT_INITIALIZED = "Writer not initialized";
+      ERR_WRITER_SIZE_NOT_WRITABLE = "Invalid writer (size must be writable)";
+      DEFAULT_BUFFER_SIZE = 256 * 1024;
+      DEFAULT_MAXIMUM_RANGE_SIZE = 16 * 1024 * 1024;
+      END_OF_CENTRAL_DIR_SEARCH_LENGTH = END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS;
+      PROPERTY_NAME_WRITABLE = "writable";
+      DISK_BOUNDARY = /* @__PURE__ */ Symbol();
+      Stream = class {
+        constructor() {
+          this.size = 0;
+        }
+        init() {
+          this.initialized = true;
+        }
+      };
+      Reader = class extends Stream {
+        get readable() {
+          return this.createReadable();
+        }
+        createReadable({ offset = 0, size, chunkSize = getChunkSize(getConfiguration()) } = {}) {
+          const reader = this;
+          let chunkOffset = 0;
+          chunkSize = normalizeChunkSize(chunkSize);
+          return new ReadableStream({
+            async pull(controller) {
+              const dataSize = size === UNDEFINED_VALUE ? chunkSize : Math.min(chunkSize, size - chunkOffset);
+              const data = await readUint8Array(reader, offset + chunkOffset, dataSize);
+              if (data.length) {
+                controller.enqueue(data);
+                chunkOffset += data.length;
+              }
+              if (size !== UNDEFINED_VALUE && chunkOffset >= size || !data.length && dataSize) {
+                controller.close();
+              }
+            }
+          });
+        }
+      };
+      Writer = class extends Stream {
+        constructor() {
+          super();
+          const writer = this;
+          const writable = new WritableStream({
+            write(chunk) {
+              if (!writer.initialized) {
+                throw new Error(ERR_WRITER_NOT_INITIALIZED);
+              }
+              return writer.writeUint8Array(toExactUint8Array(chunk));
+            }
+          });
+          Object.defineProperty(writer, PROPERTY_NAME_WRITABLE, {
+            get() {
+              return writable;
+            }
+          });
+        }
+        writeUint8Array() {
+        }
+      };
+      BlobReader = class extends Reader {
+        constructor(blob) {
+          super();
+          Object.assign(this, {
+            sourceBlob: blob,
+            size: blob.size
+          });
+          if (!blobSliceProbe) {
+            probeBlobSliceReliability();
+          }
+        }
+        createReadable(options) {
+          const reader = this;
+          const { sourceBlob, size } = reader;
+          const { offset = 0, size: readSize = size - offset } = options || {};
+          if (typeof sourceBlob.stream == FUNCTION_TYPE) {
+            if (!offset && readSize >= size) {
+              return toCompatibleReadable(sourceBlob.stream());
+            }
+            if (blobSliceReliable) {
+              return toCompatibleReadable(sourceBlob.slice(offset, offset + readSize).stream());
+            }
+          }
+          return super.createReadable(options);
+        }
+        async readUint8Array(offset, length) {
+          const reader = this;
+          const offsetEnd = offset + length;
+          const readsWholeBlob = !offset && offsetEnd >= reader.size;
+          const blob = readsWholeBlob ? reader.sourceBlob : reader.sourceBlob.slice(offset, offsetEnd);
+          let arrayBuffer = await blob.arrayBuffer();
+          const sliceIgnoredByBuggyImplementation = arrayBuffer.byteLength > length;
+          if (sliceIgnoredByBuggyImplementation) {
+            arrayBuffer = arrayBuffer.slice(offset, offsetEnd);
+          }
+          return new Uint8Array(arrayBuffer);
+        }
+      };
+      Uint8ArrayReader = class extends Reader {
+        constructor(array) {
+          super();
+          array = new Uint8Array(array.buffer, array.byteOffset, array.byteLength);
+          Object.assign(this, {
+            array,
+            size: array.length
+          });
+        }
+        readUint8Array(index, length) {
+          return this.array.slice(index, index + length);
+        }
+      };
+      Uint8ArrayWriter = class extends Writer {
+        constructor(defaultBufferSize) {
+          super();
+          this.defaultBufferSize = defaultBufferSize || DEFAULT_BUFFER_SIZE;
+        }
+        init(initSize = 0) {
+          Object.assign(this, {
+            offset: 0,
+            array: new Uint8Array(initSize > 0 ? initSize : this.defaultBufferSize)
+          });
+          super.init();
+        }
+        writeUint8Array(array) {
+          const writer = this;
+          const requiredLength = writer.offset + array.length;
+          if (requiredLength > writer.array.length) {
+            let newLength = writer.array.length ? writer.array.length * 2 : writer.defaultBufferSize;
+            while (newLength < requiredLength) {
+              newLength *= 2;
+            }
+            const previousArray = writer.array;
+            writer.array = new Uint8Array(newLength);
+            writer.array.set(previousArray);
+          }
+          writer.array.set(array, writer.offset);
+          writer.offset += array.length;
+        }
+        getData() {
+          if (this.offset === this.array.length) {
+            return this.array;
+          } else {
+            return this.array.slice(0, this.offset);
+          }
+        }
+      };
+      SplitDataReader = class extends Reader {
+        constructor(readers) {
+          super();
+          this.readers = readers;
+        }
+        async init() {
+          const reader = this;
+          reader.lastDiskNumber = 0;
+          const readers = reader.readers = await Promise.all(reader.readers.map(initDiskReader));
+          reader.diskOffsets = readers.map((diskReader) => {
+            const diskOffset = reader.size;
+            reader.size += diskReader.size;
+            return diskOffset;
+          });
+          super.init();
+        }
+        getDiskOffset(diskNumber) {
+          const { diskOffsets, size } = this;
+          const diskOffset = diskOffsets[diskNumber];
+          return diskOffset === UNDEFINED_VALUE ? size : diskOffset;
+        }
+        async readUint8Array(offset, length) {
+          const reader = this;
+          const { readers } = this;
+          let result2;
+          let currentDiskNumber = 0;
+          let currentReaderOffset = offset;
+          while (readers[currentDiskNumber] && currentReaderOffset >= readers[currentDiskNumber].size) {
+            currentReaderOffset -= readers[currentDiskNumber].size;
+            currentDiskNumber++;
+          }
+          const currentReader = readers[currentDiskNumber];
+          if (currentReader) {
+            const currentReaderSize = currentReader.size;
+            if (currentReaderOffset + length <= currentReaderSize) {
+              result2 = await readUint8Array(currentReader, currentReaderOffset, length);
+            } else {
+              const chunkLength = currentReaderSize - currentReaderOffset;
+              const firstPart = await readUint8Array(currentReader, currentReaderOffset, chunkLength);
+              const secondPart = await reader.readUint8Array(offset + chunkLength, length - chunkLength);
+              result2 = concat(firstPart, secondPart);
+            }
+          } else {
+            result2 = EMPTY_UINT8_ARRAY;
+          }
+          reader.lastDiskNumber = Math.max(currentDiskNumber, reader.lastDiskNumber);
+          return result2;
+        }
+      };
+      SplitDataWriter = class extends Stream {
+        constructor(writerGenerator, maxSize = 4294967295) {
+          super();
+          const writer = this;
+          Object.assign(writer, {
+            diskNumber: 0,
+            diskOffset: 0,
+            size: 0,
+            maxSize,
+            availableSize: maxSize
+          });
+          let diskSourceWriter, diskWritable, diskWriter;
+          const writable = new WritableStream({
+            async write(chunk) {
+              if (chunk === DISK_BOUNDARY) {
+                if (diskWriter) {
+                  await endDisk();
+                }
+                return;
+              }
+              const { availableSize } = writer;
+              if (!diskWriter) {
+                const { value, done } = await writerGenerator.next();
+                if (done && !value) {
+                  throw new Error(ERR_ITERATOR_COMPLETED_TOO_SOON);
+                } else {
+                  diskSourceWriter = new GenericWriter(value);
+                  diskSourceWriter.size = 0;
+                  if (diskSourceWriter.maxSize) {
+                    writer.maxSize = diskSourceWriter.maxSize;
+                  }
+                  writer.availableSize = writer.maxSize;
+                  await initStream(diskSourceWriter);
+                  diskWritable = diskSourceWriter.writable;
+                  diskWriter = diskWritable.getWriter();
+                }
+                await this.write(chunk);
+              } else if (chunk.length >= availableSize) {
+                await writeChunk(chunk.subarray(0, availableSize));
+                await endDisk();
+                if (chunk.length > availableSize) {
+                  await this.write(chunk.subarray(availableSize));
+                }
+              } else {
+                await writeChunk(chunk);
+              }
+            },
+            async close() {
+              if (diskWriter) {
+                await diskWriter.ready;
+                await closeDiskWriter();
+              }
+            },
+            async abort(reason) {
+              if (diskWriter) {
+                await diskWriter.abort(reason);
+              }
+            }
+          });
+          Object.defineProperty(writer, PROPERTY_NAME_WRITABLE, {
+            get() {
+              return writable;
+            }
+          });
+          async function writeChunk(chunk) {
+            const chunkLength = chunk.length;
+            if (chunkLength) {
+              await diskWriter.ready;
+              await diskWriter.write(chunk);
+              diskSourceWriter.size += chunkLength;
+              writer.availableSize -= chunkLength;
+            }
+          }
+          async function endDisk() {
+            await closeDiskWriter();
+            writer.diskOffset += diskSourceWriter.size;
+            writer.diskNumber++;
+            diskWriter = null;
+            writer.availableSize = writer.maxSize;
+          }
+          async function closeDiskWriter() {
+            await diskWriter.close();
+          }
+        }
+        async closeDisk() {
+          const streamWriter = this.writable.getWriter();
+          try {
+            await streamWriter.ready;
+            await streamWriter.write(DISK_BOUNDARY);
+          } finally {
+            streamWriter.releaseLock();
+          }
+        }
+      };
+      GenericReader = class {
+        constructor(reader) {
+          if (Array.isArray(reader)) {
+            reader = new SplitDataReader(reader);
+          }
+          if (reader instanceof ReadableStream || typeof reader.getReader == FUNCTION_TYPE) {
+            reader = {
+              readable: toCompatibleReadable(reader)
+            };
+          }
+          return reader;
+        }
+      };
+      GenericWriter = class {
+        constructor(writer) {
+          if (writer.writable === UNDEFINED_VALUE && typeof writer.next == FUNCTION_TYPE) {
+            writer = new SplitDataWriter(writer);
+          }
+          if (writer instanceof WritableStream || typeof writer.getWriter == FUNCTION_TYPE) {
+            writer = {
+              writable: toCompatibleWritable(writer)
+            };
+          }
+          try {
+            writer.size = writer.size === UNDEFINED_VALUE ? 0 : writer.size;
+          } catch {
+            throw new Error(ERR_WRITER_SIZE_NOT_WRITABLE);
+          }
+          return writer;
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/warnings.js
+  function addWarning(warnings, reason, filename) {
+    if (!warnings.some((warning) => warning.reason == reason)) {
+      const warning = { reason };
+      if (filename !== UNDEFINED_VALUE) {
+        warning.filename = filename;
+      }
+      warnings.push(warning);
+    }
+  }
+  var init_warnings = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/warnings.js"() {
+      init_constants();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/zip-entry.js
+  function getUserExtraField(extraField) {
+    if (extraField) {
+      const userExtraField = /* @__PURE__ */ new Map();
+      extraField.forEach((field, type) => {
+        if (!INTERPRETED_EXTRA_FIELD_TYPES.has(type)) {
+          userExtraField.set(type, field.data);
+        }
+      });
+      if (userExtraField.size) {
+        return userExtraField;
+      }
+    }
+  }
+  function getEncryptionOverhead(encrypted, zipCrypto, encryptionStrength) {
+    return encrypted ? zipCrypto ? 12 : 16 + encryptionStrength * 4 : 0;
+  }
+  var PROPERTY_NAME_FILENAME, PROPERTY_NAME_RAW_FILENAME, PROPERTY_NAME_COMMENT, PROPERTY_NAME_RAW_COMMENT, PROPERTY_NAME_UNCOMPRESSED_SIZE, PROPERTY_NAME_COMPRESSED_SIZE, PROPERTY_NAME_OFFSET, PROPERTY_NAME_DISK_NUMBER_START, PROPERTY_NAME_LAST_MODIFICATION_DATE, PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE, PROPERTY_NAME_LAST_ACCESS_DATE, PROPERTY_NAME_RAW_LAST_ACCESS_DATE, PROPERTY_NAME_CREATION_DATE, PROPERTY_NAME_RAW_CREATION_DATE, PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES, PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES, PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW, PROPERTY_NAME_MSDOS_ATTRIBUTES, PROPERTY_NAME_MS_DOS_COMPATIBLE, PROPERTY_NAME_ZIP64, PROPERTY_NAME_ENCRYPTED, PROPERTY_NAME_VERSION, PROPERTY_NAME_VERSION_MADE_BY, PROPERTY_NAME_ZIPCRYPTO, PROPERTY_NAME_DIRECTORY, PROPERTY_NAME_EXECUTABLE, PROPERTY_NAME_SYMLINK, PROPERTY_NAME_COMPRESSION_METHOD, PROPERTY_NAME_SIGNATURE, PROPERTY_NAME_CRC32, PROPERTY_NAME_EXTRA_FIELD, PROPERTY_NAME_EXTRA_FIELD_INFOZIP, PROPERTY_NAME_EXTRA_FIELD_UNIX, PROPERTY_NAME_EXTRA_FIELD_UNIX_TYPE1, PROPERTY_NAME_EXTRA_FIELD_PKWARE_UNIX, PROPERTY_NAME_UID, PROPERTY_NAME_GID, PROPERTY_NAME_UNIX_MODE, PROPERTY_NAME_SETUID, PROPERTY_NAME_SETGID, PROPERTY_NAME_STICKY, PROPERTY_NAME_BITFLAG, PROPERTY_NAME_RAW_BITFLAG, PROPERTY_NAME_FILENAME_LENGTH, PROPERTY_NAME_EXTRA_FIELD_LENGTH, PROPERTY_NAME_UNIX_EXTERNAL_UPPER, PROPERTY_NAME_FILENAME_UTF8, PROPERTY_NAME_COMMENT_UTF8, PROPERTY_NAME_RAW_EXTRA_FIELD, PROPERTY_NAME_EXTRA_FIELD_ZIP64, PROPERTY_NAME_EXTRA_FIELD_UNICODE_PATH, PROPERTY_NAME_EXTRA_FIELD_UNICODE_COMMENT, PROPERTY_NAME_EXTRA_FIELD_AES, PROPERTY_NAME_EXTRA_FIELD_NTFS, PROPERTY_NAME_EXTRA_FIELD_EXTENDED_TIMESTAMP, PROPERTY_NAME_EXTRA_FIELD_USDZ, PROPERTY_NAMES, Entry, INTERPRETED_EXTRA_FIELD_TYPES;
+  var init_zip_entry = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/zip-entry.js"() {
+      init_constants();
+      PROPERTY_NAME_FILENAME = "filename";
+      PROPERTY_NAME_RAW_FILENAME = "rawFilename";
+      PROPERTY_NAME_COMMENT = "comment";
+      PROPERTY_NAME_RAW_COMMENT = "rawComment";
+      PROPERTY_NAME_UNCOMPRESSED_SIZE = "uncompressedSize";
+      PROPERTY_NAME_COMPRESSED_SIZE = "compressedSize";
+      PROPERTY_NAME_OFFSET = "offset";
+      PROPERTY_NAME_DISK_NUMBER_START = "diskNumberStart";
+      PROPERTY_NAME_LAST_MODIFICATION_DATE = "lastModDate";
+      PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE = "rawLastModDate";
+      PROPERTY_NAME_LAST_ACCESS_DATE = "lastAccessDate";
+      PROPERTY_NAME_RAW_LAST_ACCESS_DATE = "rawLastAccessDate";
+      PROPERTY_NAME_CREATION_DATE = "creationDate";
+      PROPERTY_NAME_RAW_CREATION_DATE = "rawCreationDate";
+      PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES = "internalFileAttributes";
+      PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES = "externalFileAttributes";
+      PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW = "msdosAttributesRaw";
+      PROPERTY_NAME_MSDOS_ATTRIBUTES = "msdosAttributes";
+      PROPERTY_NAME_MS_DOS_COMPATIBLE = "msDosCompatible";
+      PROPERTY_NAME_ZIP64 = "zip64";
+      PROPERTY_NAME_ENCRYPTED = "encrypted";
+      PROPERTY_NAME_VERSION = "version";
+      PROPERTY_NAME_VERSION_MADE_BY = "versionMadeBy";
+      PROPERTY_NAME_ZIPCRYPTO = "zipCrypto";
+      PROPERTY_NAME_DIRECTORY = "directory";
+      PROPERTY_NAME_EXECUTABLE = "executable";
+      PROPERTY_NAME_SYMLINK = "symlink";
+      PROPERTY_NAME_COMPRESSION_METHOD = "compressionMethod";
+      PROPERTY_NAME_SIGNATURE = "signature";
+      PROPERTY_NAME_CRC32 = "crc32";
+      PROPERTY_NAME_EXTRA_FIELD = "extraField";
+      PROPERTY_NAME_EXTRA_FIELD_INFOZIP = "extraFieldInfoZip";
+      PROPERTY_NAME_EXTRA_FIELD_UNIX = "extraFieldUnix";
+      PROPERTY_NAME_EXTRA_FIELD_UNIX_TYPE1 = "extraFieldUnixType1";
+      PROPERTY_NAME_EXTRA_FIELD_PKWARE_UNIX = "extraFieldPkwareUnix";
+      PROPERTY_NAME_UID = "uid";
+      PROPERTY_NAME_GID = "gid";
+      PROPERTY_NAME_UNIX_MODE = "unixMode";
+      PROPERTY_NAME_SETUID = "setuid";
+      PROPERTY_NAME_SETGID = "setgid";
+      PROPERTY_NAME_STICKY = "sticky";
+      PROPERTY_NAME_BITFLAG = "bitFlag";
+      PROPERTY_NAME_RAW_BITFLAG = "rawBitFlag";
+      PROPERTY_NAME_FILENAME_LENGTH = "filenameLength";
+      PROPERTY_NAME_EXTRA_FIELD_LENGTH = "extraFieldLength";
+      PROPERTY_NAME_UNIX_EXTERNAL_UPPER = "unixExternalUpper";
+      PROPERTY_NAME_FILENAME_UTF8 = "filenameUTF8";
+      PROPERTY_NAME_COMMENT_UTF8 = "commentUTF8";
+      PROPERTY_NAME_RAW_EXTRA_FIELD = "rawExtraField";
+      PROPERTY_NAME_EXTRA_FIELD_ZIP64 = "extraFieldZip64";
+      PROPERTY_NAME_EXTRA_FIELD_UNICODE_PATH = "extraFieldUnicodePath";
+      PROPERTY_NAME_EXTRA_FIELD_UNICODE_COMMENT = "extraFieldUnicodeComment";
+      PROPERTY_NAME_EXTRA_FIELD_AES = "extraFieldAES";
+      PROPERTY_NAME_EXTRA_FIELD_NTFS = "extraFieldNTFS";
+      PROPERTY_NAME_EXTRA_FIELD_EXTENDED_TIMESTAMP = "extraFieldExtendedTimestamp";
+      PROPERTY_NAME_EXTRA_FIELD_USDZ = "extraFieldUSDZ";
+      PROPERTY_NAMES = [
+        PROPERTY_NAME_FILENAME,
+        PROPERTY_NAME_RAW_FILENAME,
+        PROPERTY_NAME_UNCOMPRESSED_SIZE,
+        PROPERTY_NAME_COMPRESSED_SIZE,
+        PROPERTY_NAME_LAST_MODIFICATION_DATE,
+        PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE,
+        PROPERTY_NAME_COMMENT,
+        PROPERTY_NAME_RAW_COMMENT,
+        PROPERTY_NAME_LAST_ACCESS_DATE,
+        PROPERTY_NAME_RAW_LAST_ACCESS_DATE,
+        PROPERTY_NAME_CREATION_DATE,
+        PROPERTY_NAME_RAW_CREATION_DATE,
+        PROPERTY_NAME_OFFSET,
+        PROPERTY_NAME_DISK_NUMBER_START,
+        PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES,
+        PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES,
+        PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW,
+        PROPERTY_NAME_MSDOS_ATTRIBUTES,
+        PROPERTY_NAME_MS_DOS_COMPATIBLE,
+        PROPERTY_NAME_ZIP64,
+        PROPERTY_NAME_ENCRYPTED,
+        PROPERTY_NAME_VERSION,
+        PROPERTY_NAME_VERSION_MADE_BY,
+        PROPERTY_NAME_ZIPCRYPTO,
+        PROPERTY_NAME_DIRECTORY,
+        PROPERTY_NAME_EXECUTABLE,
+        PROPERTY_NAME_SYMLINK,
+        PROPERTY_NAME_COMPRESSION_METHOD,
+        PROPERTY_NAME_SIGNATURE,
+        PROPERTY_NAME_CRC32,
+        PROPERTY_NAME_EXTRA_FIELD,
+        PROPERTY_NAME_EXTRA_FIELD_UNIX,
+        PROPERTY_NAME_EXTRA_FIELD_INFOZIP,
+        PROPERTY_NAME_EXTRA_FIELD_UNIX_TYPE1,
+        PROPERTY_NAME_EXTRA_FIELD_PKWARE_UNIX,
+        PROPERTY_NAME_UID,
+        PROPERTY_NAME_GID,
+        PROPERTY_NAME_UNIX_MODE,
+        PROPERTY_NAME_UNIX_EXTERNAL_UPPER,
+        PROPERTY_NAME_SETUID,
+        PROPERTY_NAME_SETGID,
+        PROPERTY_NAME_STICKY,
+        PROPERTY_NAME_BITFLAG,
+        PROPERTY_NAME_RAW_BITFLAG,
+        PROPERTY_NAME_FILENAME_LENGTH,
+        PROPERTY_NAME_EXTRA_FIELD_LENGTH,
+        PROPERTY_NAME_FILENAME_UTF8,
+        PROPERTY_NAME_COMMENT_UTF8,
+        PROPERTY_NAME_RAW_EXTRA_FIELD,
+        PROPERTY_NAME_EXTRA_FIELD_ZIP64,
+        PROPERTY_NAME_EXTRA_FIELD_UNICODE_PATH,
+        PROPERTY_NAME_EXTRA_FIELD_UNICODE_COMMENT,
+        PROPERTY_NAME_EXTRA_FIELD_AES,
+        PROPERTY_NAME_EXTRA_FIELD_NTFS,
+        PROPERTY_NAME_EXTRA_FIELD_EXTENDED_TIMESTAMP,
+        PROPERTY_NAME_EXTRA_FIELD_USDZ
+      ];
+      Entry = class {
+        constructor(data) {
+          PROPERTY_NAMES.forEach((name) => this[name] = data[name]);
+        }
+      };
+      INTERPRETED_EXTRA_FIELD_TYPES = /* @__PURE__ */ new Set([
+        EXTRAFIELD_TYPE_ZIP64,
+        EXTRAFIELD_TYPE_AES,
+        EXTRAFIELD_TYPE_NTFS,
+        EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP,
+        EXTRAFIELD_TYPE_UNICODE_PATH,
+        EXTRAFIELD_TYPE_UNICODE_COMMENT,
+        EXTRAFIELD_TYPE_USDZ,
+        EXTRAFIELD_TYPE_INFOZIP,
+        EXTRAFIELD_TYPE_UNIX,
+        EXTRAFIELD_TYPE_UNIX_TYPE1,
+        EXTRAFIELD_TYPE_PKWARE_UNIX
+      ]);
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/zip-reader.js
+  var zip_reader_exports = {};
+  __export(zip_reader_exports, {
+    ERR_AMBIGUOUS_ARCHIVE: () => ERR_AMBIGUOUS_ARCHIVE,
+    ERR_BAD_FORMAT: () => ERR_BAD_FORMAT,
+    ERR_CENTRAL_DIRECTORY_NOT_FOUND: () => ERR_CENTRAL_DIRECTORY_NOT_FOUND,
+    ERR_CODEC_OUT_OF_MEMORY: () => ERR_CODEC_OUT_OF_MEMORY,
+    ERR_ENCRYPTED: () => ERR_ENCRYPTED,
+    ERR_ENCRYPTED_CENTRAL_DIRECTORY: () => ERR_ENCRYPTED_CENTRAL_DIRECTORY,
+    ERR_ENTRY_DATA_OUT_OF_BOUNDS: () => ERR_ENTRY_DATA_OUT_OF_BOUNDS,
+    ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND: () => ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND,
+    ERR_EOCDR_NOT_FOUND: () => ERR_EOCDR_NOT_FOUND,
+    ERR_EXTRAFIELD_ZIP64_NOT_FOUND: () => ERR_EXTRAFIELD_ZIP64_NOT_FOUND,
+    ERR_INVALID_AUTHENTICATION_CODE: () => ERR_INVALID_AUTHENTICATION_CODE,
+    ERR_INVALID_COMPRESSED_DATA: () => ERR_INVALID_COMPRESSED_DATA,
+    ERR_INVALID_CRC32: () => ERR_INVALID_CRC32,
+    ERR_INVALID_FILENAME_VALIDATION: () => ERR_INVALID_FILENAME_VALIDATION,
+    ERR_INVALID_MAX_APPENDED_DATA_SIZE: () => ERR_INVALID_MAX_APPENDED_DATA_SIZE,
+    ERR_INVALID_PASSWORD: () => ERR_INVALID_PASSWORD,
+    ERR_INVALID_STRICTNESS: () => ERR_INVALID_STRICTNESS,
+    ERR_INVALID_UNCOMPRESSED_SIZE: () => ERR_INVALID_UNCOMPRESSED_SIZE,
+    ERR_LOCAL_FILE_HEADER_NOT_FOUND: () => ERR_LOCAL_FILE_HEADER_NOT_FOUND,
+    ERR_OVERLAPPING_ENTRY: () => ERR_OVERLAPPING_ENTRY,
+    ERR_SPLIT_ZIP_FILE: () => ERR_SPLIT_ZIP_FILE,
+    ERR_UNSAFE_FILENAME: () => ERR_UNSAFE_FILENAME,
+    ERR_UNSUPPORTED_COMPRESSION: () => ERR_UNSUPPORTED_COMPRESSION,
+    ERR_UNSUPPORTED_ENCRYPTION: () => ERR_UNSUPPORTED_ENCRYPTION,
+    ERR_UNSUPPORTED_UINT64: () => ERR_UNSUPPORTED_UINT64,
+    ERR_WORKER_STARTUP_TIMEOUT: () => ERR_WORKER_STARTUP_TIMEOUT,
+    WARNING_APPENDED_DATA: () => WARNING_APPENDED_DATA,
+    WARNING_COMPRESSED_PATCHED_DATA: () => WARNING_COMPRESSED_PATCHED_DATA,
+    WARNING_DUPLICATE_FILENAME: () => WARNING_DUPLICATE_FILENAME,
+    WARNING_MALFORMED_EXTRA_FIELD: () => WARNING_MALFORMED_EXTRA_FIELD,
+    WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET: () => WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET,
+    WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG: () => WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG,
+    WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD: () => WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD,
+    WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES: () => WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES,
+    WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME: () => WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME,
+    WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY: () => WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY,
+    WARNING_MISSING_ZIP64_EXTRA_FIELD: () => WARNING_MISSING_ZIP64_EXTRA_FIELD,
+    WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY: () => WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY,
+    WARNING_PREPENDED_CENTRAL_DIRECTORY: () => WARNING_PREPENDED_CENTRAL_DIRECTORY,
+    WARNING_PREPENDED_DATA: () => WARNING_PREPENDED_DATA,
+    WARNING_TRAILING_CENTRAL_DIRECTORY_DATA: () => WARNING_TRAILING_CENTRAL_DIRECTORY_DATA,
+    WARNING_UNKNOWN_VERSION: () => WARNING_UNKNOWN_VERSION,
+    WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA: () => WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA,
+    WARNING_UNSORTED_CENTRAL_DIRECTORY: () => WARNING_UNSORTED_CENTRAL_DIRECTORY,
+    WARNING_WRAPPED_ENTRIES_COUNT: () => WARNING_WRAPPED_ENTRIES_COUNT,
+    ZipReader: () => ZipReader,
+    ZipReaderStream: () => ZipReaderStream,
+    getEntryDataDescriptorLength: () => getEntryDataDescriptorLength,
+    isZipFile: () => isZipFile
+  });
+  function createEntryStream(entry, pendingEntries2) {
+    const { readable, writable } = new TransformStream();
+    let dataReader;
+    const entryStream = {
+      cancel: async (reason) => {
+        pendingEntries2.delete(entryStream);
+        await (dataReader ? dataReader.cancel(reason) : readable.cancel(reason));
+      }
+    };
+    entryStream.readable = new ReadableStream({
+      async pull(controller) {
+        if (!dataReader) {
+          dataReader = readable.getReader();
+          pendingEntries2.add(entryStream);
+          getData();
+        }
+        const { done, value } = await dataReader.read();
+        if (done) {
+          controller.close();
+        } else {
+          controller.enqueue(value);
+        }
+      },
+      cancel: (reason) => entryStream.cancel(reason)
+    }, { highWaterMark: 0 });
+    return entryStream;
+    async function getData() {
+      try {
+        await entry.getData(writable, { preventClose: false });
+      } catch (error) {
+        try {
+          await writable.abort(error);
+        } catch {
+        }
+      } finally {
+        pendingEntries2.delete(entryStream);
+      }
+    }
+  }
+  async function isZipFile(reader, options = {}) {
+    reader = new GenericReader(reader);
+    await initStream(reader);
+    if (reader.size === UNDEFINED_VALUE || !reader.readUint8Array) {
+      reader = new BlobReader(await streamToBlob(reader.readable));
+      await initStream(reader);
+    }
+    if (reader.size < END_OF_CENTRAL_DIR_LENGTH) {
+      return false;
+    }
+    const strictness = getStrictness(options, {});
+    const rejectAmbiguousEndOfDirectory = strictness != STRICTNESS_TOLERANT;
+    const maxAppendedDataSize = getMaxAppendedDataSize(options[OPTION_MAX_APPENDED_DATA_SIZE], strictness);
+    const { endOfDirectoryInfo, endOfDirectoryReachingEndCount } = await findEndOfCentralDirectory(reader, rejectAmbiguousEndOfDirectory, maxAppendedDataSize);
+    if (!endOfDirectoryInfo || strictness == STRICTNESS_STRICT && endOfDirectoryReachingEndCount > 1) {
+      return false;
+    }
+    const commentLength = getUint16(getDataView(endOfDirectoryInfo), 20);
+    const appendedDataOffset = endOfDirectoryInfo.offset + END_OF_CENTRAL_DIR_LENGTH + commentLength;
+    return reader.size - appendedDataOffset <= maxAppendedDataSize;
+  }
+  function detectEncryptedCentralDirectory(directoryView) {
+    return directoryView.byteLength >= 4 && getUint32(directoryView, 0) == ARCHIVE_EXTRA_DATA_SIGNATURE;
+  }
+  function getWrappedFilesLength(directoryView, directoryArray, offset) {
+    let wrappedFilesLength = 0;
+    while (offset + CENTRAL_FILE_HEADER_LENGTH <= directoryArray.length && getUint32(directoryView, offset) == CENTRAL_FILE_HEADER_SIGNATURE) {
+      offset += CENTRAL_FILE_HEADER_LENGTH + getUint16(directoryView, offset + 28) + getUint16(directoryView, offset + 30) + getUint16(directoryView, offset + 32);
+      wrappedFilesLength++;
+    }
+    return wrappedFilesLength % (MAX_16_BITS + 1) ? 0 : wrappedFilesLength;
+  }
+  function pointsAtDirectory(reader, offset) {
+    return startsWithSignature(reader, offset, CENTRAL_FILE_HEADER_SIGNATURE);
+  }
+  async function startsWithSignature(reader, offset, signature) {
+    if (offset < 0 || offset + 4 > reader.size) {
+      return false;
+    }
+    const signatureArray = await readUint8Array(reader, offset, 4);
+    return getUint32(getDataView(signatureArray), 0) == signature;
+  }
+  async function findDigitalSignatureRecordOffset(reader, endOffset) {
+    const startOffset = Math.max(0, endOffset - (6 + MAX_16_BITS));
+    const tailArray = await readUint8Array(reader, startOffset, endOffset - startOffset);
+    const tailView = getDataView(tailArray);
+    for (let indexByte = tailArray.length - 6; indexByte >= 0; indexByte--) {
+      if (getUint32(tailView, indexByte) == DIGITAL_SIGNATURE_RECORD_SIGNATURE && indexByte + 6 + getUint16(tailView, indexByte + 4) == tailArray.length) {
+        return startOffset + indexByte;
+      }
+    }
+  }
+  async function findZip64EndOfDirectoryOffset(reader, endOffset) {
+    const startOffset = Math.max(0, endOffset - (ZIP64_END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS));
+    const tailArray = await readUint8Array(reader, startOffset, endOffset - startOffset);
+    const tailView = getDataView(tailArray);
+    for (let indexByte = tailArray.length - ZIP64_END_OF_CENTRAL_DIR_LENGTH; indexByte >= 0; indexByte--) {
+      if (getUint32(tailView, indexByte) == ZIP64_END_OF_CENTRAL_DIR_SIGNATURE && indexByte + 12 + Number(tailView.getBigUint64(indexByte + 4, true)) == tailArray.length) {
+        return startOffset + indexByte;
+      }
+    }
+  }
+  async function probeLocalHeaders(reader, directoryArray, directoryView, offsetDelta) {
+    let result2 = { localHeaderFound: false, shiftedLocalHeaderFound: false };
+    let recordOffset = 0;
+    while (recordOffset + CENTRAL_FILE_HEADER_LENGTH <= directoryArray.length && getUint32(directoryView, recordOffset) == CENTRAL_FILE_HEADER_SIGNATURE) {
+      const localHeaderOffset = getLocalHeaderOffset(directoryArray, directoryView, recordOffset);
+      if (localHeaderOffset !== UNDEFINED_VALUE) {
+        const localHeaderFound = await startsWithSignature(reader, localHeaderOffset, LOCAL_FILE_HEADER_SIGNATURE);
+        const shiftedLocalHeaderFound = await startsWithSignature(reader, localHeaderOffset + offsetDelta, LOCAL_FILE_HEADER_SIGNATURE);
+        if (!recordOffset) {
+          result2 = { localHeaderFound, shiftedLocalHeaderFound };
+        }
+        if (localHeaderFound != shiftedLocalHeaderFound) {
+          return { localHeaderFound, shiftedLocalHeaderFound };
+        }
+      }
+      recordOffset += CENTRAL_FILE_HEADER_LENGTH + getUint16(directoryView, recordOffset + 28) + getUint16(directoryView, recordOffset + 30) + getUint16(directoryView, recordOffset + 32);
+    }
+    return result2;
+  }
+  function getLocalHeaderOffset(directoryArray, directoryView, recordOffset) {
+    const localHeaderOffset = getUint32(directoryView, recordOffset + 42);
+    if (localHeaderOffset != MAX_32_BITS) {
+      return localHeaderOffset;
+    }
+    let offsetExtraField = recordOffset + CENTRAL_FILE_HEADER_LENGTH + getUint16(directoryView, recordOffset + 28);
+    const endExtraField = Math.min(offsetExtraField + getUint16(directoryView, recordOffset + 30), directoryArray.length);
+    while (offsetExtraField + 4 <= endExtraField) {
+      const type = getUint16(directoryView, offsetExtraField);
+      const size = getUint16(directoryView, offsetExtraField + 2);
+      if (type == EXTRAFIELD_TYPE_ZIP64) {
+        let offsetValue = offsetExtraField + 4;
+        if (getUint32(directoryView, recordOffset + 24) == MAX_32_BITS) {
+          offsetValue += 8;
+        }
+        if (getUint32(directoryView, recordOffset + 20) == MAX_32_BITS) {
+          offsetValue += 8;
+        }
+        return offsetValue + 8 <= endExtraField ? getBigUint64(directoryView, offsetValue) : UNDEFINED_VALUE;
+      }
+      offsetExtraField += 4 + size;
+    }
+    return UNDEFINED_VALUE;
+  }
+  function readDigitalSignature(signatureRecordArray) {
+    if (signatureRecordArray.length >= 6) {
+      const signatureRecordView = getDataView(signatureRecordArray);
+      if (getUint32(signatureRecordView, 0) == DIGITAL_SIGNATURE_RECORD_SIGNATURE) {
+        const signatureDataLength = getUint16(signatureRecordView, 4);
+        if (6 + signatureDataLength <= signatureRecordArray.length) {
+          return new Uint8Array(signatureRecordArray.subarray(6, 6 + signatureDataLength));
+        }
+      }
+    }
+  }
+  function getEncryptedDirectoryDataLength(directoryEncryptionInfo, declaredDirectoryDataLength, directoryDataLength) {
+    const encryptedDirectoryDataLength = directoryEncryptionInfo && directoryEncryptionInfo.compressedSize ? directoryEncryptionInfo.compressedSize : declaredDirectoryDataLength;
+    return encryptedDirectoryDataLength > 0 && encryptedDirectoryDataLength <= directoryDataLength ? encryptedDirectoryDataLength : directoryDataLength;
+  }
+  function getDirectoryEncryptionInfo(rawExtensibleData) {
+    const directoryEncryptionInfo = { rawExtensibleData };
+    if (rawExtensibleData.length >= 28) {
+      const extensibleDataView = getDataView(rawExtensibleData);
+      const hashDataLength = getUint16(extensibleDataView, 26);
+      Object.assign(directoryEncryptionInfo, {
+        compressionMethod: getUint16(extensibleDataView, 0),
+        compressedSize: getBigUint64(extensibleDataView, 2),
+        uncompressedSize: getBigUint64(extensibleDataView, 10),
+        encryptionAlgorithm: getUint16(extensibleDataView, 18),
+        bitLength: getUint16(extensibleDataView, 20),
+        flags: getUint16(extensibleDataView, 22),
+        hashAlgorithm: getUint16(extensibleDataView, 24),
+        hashData: rawExtensibleData.subarray(28, 28 + hashDataLength)
+      });
+    }
+    return directoryEncryptionInfo;
+  }
+  async function readLocalHeader(zipEntry, fileEntry, options) {
+    if (zipEntry.zip64ExtraFieldMissing) {
+      throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
+    }
+    const { reader, diskNumberStart, offset } = zipEntry;
+    const localDirectory = fileEntry.localDirectory = {};
+    const warnings = fileEntry.warnings = [];
+    const localHeaderOffset = getDiskOffset(reader, diskNumberStart) + offset;
+    const dataArray = await readUint8Array(reader, localHeaderOffset, HEADER_SIZE);
+    const dataView = getDataView(dataArray);
+    if (dataArray.length < HEADER_SIZE || getUint32(dataView, 0) != LOCAL_FILE_HEADER_SIGNATURE) {
+      throw new Error(ERR_LOCAL_FILE_HEADER_NOT_FOUND);
+    }
+    readCommonHeader(localDirectory, dataView, 4);
+    const {
+      extraFieldLength,
+      filenameLength
+    } = localDirectory;
+    localDirectory.dataOffset = localHeaderOffset + HEADER_SIZE + filenameLength + extraFieldLength;
+    const checkLocalDirectoryOption = getOptionValue(zipEntry, options, OPTION_CHECK_LOCAL_DIRECTORY);
+    const entryStrictness = getStrictness(options, zipEntry.options);
+    const checkLocalDirectory = getCheckLocalDirectory(checkLocalDirectoryOption, entryStrictness);
+    const checkLocalFilenameOption = getOptionValue(zipEntry, options, OPTION_CHECK_LOCAL_FILENAME);
+    const checkLocalFilename = getCheckLocalFilename(
+      checkLocalFilenameOption === UNDEFINED_VALUE ? checkLocalDirectoryOption : checkLocalFilenameOption,
+      entryStrictness
+    );
+    let rawLocalFilename = EMPTY_UINT8_ARRAY;
+    if (checkLocalFilename && (filenameLength || extraFieldLength)) {
+      const trailingDataArray = await readUint8Array(reader, localHeaderOffset + HEADER_SIZE, filenameLength + extraFieldLength);
+      rawLocalFilename = trailingDataArray.subarray(0, filenameLength);
+      localDirectory.rawExtraField = trailingDataArray.subarray(filenameLength);
+    } else {
+      localDirectory.rawExtraField = extraFieldLength ? await readUint8Array(reader, localHeaderOffset + HEADER_SIZE + filenameLength, extraFieldLength) : EMPTY_UINT8_ARRAY;
+    }
+    if (checkLocalFilename) {
+      localDirectory.rawFilename = rawLocalFilename;
+    }
+    if (readCommonFooter(zipEntry, localDirectory, dataView, 4, true)) {
+      addWarning(warnings, WARNING_MALFORMED_EXTRA_FIELD);
+    }
+    validateLocalDirectory(zipEntry, localDirectory, rawLocalFilename, checkLocalFilename, checkLocalDirectory ? UNDEFINED_VALUE : warnings);
+    const { lastAccessDate, creationDate, uid, gid } = localDirectory;
+    if (lastAccessDate && fileEntry.lastAccessDate === UNDEFINED_VALUE) {
+      fileEntry.lastAccessDate = lastAccessDate;
+    }
+    if (creationDate && fileEntry.creationDate === UNDEFINED_VALUE) {
+      fileEntry.creationDate = creationDate;
+    }
+    if (uid !== UNDEFINED_VALUE && fileEntry.uid === UNDEFINED_VALUE) {
+      fileEntry.uid = uid;
+    }
+    if (gid !== UNDEFINED_VALUE && fileEntry.gid === UNDEFINED_VALUE) {
+      fileEntry.gid = gid;
+    }
+    return { offset: localHeaderOffset, checkLocalDirectory, localDirectory, warnings };
+  }
+  function readCommonHeader(directory, dataView, offset) {
+    const rawBitFlag = directory.rawBitFlag = getUint16(dataView, offset + 2);
+    const encrypted = (rawBitFlag & BITFLAG_ENCRYPTED) == BITFLAG_ENCRYPTED;
+    const rawLastModDate = getUint32(dataView, offset + 6);
+    Object.assign(directory, {
+      encrypted,
+      version: getUint16(dataView, offset),
+      bitFlag: {
+        level: (rawBitFlag & BITFLAG_LEVEL) >> 1,
+        dataDescriptor: (rawBitFlag & BITFLAG_DATA_DESCRIPTOR) == BITFLAG_DATA_DESCRIPTOR,
+        strongEncryption: Boolean(rawBitFlag & BITFLAG_STRONG_ENCRYPTION),
+        languageEncodingFlag: (rawBitFlag & BITFLAG_LANG_ENCODING_FLAG) == BITFLAG_LANG_ENCODING_FLAG
+      },
+      rawLastModDate,
+      lastModDate: getDate(rawLastModDate),
+      filenameLength: getUint16(dataView, offset + 22),
+      extraFieldLength: getUint16(dataView, offset + 24)
+    });
+  }
+  function readCommonFooter(fileEntry, directory, dataView, offset, localDirectory) {
+    const { rawExtraField } = directory;
+    const extraField = directory.extraField = /* @__PURE__ */ new Map();
+    const rawExtraFieldView = getDataView(rawExtraField);
+    let offsetExtraField = 0;
+    let malformedExtraField = false;
+    try {
+      while (offsetExtraField < rawExtraField.length) {
+        const type = getUint16(rawExtraFieldView, offsetExtraField);
+        const size = getUint16(rawExtraFieldView, offsetExtraField + 2);
+        extraField.set(type, {
+          type,
+          data: rawExtraField.slice(offsetExtraField + 4, offsetExtraField + 4 + size)
+        });
+        offsetExtraField += 4 + size;
+      }
+    } catch {
+      malformedExtraField = true;
+    }
+    if (offsetExtraField > rawExtraField.length) {
+      malformedExtraField = true;
+    }
+    const compressionMethod = getUint16(dataView, offset + 4);
+    Object.assign(directory, {
+      signature: getUint32(dataView, offset + HEADER_OFFSET_SIGNATURE),
+      crc32: getUint32(dataView, offset + HEADER_OFFSET_SIGNATURE),
+      compressedSize: getUint32(dataView, offset + HEADER_OFFSET_COMPRESSED_SIZE),
+      uncompressedSize: getUint32(dataView, offset + HEADER_OFFSET_UNCOMPRESSED_SIZE)
+    });
+    const extraFieldZip64 = extraField.get(EXTRAFIELD_TYPE_ZIP64);
+    let extraFieldZip64Missing;
+    if (extraFieldZip64) {
+      if (!readExtraFieldZip64(extraFieldZip64, directory, localDirectory)) {
+        malformedExtraField = true;
+      }
+      directory.extraFieldZip64 = extraFieldZip64;
+    } else if (ZIP64_PROPERTIES.some(([propertyName, max]) => directory[propertyName] == max)) {
+      if (localDirectory) {
+        malformedExtraField = true;
+      } else {
+        extraFieldZip64Missing = true;
+      }
+    }
+    const extraFieldUnicodePath = extraField.get(EXTRAFIELD_TYPE_UNICODE_PATH);
+    if (extraFieldUnicodePath) {
+      readExtraFieldUnicode(extraFieldUnicodePath, PROPERTY_NAME_FILENAME, PROPERTY_NAME_RAW_FILENAME, directory, fileEntry);
+      directory.extraFieldUnicodePath = extraFieldUnicodePath;
+    }
+    const extraFieldUnicodeComment = extraField.get(EXTRAFIELD_TYPE_UNICODE_COMMENT);
+    if (extraFieldUnicodeComment) {
+      readExtraFieldUnicode(extraFieldUnicodeComment, PROPERTY_NAME_COMMENT, PROPERTY_NAME_RAW_COMMENT, directory, fileEntry);
+      directory.extraFieldUnicodeComment = extraFieldUnicodeComment;
+    }
+    const extraFieldAES = extraField.get(EXTRAFIELD_TYPE_AES);
+    if (extraFieldAES && (compressionMethod == COMPRESSION_METHOD_AES || directory.encrypted) && extraFieldAES.data.length >= 7) {
+      readExtraFieldAES(extraFieldAES, directory, compressionMethod);
+      directory.extraFieldAES = extraFieldAES;
+    } else {
+      if (extraFieldAES) {
+        malformedExtraField = true;
+      }
+      directory.compressionMethod = compressionMethod;
+    }
+    const extraFieldPkwareUnix = extraField.get(EXTRAFIELD_TYPE_PKWARE_UNIX);
+    if (extraFieldPkwareUnix) {
+      readExtraFieldUnixDates(extraFieldPkwareUnix, directory);
+      directory.extraFieldPkwareUnix = extraFieldPkwareUnix;
+    }
+    const extraFieldUnixType1 = extraField.get(EXTRAFIELD_TYPE_UNIX_TYPE1);
+    if (extraFieldUnixType1) {
+      readExtraFieldUnixDates(extraFieldUnixType1, directory);
+      directory.extraFieldUnixType1 = extraFieldUnixType1;
+    }
+    const extraFieldExtendedTimestamp = extraField.get(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
+    if (extraFieldExtendedTimestamp) {
+      readExtraFieldExtendedTimestamp(extraFieldExtendedTimestamp, directory, localDirectory);
+      directory.extraFieldExtendedTimestamp = extraFieldExtendedTimestamp;
+    }
+    const extraFieldNTFS = extraField.get(EXTRAFIELD_TYPE_NTFS);
+    if (extraFieldNTFS) {
+      readExtraFieldNTFS(extraFieldNTFS, directory);
+      directory.extraFieldNTFS = extraFieldNTFS;
+    }
+    const extraFieldInfoZip = extraField.get(EXTRAFIELD_TYPE_INFOZIP);
+    let unixIdsRead;
+    if (extraFieldInfoZip) {
+      unixIdsRead = readExtraFieldUnix(extraFieldInfoZip, directory, true);
+      directory.extraFieldInfoZip = extraFieldInfoZip;
+    }
+    const extraFieldUnix = extraField.get(EXTRAFIELD_TYPE_UNIX);
+    if (extraFieldUnix) {
+      readExtraFieldUnix(extraFieldUnix, unixIdsRead ? {} : directory, false);
+      directory.extraFieldUnix = extraFieldUnix;
+    }
+    const extraFieldUSDZ = extraField.get(EXTRAFIELD_TYPE_USDZ);
+    if (extraFieldUSDZ) {
+      directory.extraFieldUSDZ = extraFieldUSDZ;
+    }
+    if (extraFieldZip64Missing) {
+      throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
+    }
+    return malformedExtraField;
+  }
+  function readExtraFieldZip64(extraFieldZip64, directory, localDirectory) {
+    directory.zip64 = true;
+    const extraFieldView = getDataView(extraFieldZip64.data);
+    const missingProperties = ZIP64_PROPERTIES.filter(([propertyName, max]) => directory[propertyName] == max);
+    const requiredLength = missingProperties.reduce((length, [, max]) => length + ZIP64_EXTRACTION[max].bytes, 0);
+    if (extraFieldZip64.data.length < requiredLength) {
+      if (localDirectory) {
+        return false;
+      }
+      throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
+    }
+    const values = [];
+    try {
+      for (let indexMissingProperty = 0, offset = 0; indexMissingProperty < missingProperties.length; indexMissingProperty++) {
+        const [, max] = missingProperties[indexMissingProperty];
+        const extraction = ZIP64_EXTRACTION[max];
+        values.push(extraction.getValue(extraFieldView, offset));
+        offset += extraction.bytes;
+      }
+    } catch (error) {
+      if (localDirectory) {
+        return false;
+      }
+      throw error;
+    }
+    missingProperties.forEach(([propertyName], indexMissingProperty) => {
+      directory[propertyName] = extraFieldZip64[propertyName] = values[indexMissingProperty];
+    });
+    return true;
+  }
+  function readExtraFieldUnicode(extraFieldUnicode, propertyName, rawPropertyName, directory, fileEntry) {
+    if (extraFieldUnicode.data.length < 5) {
+      extraFieldUnicode.valid = false;
+      return;
+    }
+    const extraFieldView = getDataView(extraFieldUnicode.data);
+    const computedCrc32 = new Crc32();
+    computedCrc32.append(fileEntry[rawPropertyName]);
+    const computedCrc32View = getDataView(new Uint8Array(4));
+    computedCrc32View.setUint32(0, computedCrc32.get(), true);
+    const nameCrc32 = getUint32(extraFieldView, 1);
+    const version = getUint8(extraFieldView, 0);
+    Object.assign(extraFieldUnicode, {
+      version,
+      [propertyName]: decodeText(extraFieldUnicode.data.subarray(5)),
+      valid: version == 1 && !fileEntry.bitFlag.languageEncodingFlag && nameCrc32 == getUint32(computedCrc32View, 0)
+    });
+    if (extraFieldUnicode.valid) {
+      directory[propertyName] = extraFieldUnicode[propertyName];
+      directory[propertyName + PROPERTY_NAME_UTF8_SUFFIX] = true;
+    }
+  }
+  function readExtraFieldAES(extraFieldAES, directory, compressionMethod) {
+    const extraFieldView = getDataView(extraFieldAES.data);
+    const strength = getUint8(extraFieldView, 4);
+    Object.assign(extraFieldAES, {
+      vendorVersion: getUint8(extraFieldView, 0),
+      vendorId: getUint8(extraFieldView, 2),
+      strength,
+      originalCompressionMethod: compressionMethod,
+      compressionMethod: getUint16(extraFieldView, 5)
+    });
+    directory.compressionMethod = extraFieldAES.compressionMethod;
+    if (extraFieldAES.vendorVersion != VENDOR_VERSION_AE_1) {
+      directory.crc32 = UNDEFINED_VALUE;
+    }
+  }
+  function readExtraFieldNTFS(extraFieldNTFS, directory) {
+    const extraFieldView = getDataView(extraFieldNTFS.data);
+    let offsetExtraField = 4;
+    let tag1Data;
+    try {
+      while (offsetExtraField < extraFieldNTFS.data.length && !tag1Data) {
+        const tagValue = getUint16(extraFieldView, offsetExtraField);
+        const attributeSize = getUint16(extraFieldView, offsetExtraField + 2);
+        if (tagValue == EXTRAFIELD_TYPE_NTFS_TAG1) {
+          tag1Data = extraFieldNTFS.data.slice(offsetExtraField + 4, offsetExtraField + 4 + attributeSize);
+        }
+        offsetExtraField += 4 + attributeSize;
+      }
+    } catch {
+    }
+    if (tag1Data && tag1Data.length == 24) {
+      const tag1View = getDataView(tag1Data);
+      const rawLastModDate = tag1View.getBigUint64(0, true);
+      const rawLastAccessDate = tag1View.getBigUint64(8, true);
+      const rawCreationDate = tag1View.getBigUint64(16, true);
+      Object.assign(extraFieldNTFS, {
+        rawLastModDate,
+        rawLastAccessDate,
+        rawCreationDate
+      });
+      const lastModDate = getDateNTFS(rawLastModDate);
+      const lastAccessDate = getDateNTFS(rawLastAccessDate);
+      const creationDate = getDateNTFS(rawCreationDate);
+      const extraFieldData = { lastModDate, lastAccessDate, creationDate };
+      Object.assign(extraFieldNTFS, extraFieldData);
+      Object.assign(directory, extraFieldData, { rawLastAccessDate, rawCreationDate });
+    }
+  }
+  function readExtraFieldUnixDates(extraField, directory) {
+    if (extraField.data.length < 8) {
+      return;
+    }
+    const extraFieldView = getDataView(extraField.data);
+    const lastAccessDate = new Date((getUint32(extraFieldView, 0) | 0) * 1e3);
+    const lastModDate = new Date((getUint32(extraFieldView, 4) | 0) * 1e3);
+    const extraFieldData = { lastAccessDate, lastModDate };
+    if (extraField.data.length >= 12) {
+      extraFieldData.uid = getUint16(extraFieldView, 8);
+      extraFieldData.gid = getUint16(extraFieldView, 10);
+    }
+    Object.assign(extraField, extraFieldData);
+    Object.assign(directory, extraFieldData);
+  }
+  function readExtraFieldUnix(extraField, directory, isInfoZip) {
+    try {
+      const view = getDataView(extraField.data);
+      let uid, gid;
+      if (isInfoZip) {
+        let offset = 0;
+        const version = getUint8(view, offset++);
+        const uidSize = getUint8(view, offset++);
+        uid = unpackUnixId(extraField.data.subarray(offset, offset + uidSize));
+        offset += uidSize;
+        const gidSize = getUint8(view, offset++);
+        gid = unpackUnixId(extraField.data.subarray(offset, offset + gidSize));
+        Object.assign(extraField, { version, uid, gid });
+      } else if (extraField.data.length >= 4) {
+        uid = getUint16(view, 0);
+        gid = getUint16(view, 2);
+        Object.assign(extraField, { uid, gid });
+      }
+      if (uid !== UNDEFINED_VALUE) {
+        directory.uid = uid;
+      }
+      if (gid !== UNDEFINED_VALUE) {
+        directory.gid = gid;
+      }
+      return uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE;
+    } catch {
+    }
+  }
+  function unpackUnixId(bytes) {
+    const buffer = new Uint8Array(4);
+    buffer.set(bytes, 0);
+    const view = new DataView(buffer.buffer, buffer.byteOffset, 4);
+    return view.getUint32(0, true);
+  }
+  function readExtraFieldExtendedTimestamp(extraFieldExtendedTimestamp, directory, localDirectory) {
+    if (!extraFieldExtendedTimestamp.data.length) {
+      return;
+    }
+    const extraFieldView = getDataView(extraFieldExtendedTimestamp.data);
+    const flags = getUint8(extraFieldView, 0);
+    const timeProperties = [];
+    const timeRawProperties = [];
+    if (localDirectory) {
+      if ((flags & 1) == 1) {
+        timeProperties.push(PROPERTY_NAME_LAST_MODIFICATION_DATE);
+        timeRawProperties.push(PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE);
+      }
+      if ((flags & 2) == 2) {
+        timeProperties.push(PROPERTY_NAME_LAST_ACCESS_DATE);
+        timeRawProperties.push(PROPERTY_NAME_RAW_LAST_ACCESS_DATE);
+      }
+      if ((flags & 4) == 4) {
+        timeProperties.push(PROPERTY_NAME_CREATION_DATE);
+        timeRawProperties.push(PROPERTY_NAME_RAW_CREATION_DATE);
+      }
+    } else if (extraFieldExtendedTimestamp.data.length >= 5) {
+      timeProperties.push(PROPERTY_NAME_LAST_MODIFICATION_DATE);
+      timeRawProperties.push(PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE);
+    }
+    let offset = 1;
+    timeProperties.forEach((propertyName, indexProperty) => {
+      if (extraFieldExtendedTimestamp.data.length >= offset + 4) {
+        const time = getUint32(extraFieldView, offset);
+        directory[propertyName] = extraFieldExtendedTimestamp[propertyName] = new Date((time | 0) * 1e3);
+        const rawPropertyName = timeRawProperties[indexProperty];
+        extraFieldExtendedTimestamp[rawPropertyName] = time;
+      }
+      offset += 4;
+    });
+  }
+  async function detectOverlappingEntry({
+    reader,
+    fileEntry,
+    index,
+    offset,
+    crc32,
+    compressedSize,
+    uncompressedSize,
+    dataOffset,
+    dataDescriptor,
+    extraFieldZip64,
+    readRanges
+  }) {
+    let dataDescriptorLength = 0;
+    if (dataDescriptor) {
+      const zip64 = Boolean(extraFieldZip64);
+      const localDataDescriptor = await readLocalDataDescriptor(reader, dataOffset + compressedSize, { crc32, compressedSize, uncompressedSize, zip64 });
+      if (localDataDescriptor) {
+        fileEntry.localDirectory.dataDescriptor = localDataDescriptor;
+        dataDescriptorLength = getDataDescriptorLength(localDataDescriptor.zip64, localDataDescriptor.signature);
+      } else {
+        dataDescriptorLength = getDataDescriptorLength(zip64, false);
+      }
+    }
+    const range = {
+      start: offset,
+      end: dataOffset + compressedSize + dataDescriptorLength,
+      fileEntry
+    };
+    const { indexes, sortedRanges, pendingRanges } = readRanges;
+    if (!indexes.has(index)) {
+      const overlappingRange = findOverlappingRange(sortedRanges, range) || pendingRanges.find((otherRange) => rangesOverlap(range, otherRange));
+      if (overlappingRange) {
+        const error = new Error(ERR_OVERLAPPING_ENTRY);
+        error.overlappingEntry = overlappingRange.fileEntry;
+        throw error;
+      }
+      indexes.add(index);
+      pendingRanges.push(range);
+      if (pendingRanges.length * pendingRanges.length > sortedRanges.length) {
+        pendingRanges.sort((range2, otherRange) => range2.start - otherRange.start);
+        readRanges.sortedRanges = mergeRanges(sortedRanges, pendingRanges);
+        pendingRanges.length = 0;
+      }
+    }
+  }
+  function findOverlappingRange(sortedRanges, range) {
+    let low = 0;
+    let high = sortedRanges.length;
+    while (low < high) {
+      const middle = low + high >>> 1;
+      if (sortedRanges[middle].start < range.start) {
+        low = middle + 1;
+      } else {
+        high = middle;
+      }
+    }
+    const previousRange = sortedRanges[low - 1];
+    const nextRange = sortedRanges[low];
+    if (previousRange && rangesOverlap(range, previousRange)) {
+      return previousRange;
+    }
+    if (nextRange && rangesOverlap(range, nextRange)) {
+      return nextRange;
+    }
+  }
+  function rangesOverlap(range, otherRange) {
+    return range.start < otherRange.end && otherRange.start < range.end;
+  }
+  function mergeRanges(sortedRanges, pendingRanges) {
+    const mergedRanges = [];
+    let indexSorted = 0;
+    let indexPending = 0;
+    while (indexSorted < sortedRanges.length || indexPending < pendingRanges.length) {
+      if (indexPending == pendingRanges.length || indexSorted < sortedRanges.length && sortedRanges[indexSorted].start < pendingRanges[indexPending].start) {
+        mergedRanges.push(sortedRanges[indexSorted++]);
+      } else {
+        mergedRanges.push(pendingRanges[indexPending++]);
+      }
+    }
+    return mergedRanges;
+  }
+  async function readLocalDataDescriptor(reader, offset, { crc32, compressedSize, uncompressedSize, zip64 }) {
+    const maxLength = DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH + DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH;
+    const length = Math.min(maxLength, Math.max(0, reader.size - offset));
+    const dataDescriptorArray = length ? await readUint8Array(reader, offset, length) : EMPTY_UINT8_ARRAY;
+    const dataDescriptorView = getDataView(dataDescriptorArray);
+    const candidates = [[zip64, true], [zip64, false], [!zip64, true], [!zip64, false]].map(([zip64Layout, signature]) => readDataDescriptor(dataDescriptorView, zip64Layout, signature)).filter((candidate) => candidate && candidate.compressedSize == compressedSize && candidate.uncompressedSize == uncompressedSize);
+    return candidates.find((candidate) => candidate.crc32 == crc32) || candidates[0] || readDataDescriptor(dataDescriptorView, zip64, true) || readDataDescriptor(dataDescriptorView, zip64, false);
+  }
+  async function getEntryDataDescriptorLength(reader, offset, { crc32, compressedSize, uncompressedSize, extraFieldZip64 }) {
+    const dataDescriptor = await readLocalDataDescriptor(reader, offset, { crc32, compressedSize, uncompressedSize, zip64: Boolean(extraFieldZip64) });
+    if (dataDescriptor && dataDescriptor.compressedSize == compressedSize && dataDescriptor.uncompressedSize == uncompressedSize) {
+      return getDataDescriptorLength(dataDescriptor.zip64, dataDescriptor.signature);
+    }
+  }
+  function readDataDescriptor(dataDescriptorView, zip64, signature) {
+    const offset = signature ? DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH : 0;
+    if (dataDescriptorView.byteLength < getDataDescriptorLength(zip64, signature) || signature && getUint32(dataDescriptorView, 0) != DATA_DESCRIPTOR_RECORD_SIGNATURE) {
+      return UNDEFINED_VALUE;
+    }
+    const crc32 = getUint32(dataDescriptorView, offset);
+    let compressedSize;
+    let uncompressedSize;
+    try {
+      if (zip64) {
+        compressedSize = getBigUint64(dataDescriptorView, offset + 4);
+        uncompressedSize = getBigUint64(dataDescriptorView, offset + 12);
+      } else {
+        compressedSize = getUint32(dataDescriptorView, offset + 4);
+        uncompressedSize = getUint32(dataDescriptorView, offset + 8);
+      }
+    } catch {
+      return UNDEFINED_VALUE;
+    }
+    return { signature, zip64, crc32, compressedSize, uncompressedSize };
+  }
+  function getDataDescriptorLength(zip64, signature) {
+    return (zip64 ? DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH : DATA_DESCRIPTOR_RECORD_LENGTH) + (signature ? DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH : 0);
+  }
+  function getDiskOffset(reader, diskNumber) {
+    return reader.getDiskOffset ? reader.getDiskOffset(diskNumber) : 0;
+  }
+  async function startsWithSplitZipSignature(reader) {
+    return await getFirstSignature(reader) == SPLIT_ZIP_FILE_SIGNATURE;
+  }
+  async function startsWithSplitZipMarker(reader) {
+    const signature = await getFirstSignature(reader);
+    return signature == SPLIT_ZIP_FILE_SIGNATURE || signature == TEMPORARY_SPLIT_ZIP_FILE_SIGNATURE;
+  }
+  async function getFirstSignature(reader) {
+    const signatureArray = await readUint8Array(reader, 0, SPLIT_ZIP_FILE_SIGNATURE_LENGTH);
+    return getUint32(getDataView(signatureArray));
+  }
+  function isStrictnessValue(value) {
+    return value === STRICTNESS_STRICT || value === STRICTNESS_BALANCED || value === STRICTNESS_TOLERANT;
+  }
+  function getDecodableOutputSize(outputSize, compressedSize, compressed) {
+    return Math.min(outputSize, compressed ? compressedSize * MAX_DEFLATE_EXPANSION_RATIO : compressedSize);
+  }
+  function getStrictness(options, inheritedOptions) {
+    return resolveStrictness(options, resolveStrictness(inheritedOptions, STRICTNESS_BALANCED));
+  }
+  function resolveStrictness(options, inheritedStrictness) {
+    const strictness = options[OPTION_STRICTNESS];
+    if (strictness !== UNDEFINED_VALUE) {
+      if (!isStrictnessValue(strictness)) {
+        throw new Error(ERR_INVALID_STRICTNESS);
+      }
+      return strictness;
+    }
+    const checkAmbiguity = options[OPTION_CHECK_AMBIGUITY];
+    if (checkAmbiguity === UNDEFINED_VALUE) {
+      return inheritedStrictness;
+    }
+    if (checkAmbiguity) {
+      return STRICTNESS_STRICT;
+    }
+    return inheritedStrictness == STRICTNESS_TOLERANT ? STRICTNESS_TOLERANT : STRICTNESS_BALANCED;
+  }
+  function getCheckLocalDirectory(checkLocalDirectory, strictness) {
+    if (checkLocalDirectory === UNDEFINED_VALUE) {
+      return strictness != STRICTNESS_TOLERANT;
+    }
+    return Boolean(checkLocalDirectory);
+  }
+  function getCheckLocalFilename(checkLocalFilename, strictness) {
+    if (checkLocalFilename === UNDEFINED_VALUE) {
+      return strictness == STRICTNESS_STRICT;
+    }
+    return Boolean(checkLocalFilename);
+  }
+  function getFilenameValidation(filenameValidation, strictness) {
+    if (filenameValidation === UNDEFINED_VALUE) {
+      return strictness;
+    }
+    if (!isStrictnessValue(filenameValidation)) {
+      throw new Error(ERR_INVALID_FILENAME_VALIDATION);
+    }
+    return filenameValidation;
+  }
+  function isUnsafeFilename(filename, filenameValidation) {
+    if (filenameValidation == STRICTNESS_TOLERANT) {
+      return false;
+    }
+    const pathParts = filename.split("/");
+    if (pathParts.length > 1 && pathParts[pathParts.length - 1] === "") {
+      pathParts.pop();
+    }
+    if (PARENT_DIRECTORY_REGEXP.test(filename) || filename.startsWith("/") || filename.startsWith("\\") || DRIVE_LETTER_REGEXP.test(filename)) {
+      return true;
+    }
+    return filenameValidation == STRICTNESS_STRICT && (pathParts.includes(".") || pathParts.includes("") || filename.includes("\0"));
+  }
+  function getMaxAppendedDataSize(maxAppendedDataSize, strictness) {
+    if (maxAppendedDataSize !== UNDEFINED_VALUE) {
+      const size = toNumber(maxAppendedDataSize);
+      if (typeof size != NUMBER_TYPE || Number.isNaN(size) || size < 0) {
+        throw new Error(ERR_INVALID_MAX_APPENDED_DATA_SIZE);
+      }
+      return size;
+    }
+    if (strictness == STRICTNESS_STRICT) {
+      return 0;
+    }
+    if (strictness == STRICTNESS_TOLERANT) {
+      return Infinity;
+    }
+    return MAX_16_BITS;
+  }
+  async function findEndOfCentralDirectory(reader, rejectAmbiguous, maxAppendedDataSize) {
+    const { size } = reader;
+    const anchoredLength = Math.min(size, END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS);
+    const remoteProbeBudget = { remaining: MAX_END_OF_CENTRAL_DIR_PROBES };
+    let endOfDirectoryInfo;
+    let plausibleEndOfDirectoryInfo;
+    let endOfDirectoryReachingEndCount = 0;
+    for await (const [anchoredView, anchoredOffset, anchoredArray, indexByte, offset] of scanEndOfCentralDirectory(reader, anchoredLength)) {
+      const commentLength = getUint16(anchoredView, indexByte + 20);
+      if (offset + END_OF_CENTRAL_DIR_LENGTH + commentLength == size) {
+        const reachability = await getCentralDirectoryReachability(reader, anchoredView, anchoredOffset, indexByte, offset, size, remoteProbeBudget);
+        if (reachability == CENTRAL_DIRECTORY_REACHABLE) {
+          if (!endOfDirectoryInfo) {
+            endOfDirectoryInfo = getEndOfCentralDirectoryInfo(anchoredArray, indexByte, offset);
+          }
+          endOfDirectoryReachingEndCount++;
+          if (!rejectAmbiguous || endOfDirectoryReachingEndCount > 1) {
+            break;
+          }
+        } else if (reachability == CENTRAL_DIRECTORY_PLAUSIBLE && !plausibleEndOfDirectoryInfo) {
+          plausibleEndOfDirectoryInfo = getEndOfCentralDirectoryInfo(anchoredArray, indexByte, offset);
+        }
+      }
+    }
+    if (!endOfDirectoryInfo) {
+      endOfDirectoryInfo = plausibleEndOfDirectoryInfo;
+    }
+    if (!endOfDirectoryInfo) {
+      endOfDirectoryInfo = await seekEndOfCentralDirectory(reader, maxAppendedDataSize, remoteProbeBudget);
+    }
+    return { endOfDirectoryInfo, endOfDirectoryReachingEndCount };
+  }
+  async function seekEndOfCentralDirectory(reader, maxAppendedDataSize, remoteProbeBudget) {
+    const { size } = reader;
+    const searchLength = Math.min(size, maxAppendedDataSize == Infinity ? size : END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS + maxAppendedDataSize);
+    let firstSignatureInfo, plausibleInfo;
+    for await (const [searchView, searchOffset, searchArray, indexByte, offset] of scanEndOfCentralDirectory(reader, searchLength)) {
+      const record = getEndOfCentralDirectoryInfo(searchArray, indexByte, offset);
+      if (!firstSignatureInfo) {
+        firstSignatureInfo = record;
+      }
+      const reachability = await getCentralDirectoryReachability(reader, searchView, searchOffset, indexByte, offset, size, remoteProbeBudget);
+      if (reachability == CENTRAL_DIRECTORY_REACHABLE) {
+        return record;
+      }
+      if (reachability == CENTRAL_DIRECTORY_PLAUSIBLE && !plausibleInfo) {
+        plausibleInfo = record;
+      }
+    }
+    return plausibleInfo || firstSignatureInfo;
+  }
+  async function* scanEndOfCentralDirectory(reader, scanLength) {
+    const scanOffset = reader.size - scanLength;
+    const scanArray = await readUint8Array(reader, scanOffset, scanLength);
+    const scanView = getDataView(scanArray);
+    for (let indexByte = scanArray.length - END_OF_CENTRAL_DIR_LENGTH; indexByte >= 0; indexByte--) {
+      if (getUint32(scanView, indexByte) == END_OF_CENTRAL_DIR_SIGNATURE) {
+        yield [scanView, scanOffset, scanArray, indexByte, scanOffset + indexByte];
+      }
+    }
+  }
+  function getEndOfCentralDirectoryInfo(scanArray, indexByte, offset) {
+    return { offset, buffer: new Uint8Array(scanArray.subarray(indexByte, indexByte + END_OF_CENTRAL_DIR_LENGTH)).buffer };
+  }
+  async function getCentralDirectoryReachability(reader, view, anchoredOffset, indexByte, offset, size, remoteProbeBudget) {
+    const filesLength = getUint16(view, indexByte + 10);
+    const directoryDataLength = getUint32(view, indexByte + 12);
+    const directoryDataOffset = getUint32(view, indexByte + 16);
+    if (filesLength == MAX_16_BITS || directoryDataLength == MAX_32_BITS || directoryDataOffset == MAX_32_BITS) {
+      const locatorSignature = await readSignature(reader, view, anchoredOffset, offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH, size, remoteProbeBudget);
+      return locatorSignature == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE ? CENTRAL_DIRECTORY_REACHABLE : CENTRAL_DIRECTORY_UNREACHABLE;
+    }
+    if (!filesLength && !directoryDataLength) {
+      return CENTRAL_DIRECTORY_PLAUSIBLE;
+    }
+    const directoryDiskNumber = getUint16(view, indexByte + 6);
+    for (const centralDirectoryOffset of [offset - directoryDataLength, getDiskOffset(reader, directoryDiskNumber) + directoryDataOffset]) {
+      if (await readSignature(reader, view, anchoredOffset, centralDirectoryOffset, size, remoteProbeBudget) == CENTRAL_FILE_HEADER_SIGNATURE) {
+        return CENTRAL_DIRECTORY_REACHABLE;
+      }
+    }
+    return CENTRAL_DIRECTORY_UNREACHABLE;
+  }
+  async function readSignature(reader, view, anchoredOffset, signatureOffset, size, remoteProbeBudget) {
+    if (signatureOffset < 0 || signatureOffset + 4 > size) {
+      return UNDEFINED_VALUE;
+    }
+    if (signatureOffset >= anchoredOffset) {
+      return getUint32(view, signatureOffset - anchoredOffset);
+    }
+    if (remoteProbeBudget.remaining > 0) {
+      remoteProbeBudget.remaining--;
+      const signatureArray = await readUint8Array(reader, signatureOffset, 4);
+      return getUint32(getDataView(signatureArray), 0);
+    }
+    return UNDEFINED_VALUE;
+  }
+  function validateLocalDirectory(zipEntry, localDirectory, rawLocalFilename, checkLocalFilename, warnings) {
+    const { rawFilename } = zipEntry;
+    const reject = !warnings;
+    const maskedLocalDirectory = zipEntry.decryptedDirectory && (localDirectory.rawBitFlag & BITFLAG_MASKED_LOCAL_HEADERS) == BITFLAG_MASKED_LOCAL_HEADERS;
+    if (checkLocalFilename && !maskedLocalDirectory && (rawLocalFilename.length != rawFilename.length || rawLocalFilename.some((byteValue, indexByte) => byteValue != rawFilename[indexByte]))) {
+      reportAmbiguity(reject, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME);
+    }
+    if ((localDirectory.rawBitFlag & BITFLAG_AMBIGUITY_MASK) != (zipEntry.rawBitFlag & BITFLAG_AMBIGUITY_MASK)) {
+      reportAmbiguity(reject, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG);
+    }
+    if (localDirectory.compressionMethod != zipEntry.compressionMethod) {
+      reportAmbiguity(reject, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD);
+    }
+    if (!localDirectory.bitFlag.dataDescriptor && !maskedLocalDirectory && (localDirectory.crc32 || localDirectory.compressedSize || localDirectory.uncompressedSize) && (localDirectory.crc32 != zipEntry.crc32 || localDirectory.compressedSize != zipEntry.compressedSize || localDirectory.uncompressedSize != zipEntry.uncompressedSize)) {
+      reportAmbiguity(reject, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES);
+    }
+  }
+  function validateDataDescriptor(zipEntry, localDirectory, warnings) {
+    const { dataDescriptor } = localDirectory;
+    const maskedLocalDirectory = zipEntry.decryptedDirectory && (localDirectory.rawBitFlag & BITFLAG_MASKED_LOCAL_HEADERS) == BITFLAG_MASKED_LOCAL_HEADERS;
+    if (dataDescriptor && !maskedLocalDirectory && (zipEntry.crc32 !== UNDEFINED_VALUE && dataDescriptor.crc32 != zipEntry.crc32 || dataDescriptor.compressedSize != zipEntry.compressedSize || dataDescriptor.uncompressedSize != zipEntry.uncompressedSize)) {
+      reportAmbiguity(!warnings, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES);
+    }
+  }
+  function reportAmbiguity(reject, warnings, reason) {
+    if (reject) {
+      throwAmbiguousArchive(reason);
+    } else {
+      addWarning(warnings, reason);
+    }
+  }
+  function throwAmbiguousArchive(reason) {
+    const error = new Error(ERR_AMBIGUOUS_ARCHIVE);
+    error.reason = reason;
+    throw error;
+  }
+  function getOptionValue(zipReader, options, name) {
+    return options[name] === UNDEFINED_VALUE ? zipReader.options[name] : options[name];
+  }
+  function getFunctionOptionValue(zipReader, options, name) {
+    return checkFunctionOption(getOptionValue(zipReader, options, name));
+  }
+  function getDate(timeRaw) {
+    const date = (timeRaw & 4294901760) >> 16, time = timeRaw & MAX_16_BITS;
+    const result2 = new Date(1980 + ((date & 65024) >> 9), ((date & 480) >> 5) - 1, date & 31, (time & 63488) >> 11, (time & 2016) >> 5, (time & 31) * 2, 0);
+    return result2 < MIN_DATE ? MIN_DATE : result2;
+  }
+  function getDateNTFS(timeRaw) {
+    return new Date(Number(timeRaw / BigInt(1e4) - BigInt(116444736e5)));
+  }
+  function getUint8(view, offset) {
+    return view.getUint8(offset);
+  }
+  function getUint16(view, offset) {
+    return view.getUint16(offset, true);
+  }
+  function getUint32(view, offset) {
+    return view.getUint32(offset, true);
+  }
+  function getBigUint64(view, offset) {
+    const value = view.getBigUint64(offset, true);
+    if (value > MAX_SAFE_UINT64) {
+      throw new Error(ERR_UNSUPPORTED_UINT64);
+    }
+    return Number(value);
+  }
+  var ERR_BAD_FORMAT, ERR_EOCDR_NOT_FOUND, ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND, ERR_CENTRAL_DIRECTORY_NOT_FOUND, ERR_ENCRYPTED, ERR_SPLIT_ZIP_FILE, ERR_ENTRY_DATA_OUT_OF_BOUNDS, ERR_AMBIGUOUS_ARCHIVE, ERR_ENCRYPTED_CENTRAL_DIRECTORY, ERR_UNSAFE_FILENAME, ERR_INVALID_STRICTNESS, ERR_INVALID_FILENAME_VALIDATION, ERR_INVALID_MAX_APPENDED_DATA_SIZE, ERR_UNSUPPORTED_UINT64, WARNING_UNSORTED_CENTRAL_DIRECTORY, WARNING_UNKNOWN_VERSION, WARNING_COMPRESSED_PATCHED_DATA, WARNING_MALFORMED_EXTRA_FIELD, WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA, WARNING_WRAPPED_ENTRIES_COUNT, WARNING_APPENDED_DATA, WARNING_PREPENDED_DATA, WARNING_PREPENDED_CENTRAL_DIRECTORY, WARNING_TRAILING_CENTRAL_DIRECTORY_DATA, WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET, WARNING_MISSING_ZIP64_EXTRA_FIELD, WARNING_DUPLICATE_FILENAME, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY, WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY, WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME, WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG, WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD, WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES, MAX_KNOWN_VERSION, CHARSET_UTF8, PROPERTY_NAME_UTF8_SUFFIX, CHARSET_CP437, BITFLAG_AMBIGUITY_MASK, VENDOR_VERSION_AE_1, ZIP64_PROPERTIES, ZIP64_EXTRACTION, MAX_SAFE_UINT64, MAX_END_OF_CENTRAL_DIR_PROBES, MAX_DEFLATE_EXPANSION_RATIO, CENTRAL_DIRECTORY_UNREACHABLE, CENTRAL_DIRECTORY_PLAUSIBLE, CENTRAL_DIRECTORY_REACHABLE, ZipReader, ZipReaderStream, ZipEntry;
+  var init_zip_reader = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/zip-reader.js"() {
+      init_constants();
+      init_configuration();
+      init_codec_registry();
+      init_codec_pool();
+      init_io();
+      init_decode_text();
+      init_array();
+      init_warnings();
+      init_compatible_streams();
+      init_error();
+      init_crc32();
+      init_zip_entry();
+      init_options();
+      ERR_BAD_FORMAT = "File format is not recognized";
+      ERR_EOCDR_NOT_FOUND = "End of central directory not found";
+      ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND = "End of Zip64 central directory locator not found";
+      ERR_CENTRAL_DIRECTORY_NOT_FOUND = "Central directory header not found";
+      ERR_ENCRYPTED = "File contains encrypted entry";
+      ERR_SPLIT_ZIP_FILE = "Split zip file";
+      ERR_ENTRY_DATA_OUT_OF_BOUNDS = "Entry data out of bounds";
+      ERR_AMBIGUOUS_ARCHIVE = "Ambiguous archive";
+      ERR_ENCRYPTED_CENTRAL_DIRECTORY = "Encrypted central directory is not supported";
+      ERR_UNSAFE_FILENAME = "Unsafe filename";
+      ERR_INVALID_STRICTNESS = "Invalid strictness (must be 'strict', 'balanced' or 'tolerant')";
+      ERR_INVALID_FILENAME_VALIDATION = "Invalid filenameValidation (must be 'strict', 'balanced' or 'tolerant')";
+      ERR_INVALID_MAX_APPENDED_DATA_SIZE = "Invalid maxAppendedDataSize (must be a number greater than or equal to 0)";
+      ERR_UNSUPPORTED_UINT64 = "64-bit value exceeds Number.MAX_SAFE_INTEGER";
+      WARNING_UNSORTED_CENTRAL_DIRECTORY = "unsorted central directory";
+      WARNING_UNKNOWN_VERSION = "unknown version needed to extract";
+      WARNING_COMPRESSED_PATCHED_DATA = "compressed patched data";
+      WARNING_MALFORMED_EXTRA_FIELD = "malformed extra field";
+      WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA = "unknown zip64 extensible data";
+      WARNING_WRAPPED_ENTRIES_COUNT = "wrapped entries count";
+      WARNING_APPENDED_DATA = "appended data";
+      WARNING_PREPENDED_DATA = "prepended data";
+      WARNING_PREPENDED_CENTRAL_DIRECTORY = "prepended central directory";
+      WARNING_TRAILING_CENTRAL_DIRECTORY_DATA = "trailing central directory data";
+      WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET = "mismatched central directory offset";
+      WARNING_MISSING_ZIP64_EXTRA_FIELD = "missing zip64 extra field";
+      WARNING_DUPLICATE_FILENAME = "duplicate filename";
+      WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY = "mismatched zip64 end of central directory record";
+      WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY = "multiple end of central directory records";
+      WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME = "mismatched local file header (filename)";
+      WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG = "mismatched local file header (general purpose bit flag)";
+      WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD = "mismatched local file header (compression method)";
+      WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES = "mismatched local file header (crc32 or sizes)";
+      MAX_KNOWN_VERSION = 63;
+      CHARSET_UTF8 = "utf-8";
+      PROPERTY_NAME_UTF8_SUFFIX = "UTF8";
+      CHARSET_CP437 = "cp437";
+      BITFLAG_AMBIGUITY_MASK = BITFLAG_ENCRYPTED | BITFLAG_DATA_DESCRIPTOR | BITFLAG_STRONG_ENCRYPTION | BITFLAG_LANG_ENCODING_FLAG;
+      VENDOR_VERSION_AE_1 = 1;
+      ZIP64_PROPERTIES = [
+        [PROPERTY_NAME_UNCOMPRESSED_SIZE, MAX_32_BITS],
+        [PROPERTY_NAME_COMPRESSED_SIZE, MAX_32_BITS],
+        [PROPERTY_NAME_OFFSET, MAX_32_BITS],
+        [PROPERTY_NAME_DISK_NUMBER_START, MAX_16_BITS]
+      ];
+      ZIP64_EXTRACTION = {
+        [MAX_16_BITS]: {
+          getValue: getUint32,
+          bytes: 4
+        },
+        [MAX_32_BITS]: {
+          getValue: getBigUint64,
+          bytes: 8
+        }
+      };
+      MAX_SAFE_UINT64 = BigInt(Number.MAX_SAFE_INTEGER);
+      MAX_END_OF_CENTRAL_DIR_PROBES = 64;
+      MAX_DEFLATE_EXPANSION_RATIO = 1032;
+      CENTRAL_DIRECTORY_UNREACHABLE = 0;
+      CENTRAL_DIRECTORY_PLAUSIBLE = 1;
+      CENTRAL_DIRECTORY_REACHABLE = 2;
+      ZipReader = class {
+        constructor(reader, options = {}) {
+          Object.assign(this, {
+            reader: new GenericReader(reader),
+            options: options || {},
+            readRanges: { indexes: /* @__PURE__ */ new Set(), sortedRanges: [], pendingRanges: [] },
+            entriesMissingZip64ExtraField: /* @__PURE__ */ new WeakSet()
+          });
+        }
+        async *getEntriesGenerator(options = {}) {
+          const zipReader = this;
+          const signal = checkSignalOption(getOptionValue(zipReader, options, OPTION_SIGNAL));
+          throwIfAborted(signal);
+          let { reader } = zipReader;
+          await initStream(reader);
+          throwIfAborted(signal);
+          if (reader.size === UNDEFINED_VALUE || !reader.readUint8Array) {
+            const readable = signal ? toCompatibleReadable(reader.readable).pipeThrough(new TransformStream(), { signal }) : reader.readable;
+            reader = new BlobReader(await streamToBlob(readable));
+            await initStream(reader);
+            throwIfAborted(signal);
+          }
+          if (reader.size < END_OF_CENTRAL_DIR_LENGTH) {
+            throw new Error(ERR_BAD_FORMAT);
+          }
+          const warnings = zipReader.warnings = [];
+          const strictness = getStrictness(options, zipReader.options);
+          const checkAmbiguity = strictness == STRICTNESS_STRICT;
+          const rejectAmbiguousEndOfDirectory = strictness != STRICTNESS_TOLERANT;
+          const maxAppendedDataSize = getMaxAppendedDataSize(getOptionValue(zipReader, options, OPTION_MAX_APPENDED_DATA_SIZE), strictness);
+          const filenameValidation = getFilenameValidation(getOptionValue(zipReader, options, OPTION_FILENAME_VALIDATION), strictness);
+          const normalizeFilename = getOptionValue(zipReader, options, OPTION_NORMALIZE_FILENAME);
+          const { endOfDirectoryInfo, endOfDirectoryReachingEndCount } = await findEndOfCentralDirectory(reader, rejectAmbiguousEndOfDirectory, maxAppendedDataSize);
+          throwIfAborted(signal);
+          if (!endOfDirectoryInfo) {
+            if (await startsWithSplitZipSignature(reader)) {
+              throw new Error(ERR_SPLIT_ZIP_FILE);
+            } else {
+              throw new Error(ERR_EOCDR_NOT_FOUND);
+            }
+          }
+          if (rejectAmbiguousEndOfDirectory && endOfDirectoryReachingEndCount > 1) {
+            throwAmbiguousArchive(WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY);
+          }
+          const endOfDirectoryView = getDataView(endOfDirectoryInfo);
+          let directoryDataLength = getUint32(endOfDirectoryView, 12);
+          let directoryDataOffset = getUint32(endOfDirectoryView, 16);
+          const commentOffset = endOfDirectoryInfo.offset;
+          const commentLength = getUint16(endOfDirectoryView, 20);
+          const appendedDataOffset = commentOffset + END_OF_CENTRAL_DIR_LENGTH + commentLength;
+          const appendedDataLength = reader.size - appendedDataOffset;
+          if (appendedDataLength > maxAppendedDataSize) {
+            throwAmbiguousArchive(WARNING_APPENDED_DATA);
+          }
+          if (appendedDataLength > 0) {
+            addWarning(warnings, WARNING_APPENDED_DATA);
+          }
+          let lastDiskNumber = getUint16(endOfDirectoryView, 4);
+          const expectedLastDiskNumber = reader.lastDiskNumber || 0;
+          let diskNumber = getUint16(endOfDirectoryView, 6);
+          let filesLength = getUint16(endOfDirectoryView, 10);
+          let prependedDataLength = 0;
+          let prependedCentralDirectory;
+          let startOffset;
+          let zip64EndOfDirectory;
+          let zip64EndOfDirectoryVersion2;
+          let zip64EndOfDirectoryLength = ZIP64_END_OF_CENTRAL_DIR_LENGTH;
+          let directoryEncryptionInfo;
+          const requiresZip64 = directoryDataOffset == MAX_32_BITS || directoryDataLength == MAX_32_BITS || filesLength == MAX_16_BITS || diskNumber == MAX_16_BITS;
+          if (directoryDataOffset != MAX_32_BITS && diskNumber != MAX_16_BITS) {
+            directoryDataOffset += getDiskOffset(reader, diskNumber);
+          }
+          if (requiresZip64) {
+            const endOfDirectoryLocatorArray = endOfDirectoryInfo.offset >= ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH ? await readUint8Array(reader, endOfDirectoryInfo.offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH) : EMPTY_UINT8_ARRAY;
+            const endOfDirectoryLocatorView = getDataView(endOfDirectoryLocatorArray);
+            if (endOfDirectoryLocatorArray.length == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH && getUint32(endOfDirectoryLocatorView, 0) == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE) {
+              directoryDataOffset = getDiskOffset(reader, getUint32(endOfDirectoryLocatorView, 4)) + getBigUint64(endOfDirectoryLocatorView, 8);
+              let endOfDirectoryArray = await readUint8Array(reader, directoryDataOffset, ZIP64_END_OF_CENTRAL_DIR_LENGTH);
+              let endOfDirectoryView2 = getDataView(endOfDirectoryArray);
+              if (endOfDirectoryArray.length < ZIP64_END_OF_CENTRAL_DIR_LENGTH || getUint32(endOfDirectoryView2, 0) != ZIP64_END_OF_CENTRAL_DIR_SIGNATURE) {
+                const locatorOffset = endOfDirectoryInfo.offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH;
+                let expectedDirectoryDataOffset = locatorOffset - ZIP64_END_OF_CENTRAL_DIR_LENGTH;
+                if (!await startsWithSignature(reader, expectedDirectoryDataOffset, ZIP64_END_OF_CENTRAL_DIR_SIGNATURE)) {
+                  expectedDirectoryDataOffset = await findZip64EndOfDirectoryOffset(reader, locatorOffset);
+                }
+                if (expectedDirectoryDataOffset !== UNDEFINED_VALUE && expectedDirectoryDataOffset >= 0 && directoryDataOffset != expectedDirectoryDataOffset) {
+                  const originalDirectoryDataOffset = directoryDataOffset;
+                  directoryDataOffset = expectedDirectoryDataOffset;
+                  if (directoryDataOffset > originalDirectoryDataOffset) {
+                    prependedDataLength = directoryDataOffset - originalDirectoryDataOffset;
+                  }
+                  endOfDirectoryArray = await readUint8Array(reader, directoryDataOffset, ZIP64_END_OF_CENTRAL_DIR_LENGTH);
+                  endOfDirectoryView2 = getDataView(endOfDirectoryArray);
+                }
+              }
+              if (endOfDirectoryArray.length < ZIP64_END_OF_CENTRAL_DIR_LENGTH || getUint32(endOfDirectoryView2, 0) != ZIP64_END_OF_CENTRAL_DIR_SIGNATURE) {
+                throw new Error(ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND);
+              }
+              zip64EndOfDirectory = true;
+              zip64EndOfDirectoryVersion2 = getBigUint64(endOfDirectoryView2, 4) > ZIP64_END_OF_CENTRAL_DIR_LENGTH - 12;
+              if (zip64EndOfDirectoryVersion2) {
+                const extensibleDataLength = Math.min(
+                  getBigUint64(endOfDirectoryView2, 4) - (ZIP64_END_OF_CENTRAL_DIR_LENGTH - 12),
+                  reader.size - directoryDataOffset - ZIP64_END_OF_CENTRAL_DIR_LENGTH
+                );
+                if (extensibleDataLength > 0) {
+                  zip64EndOfDirectoryLength += extensibleDataLength;
+                  const rawExtensibleData = await readUint8Array(reader, directoryDataOffset + ZIP64_END_OF_CENTRAL_DIR_LENGTH, extensibleDataLength);
+                  directoryEncryptionInfo = getDirectoryEncryptionInfo(rawExtensibleData);
+                }
+              }
+              if (lastDiskNumber == MAX_16_BITS) {
+                lastDiskNumber = getUint32(endOfDirectoryView2, 16);
+              } else if (lastDiskNumber != getUint32(endOfDirectoryView2, 16)) {
+                reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY);
+              }
+              if (diskNumber == MAX_16_BITS) {
+                diskNumber = getUint32(endOfDirectoryView2, 20);
+              } else if (diskNumber != getUint32(endOfDirectoryView2, 20)) {
+                reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY);
+              }
+              if (filesLength == MAX_16_BITS) {
+                filesLength = getBigUint64(endOfDirectoryView2, 32);
+              } else if (filesLength != getBigUint64(endOfDirectoryView2, 32)) {
+                reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY);
+              }
+              if (directoryDataLength == MAX_32_BITS) {
+                directoryDataLength = getBigUint64(endOfDirectoryView2, 40);
+              } else if (directoryDataLength != getBigUint64(endOfDirectoryView2, 40)) {
+                reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY);
+              }
+              directoryDataOffset = getDiskOffset(reader, diskNumber) + getBigUint64(endOfDirectoryView2, 48) + prependedDataLength;
+            } else if (directoryDataOffset == MAX_32_BITS || directoryDataLength == MAX_32_BITS || diskNumber == MAX_16_BITS) {
+              throw new Error(ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND);
+            }
+          }
+          let declaredDirectoryDataLength = directoryDataLength;
+          const centralDirectoryEndOffset = endOfDirectoryInfo.offset - (zip64EndOfDirectory ? zip64EndOfDirectoryLength + ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH : 0);
+          if (expectedLastDiskNumber != lastDiskNumber) {
+            throw new Error(ERR_SPLIT_ZIP_FILE);
+          }
+          if (directoryDataOffset < 0) {
+            throw new Error(ERR_BAD_FORMAT);
+          }
+          let offset = 0;
+          let directoryArray = directoryDataOffset < reader.size ? await readUint8Array(reader, directoryDataOffset, directoryDataLength) : EMPTY_UINT8_ARRAY;
+          throwIfAborted(signal);
+          let directoryView = getDataView(directoryArray);
+          if (directoryDataLength) {
+            let expectedDirectoryDataOffset = centralDirectoryEndOffset - directoryDataLength;
+            if (directoryDataOffset != expectedDirectoryDataOffset && diskNumber == lastDiskNumber) {
+              const storedPointsAtDirectory = directoryArray.length >= 4 && (getUint32(directoryView, offset) == CENTRAL_FILE_HEADER_SIGNATURE || Boolean(directoryEncryptionInfo && directoryEncryptionInfo.compressedSize) || detectEncryptedCentralDirectory(directoryView));
+              if (!storedPointsAtDirectory && expectedDirectoryDataOffset < 0) {
+                throw new Error(ERR_BAD_FORMAT);
+              }
+              let reconcile = !storedPointsAtDirectory;
+              if (expectedDirectoryDataOffset >= 0 && expectedDirectoryDataOffset + 4 <= reader.size) {
+                let expectedPointsAtDirectory = await pointsAtDirectory(reader, expectedDirectoryDataOffset);
+                if (!expectedPointsAtDirectory) {
+                  const signatureRecordOffset = await findDigitalSignatureRecordOffset(reader, centralDirectoryEndOffset);
+                  const signedDirectoryDataOffset = signatureRecordOffset - directoryDataLength;
+                  if (signatureRecordOffset !== UNDEFINED_VALUE && signedDirectoryDataOffset >= 0 && await pointsAtDirectory(reader, signedDirectoryDataOffset)) {
+                    expectedDirectoryDataOffset = signedDirectoryDataOffset;
+                    expectedPointsAtDirectory = true;
+                  }
+                }
+                if (storedPointsAtDirectory) {
+                  reconcile = expectedPointsAtDirectory;
+                }
+              }
+              if (reconcile && expectedDirectoryDataOffset != directoryDataOffset) {
+                const originalDirectoryDataOffset = directoryDataOffset;
+                directoryDataOffset = expectedDirectoryDataOffset;
+                directoryArray = await readUint8Array(reader, directoryDataOffset, directoryDataLength);
+                directoryView = getDataView(directoryArray);
+                const offsetDelta = directoryDataOffset - originalDirectoryDataOffset;
+                const { localHeaderFound, shiftedLocalHeaderFound } = await probeLocalHeaders(reader, directoryArray, directoryView, offsetDelta);
+                if (offsetDelta > 0 && !(localHeaderFound && !shiftedLocalHeaderFound)) {
+                  prependedDataLength += offsetDelta;
+                  prependedCentralDirectory = storedPointsAtDirectory;
+                } else {
+                  reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET);
+                  if (offsetDelta < 0 && !localHeaderFound && shiftedLocalHeaderFound) {
+                    prependedDataLength += offsetDelta;
+                  }
+                }
+              }
+            }
+            if (directoryArray.length < 4) {
+              throw new Error(ERR_BAD_FORMAT);
+            }
+          } else if (!filesLength && directoryDataOffset < centralDirectoryEndOffset && diskNumber == lastDiskNumber) {
+            prependedDataLength += centralDirectoryEndOffset - directoryDataOffset;
+            directoryDataOffset = centralDirectoryEndOffset;
+          }
+          const expectedDirectoryDataLength = centralDirectoryEndOffset - directoryDataOffset;
+          if (directoryDataLength != expectedDirectoryDataLength && expectedDirectoryDataLength >= 0 && diskNumber == lastDiskNumber) {
+            directoryDataLength = expectedDirectoryDataLength;
+            directoryArray = await readUint8Array(reader, directoryDataOffset, directoryDataLength);
+            directoryView = getDataView(directoryArray);
+          }
+          if (directoryDataOffset < 0 || directoryDataOffset >= reader.size) {
+            throw new Error(ERR_BAD_FORMAT);
+          }
+          zipReader.directoryOffset = directoryDataOffset;
+          zipReader.directoryLength = declaredDirectoryDataLength;
+          const decryptCentralDirectory = getFunctionOptionValue(zipReader, options, OPTION_DECRYPT_CENTRAL_DIRECTORY);
+          let decryptedDirectory, dataAfterEncryptedDirectory;
+          if (decryptCentralDirectory && filesLength && directoryArray.length >= 4 && getUint32(directoryView, 0) != CENTRAL_FILE_HEADER_SIGNATURE && (zip64EndOfDirectoryVersion2 || detectEncryptedCentralDirectory(directoryView))) {
+            const encryptedDirectoryDataLength = getEncryptedDirectoryDataLength(directoryEncryptionInfo, declaredDirectoryDataLength, directoryArray.length);
+            dataAfterEncryptedDirectory = directoryArray.subarray(encryptedDirectoryDataLength);
+            directoryArray = await decryptCentralDirectory(directoryArray.subarray(0, encryptedDirectoryDataLength), directoryEncryptionInfo);
+            directoryView = getDataView(directoryArray);
+            declaredDirectoryDataLength = directoryArray.length;
+            decryptedDirectory = true;
+          }
+          if (directoryEncryptionInfo && !decryptedDirectory && (directoryArray.length < 4 || getUint32(directoryView, 0) == CENTRAL_FILE_HEADER_SIGNATURE)) {
+            addWarning(warnings, WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA);
+          }
+          startOffset = directoryDataOffset;
+          const filenameEncoding = getOptionValue(zipReader, options, OPTION_FILENAME_ENCODING);
+          const commentEncoding = getOptionValue(zipReader, options, OPTION_COMMENT_ENCODING);
+          const filenames = /* @__PURE__ */ new Set();
+          let duplicateFilename;
+          let previousEntryPosition = -Infinity;
+          const recoverWrappedFilesLength = !checkAmbiguity && !zip64EndOfDirectory;
+          if (!filesLength && recoverWrappedFilesLength) {
+            filesLength = getWrappedFilesLength(directoryView, directoryArray, offset);
+            if (filesLength) {
+              addWarning(warnings, WARNING_WRAPPED_ENTRIES_COUNT);
+            }
+          }
+          const entryOptions = Object.assign({}, zipReader.options, options, { [OPTION_STRICTNESS]: strictness });
+          delete entryOptions[OPTION_CHECK_AMBIGUITY];
+          delete entryOptions.onprogress;
+          entryOptions[OPTION_SIGNAL] = zipReader.options[OPTION_SIGNAL];
+          throwIfAborted(signal);
+          for (let indexFile = 0; indexFile < filesLength; indexFile++) {
+            const fileEntry = new ZipEntry(reader, entryOptions);
+            if (offset + CENTRAL_FILE_HEADER_LENGTH > directoryArray.length || getUint32(directoryView, offset) != CENTRAL_FILE_HEADER_SIGNATURE) {
+              if (indexFile == 0 && !decryptedDirectory && (zip64EndOfDirectoryVersion2 || detectEncryptedCentralDirectory(directoryView))) {
+                throw new Error(ERR_ENCRYPTED_CENTRAL_DIRECTORY);
+              }
+              throw new Error(ERR_CENTRAL_DIRECTORY_NOT_FOUND);
+            }
+            readCommonHeader(fileEntry, directoryView, offset + 6);
+            const languageEncodingFlag = Boolean(fileEntry.bitFlag.languageEncodingFlag);
+            const filenameOffset = offset + CENTRAL_FILE_HEADER_LENGTH;
+            const extraFieldOffset = filenameOffset + fileEntry.filenameLength;
+            const commentOffset2 = extraFieldOffset + fileEntry.extraFieldLength;
+            const versionMadeBy = getUint16(directoryView, offset + 4);
+            const msDosCompatible = versionMadeBy >> 8 == 0;
+            const unixCompatible = versionMadeBy >> 8 == 3;
+            const commentLength2 = getUint16(directoryView, offset + 32);
+            const endOffset = commentOffset2 + commentLength2;
+            const rawEntryData = new Uint8Array(directoryArray.subarray(filenameOffset, endOffset));
+            const rawFilename = rawEntryData.subarray(0, fileEntry.filenameLength);
+            const rawComment = rawEntryData.subarray(fileEntry.filenameLength + fileEntry.extraFieldLength);
+            const filenameUTF8 = languageEncodingFlag || !filenameEncoding && isUTF8Text(rawFilename);
+            const commentUTF8 = languageEncodingFlag || !commentEncoding && isUTF8Text(rawComment);
+            const externalFileAttributes = getUint32(directoryView, offset + 38);
+            const msdosAttributesRaw = externalFileAttributes & MAX_8_BITS;
+            const msdosAttributes = {
+              readOnly: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_READONLY_MASK),
+              hidden: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_HIDDEN_MASK),
+              system: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_SYSTEM_MASK),
+              directory: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_DIR_MASK),
+              archive: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_ARCHIVE_MASK)
+            };
+            const offsetFileEntry = getUint32(directoryView, offset + 42);
+            const decode2 = getFunctionOptionValue(zipReader, options, OPTION_DECODE_TEXT) || decodeText;
+            const rawFilenameEncoding = filenameUTF8 ? CHARSET_UTF8 : filenameEncoding || CHARSET_CP437;
+            const rawCommentEncoding = commentUTF8 ? CHARSET_UTF8 : commentEncoding || CHARSET_CP437;
+            let filename = decode2(rawFilename, rawFilenameEncoding, TEXT_TYPE_FILENAME);
+            if (filename === UNDEFINED_VALUE) {
+              filename = decodeText(rawFilename, rawFilenameEncoding);
+            }
+            let comment = decode2(rawComment, rawCommentEncoding, TEXT_TYPE_COMMENT);
+            if (comment === UNDEFINED_VALUE) {
+              comment = decodeText(rawComment, rawCommentEncoding);
+            }
+            Object.assign(fileEntry, {
+              index: indexFile,
+              decryptedDirectory,
+              versionMadeBy,
+              msDosCompatible,
+              zip64: false,
+              compressedSize: 0,
+              uncompressedSize: 0,
+              commentLength: commentLength2,
+              offset: offsetFileEntry,
+              diskNumberStart: getUint16(directoryView, offset + 34),
+              internalFileAttributes: getUint16(directoryView, offset + 36),
+              externalFileAttributes,
+              msdosAttributesRaw,
+              msdosAttributes,
+              rawFilename,
+              filenameUTF8,
+              commentUTF8,
+              rawExtraField: rawEntryData.subarray(fileEntry.filenameLength, fileEntry.filenameLength + fileEntry.extraFieldLength),
+              rawComment,
+              filename,
+              comment
+            });
+            let malformedExtraField;
+            try {
+              malformedExtraField = readCommonFooter(fileEntry, fileEntry, directoryView, offset + 6);
+            } catch (error) {
+              if (checkAmbiguity || error.message != ERR_EXTRAFIELD_ZIP64_NOT_FOUND) {
+                throw error;
+              }
+              fileEntry.zip64ExtraFieldMissing = true;
+              addWarning(warnings, WARNING_MISSING_ZIP64_EXTRA_FIELD, fileEntry.filename);
+            }
+            filename = fileEntry.filename;
+            if (normalizeFilename) {
+              const normalizedFilename = normalizeFilename(filename);
+              if (normalizedFilename !== UNDEFINED_VALUE) {
+                filename = fileEntry.filename = normalizedFilename;
+              }
+            }
+            if (isUnsafeFilename(filename, filenameValidation)) {
+              const error = new Error(ERR_UNSAFE_FILENAME);
+              error.filename = filename;
+              throw error;
+            }
+            if (malformedExtraField) {
+              addWarning(warnings, WARNING_MALFORMED_EXTRA_FIELD, filename);
+            }
+            if (fileEntry.zip64ExtraFieldMissing && fileEntry.offset == MAX_32_BITS) {
+              startOffset = 0;
+            } else {
+              fileEntry.offset += prependedDataLength;
+              const entryPosition = getDiskOffset(reader, fileEntry.diskNumberStart) + fileEntry.offset;
+              startOffset = Math.min(entryPosition, startOffset);
+              if (entryPosition < previousEntryPosition) {
+                addWarning(warnings, WARNING_UNSORTED_CENTRAL_DIRECTORY, filename);
+              }
+              previousEntryPosition = entryPosition;
+            }
+            if ((fileEntry.version & MAX_8_BITS) > MAX_KNOWN_VERSION) {
+              addWarning(warnings, WARNING_UNKNOWN_VERSION, filename);
+            }
+            if ((fileEntry.rawBitFlag & BITFLAG_COMPRESSED_PATCHED_DATA) == BITFLAG_COMPRESSED_PATCHED_DATA) {
+              addWarning(warnings, WARNING_COMPRESSED_PATCHED_DATA, filename);
+            }
+            if (filenames.has(fileEntry.filename)) {
+              duplicateFilename = true;
+            }
+            filenames.add(fileEntry.filename);
+            const unixExternalUpper = fileEntry.externalFileAttributes >> 16 & MAX_16_BITS;
+            if (fileEntry.unixMode === UNDEFINED_VALUE && (unixExternalUpper & (FILE_ATTR_UNIX_DEFAULT_MASK | FILE_ATTR_UNIX_EXECUTABLE_MASK | FILE_ATTR_UNIX_TYPE_DIR)) != 0) {
+              fileEntry.unixMode = unixExternalUpper;
+            }
+            const setuid = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_SETUID_MASK);
+            const setgid = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_SETGID_MASK);
+            const sticky = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_STICKY_MASK);
+            const unixType = fileEntry.unixMode === UNDEFINED_VALUE ? unixExternalUpper : fileEntry.unixMode;
+            const symlink = (unixType & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_SYMLINK;
+            const modeIsDir = fileEntry.unixMode !== UNDEFINED_VALUE && (fileEntry.unixMode & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_DIR;
+            const upperIsDir = (unixExternalUpper & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_DIR;
+            const directory = modeIsDir || upperIsDir || msDosCompatible && msdosAttributes.directory || fileEntry.filename.endsWith(DIRECTORY_SIGNATURE);
+            const executable = !symlink && !directory && (fileEntry.unixMode !== UNDEFINED_VALUE ? (fileEntry.unixMode & FILE_ATTR_UNIX_EXECUTABLE_MASK) != 0 : unixCompatible && (unixExternalUpper & FILE_ATTR_UNIX_EXECUTABLE_MASK) != 0);
+            Object.assign(fileEntry, {
+              setuid,
+              setgid,
+              sticky,
+              symlink,
+              unixExternalUpper,
+              executable,
+              directory,
+              zipCrypto: fileEntry.encrypted && !fileEntry.extraFieldAES && !fileEntry.bitFlag.strongEncryption
+            });
+            const entry = new Entry(fileEntry);
+            if (fileEntry.zip64ExtraFieldMissing) {
+              zipReader.entriesMissingZip64ExtraField.add(entry);
+            }
+            if (options[GET_LOCAL_METADATA] && !directory) {
+              entry[GET_LOCAL_METADATA] = async (options2) => {
+                const metadata = Object.create(entry);
+                await readLocalHeader(fileEntry, metadata, options2);
+                return metadata;
+              };
+            }
+            entry.getData = (writer, options2) => fileEntry.getData(writer, entry, zipReader, options2);
+            entry.arrayBuffer = async (options2) => {
+              const writer = new TransformStream();
+              const arrayBufferPromise = streamToBlob(writer.readable).then((blob) => blob.arrayBuffer());
+              arrayBufferPromise.catch(() => {
+              });
+              await fileEntry.getData(
+                writer,
+                entry,
+                zipReader,
+                Object.assign({}, options2, { preventClose: false })
+              );
+              return arrayBufferPromise;
+            };
+            offset = endOffset;
+            if (indexFile == filesLength - 1 && recoverWrappedFilesLength) {
+              const wrappedFilesLength = getWrappedFilesLength(directoryView, directoryArray, offset);
+              if (wrappedFilesLength) {
+                filesLength += wrappedFilesLength;
+                addWarning(warnings, WARNING_WRAPPED_ENTRIES_COUNT);
+              }
+            }
+            const { onprogress } = options;
+            if (onprogress) {
+              try {
+                await onprogress(indexFile + 1, filesLength, new Entry(fileEntry));
+              } catch {
+              }
+            }
+            throwIfAborted(signal);
+            yield entry;
+            throwIfAborted(signal);
+          }
+          let offsetAfterSignature = offset;
+          let digitalSignature = readDigitalSignature(directoryArray.subarray(offset)) || (decryptedDirectory ? readDigitalSignature(dataAfterEncryptedDirectory) : UNDEFINED_VALUE);
+          if (!digitalSignature && !decryptedDirectory) {
+            const signatureRecordOffset = directoryDataOffset + offset;
+            const signatureRecordLength = Math.min(centralDirectoryEndOffset - signatureRecordOffset, 6 + MAX_16_BITS);
+            if (signatureRecordLength >= 6) {
+              digitalSignature = readDigitalSignature(await readUint8Array(reader, signatureRecordOffset, signatureRecordLength));
+            }
+          }
+          if (digitalSignature) {
+            zipReader.digitalSignature = digitalSignature;
+            offsetAfterSignature = offset + 6 + digitalSignature.length;
+          }
+          if (offset != declaredDirectoryDataLength && offsetAfterSignature != declaredDirectoryDataLength || !decryptedDirectory && offset != directoryDataLength && offsetAfterSignature != directoryDataLength) {
+            reportAmbiguity(checkAmbiguity, warnings, WARNING_TRAILING_CENTRAL_DIRECTORY_DATA);
+          }
+          if (duplicateFilename) {
+            reportAmbiguity(checkAmbiguity, warnings, WARNING_DUPLICATE_FILENAME);
+          }
+          const extractPrependedData = getOptionValue(zipReader, options, OPTION_EXTRACT_PREPENDED_DATA);
+          const extractAppendedData = getOptionValue(zipReader, options, OPTION_EXTRACT_APPENDED_DATA);
+          const splitZipSignatureLength = (checkAmbiguity || extractPrependedData) && filesLength && startOffset == SPLIT_ZIP_FILE_SIGNATURE_LENGTH && await startsWithSplitZipMarker(reader) ? SPLIT_ZIP_FILE_SIGNATURE_LENGTH : 0;
+          if (checkAmbiguity && (prependedDataLength > 0 || filesLength && startOffset > splitZipSignatureLength)) {
+            throwAmbiguousArchive(WARNING_PREPENDED_DATA);
+          }
+          if (prependedDataLength > 0 || filesLength && startOffset > SPLIT_ZIP_FILE_SIGNATURE_LENGTH) {
+            addWarning(warnings, WARNING_PREPENDED_DATA);
+          }
+          if (prependedCentralDirectory) {
+            addWarning(warnings, WARNING_PREPENDED_CENTRAL_DIRECTORY);
+          }
+          if (extractPrependedData) {
+            zipReader.prependedData = startOffset > splitZipSignatureLength ? await readUint8Array(reader, splitZipSignatureLength, startOffset - splitZipSignatureLength) : EMPTY_UINT8_ARRAY;
+          }
+          zipReader.comment = commentLength ? await readUint8Array(reader, commentOffset + END_OF_CENTRAL_DIR_LENGTH, commentLength) : EMPTY_UINT8_ARRAY;
+          if (extractAppendedData) {
+            zipReader.appendedData = appendedDataOffset < reader.size ? await readUint8Array(reader, appendedDataOffset, reader.size - appendedDataOffset) : EMPTY_UINT8_ARRAY;
+          }
+          throwIfAborted(signal);
+          return true;
+        }
+        async getEntries(options = {}) {
+          const entries = [];
+          for await (const entry of this.getEntriesGenerator(options)) {
+            entries.push(entry);
+          }
+          return entries;
+        }
+        async close() {
+          const { reader } = this;
+          if (!reader.readUint8Array && reader.readable && !reader.readable.locked) {
+            await reader.readable.cancel();
+          }
+        }
+        [SYMBOL_ASYNC_DISPOSE]() {
+          return this.close();
+        }
+      };
+      ZipReaderStream = class {
+        constructor(options = {}) {
+          let sourceController;
+          const { readable, writable } = new TransformStream({
+            start(controller) {
+              sourceController = controller;
+            }
+          });
+          const zipReader = new ZipReader(readable, options);
+          const gen = zipReader.getEntriesGenerator();
+          const pendingEntries2 = /* @__PURE__ */ new Set();
+          this.readable = new ReadableStream({
+            async pull(controller) {
+              const { done, value } = await gen.next();
+              if (done)
+                return controller.close();
+              const entryStream = createEntryStream(value, pendingEntries2);
+              const chunk = {
+                ...value,
+                readable: entryStream.readable
+              };
+              delete chunk.getData;
+              Object.defineProperties(chunk, {
+                localDirectory: {
+                  get: () => value.localDirectory,
+                  enumerable: true
+                },
+                warnings: {
+                  get: () => value.warnings,
+                  enumerable: true
+                }
+              });
+              controller.enqueue(chunk);
+            },
+            async cancel(reason) {
+              const entryStreams = Array.from(pendingEntries2);
+              pendingEntries2.clear();
+              sourceController.error(reason);
+              await Promise.allSettled(entryStreams.map((entryStream) => entryStream.cancel(reason)));
+              await Promise.allSettled([gen.return(), zipReader.close()]);
+            }
+          });
+          this.writable = writable;
+        }
+      };
+      ZipEntry = class {
+        constructor(reader, options) {
+          Object.assign(this, {
+            reader,
+            options
+          });
+        }
+        async getData(writer, fileEntry, zipReader, options = {}) {
+          const zipEntry = this;
+          const { readRanges, directoryOffset } = zipReader;
+          const config2 = getConfiguration();
+          const {
+            reader,
+            index,
+            extraFieldAES,
+            extraFieldZip64,
+            compressionMethod,
+            bitFlag,
+            rawBitFlag,
+            crc32,
+            rawLastModDate,
+            uncompressedSize,
+            compressedSize
+          } = zipEntry;
+          const {
+            dataDescriptor
+          } = bitFlag;
+          let password = getOptionValue(zipEntry, options, OPTION_PASSWORD);
+          let rawPassword = getOptionValue(zipEntry, options, OPTION_RAW_PASSWORD);
+          const passThrough = checkPassThroughOption(getOptionValue(zipEntry, options, OPTION_PASS_THROUGH));
+          const passThroughCompression = Boolean(passThrough);
+          const passThroughEncryption = passThrough === true;
+          checkPasswordOption(password, rawPassword);
+          password = password && password.length ? password : UNDEFINED_VALUE;
+          rawPassword = rawPassword && rawPassword.length ? rawPassword : UNDEFINED_VALUE;
+          if (extraFieldAES) {
+            if (extraFieldAES.originalCompressionMethod != COMPRESSION_METHOD_AES) {
+              throw new Error(ERR_UNSUPPORTED_COMPRESSION);
+            }
+          }
+          const { offset: localHeaderOffset, checkLocalDirectory, localDirectory, warnings } = await readLocalHeader(zipEntry, fileEntry, options);
+          const { dataOffset } = localDirectory;
+          const checkPasswordOnly = getOptionValue(zipEntry, options, OPTION_CHECK_PASSWORD_ONLY);
+          const encrypted = zipEntry.encrypted && (!passThroughEncryption || checkPasswordOnly);
+          const zipCrypto = encrypted && zipEntry.zipCrypto;
+          if (encrypted && (zipEntry.rawBitFlag & BITFLAG_STRONG_ENCRYPTION) == BITFLAG_STRONG_ENCRYPTION) {
+            throw new Error(ERR_UNSUPPORTED_ENCRYPTION);
+          }
+          const registeredCodec = passThroughCompression ? UNDEFINED_VALUE : getRegisteredCodec(compressionMethod);
+          if (compressionMethod != COMPRESSION_METHOD_STORE && compressionMethod != COMPRESSION_METHOD_DEFLATE && compressionMethod != COMPRESSION_METHOD_DEFLATE_64 && !registeredCodec && !passThroughCompression) {
+            throw new Error(ERR_UNSUPPORTED_COMPRESSION);
+          }
+          if (encrypted) {
+            if (!zipCrypto && (extraFieldAES.strength < 1 || extraFieldAES.strength > 3)) {
+              throw new Error(ERR_UNSUPPORTED_ENCRYPTION);
+            } else if (!password && !rawPassword) {
+              throw new Error(ERR_ENCRYPTED);
+            }
+          }
+          if (dataOffset + compressedSize > Math.min(reader.size, directoryOffset)) {
+            throw new Error(ERR_ENTRY_DATA_OUT_OF_BOUNDS);
+          }
+          const size = compressedSize;
+          const signal = checkSignalOption(getOptionValue(zipEntry, options, OPTION_SIGNAL));
+          throwIfAborted(signal);
+          let checkOverlappingEntry = getOptionValue(zipEntry, options, OPTION_CHECK_OVERLAPPING_ENTRY);
+          const checkOverlappingEntryOnly = getOptionValue(zipEntry, options, OPTION_CHECK_OVERLAPPING_ENTRY_ONLY);
+          if (checkOverlappingEntryOnly) {
+            checkOverlappingEntry = true;
+          }
+          const { onstart, onprogress, onend } = options;
+          const compressed = compressionMethod != COMPRESSION_METHOD_STORE && !passThroughCompression;
+          const outputSize = passThroughCompression ? compressedSize - getEncryptionOverhead(encrypted, zipCrypto, extraFieldAES && extraFieldAES.strength) : uncompressedSize;
+          const deflate64 = compressionMethod == COMPRESSION_METHOD_DEFLATE_64;
+          let useCompressionStream = getOptionValue(zipEntry, options, OPTION_USE_COMPRESSION_STREAM);
+          if (deflate64) {
+            useCompressionStream = false;
+          }
+          const checkCrc32Option = getOptionValue(zipEntry, options, OPTION_CHECK_CRC32);
+          const checkCrc32 = (checkCrc32Option === UNDEFINED_VALUE ? getOptionValue(zipEntry, options, OPTION_CHECK_SIGNATURE) : checkCrc32Option) && !passThroughCompression && (!encrypted || zipCrypto || extraFieldAES && extraFieldAES.vendorVersion == VENDOR_VERSION_AE_1);
+          const workerOptions = {
+            options: {
+              codecType: CODEC_INFLATE,
+              password,
+              rawPassword,
+              zipCrypto,
+              encryptionStrength: extraFieldAES && extraFieldAES.strength,
+              checkCrc32,
+              checkAuthenticationCode: getOptionValue(zipEntry, options, OPTION_CHECK_AUTHENTICATION_CODE),
+              passwordVerification: zipCrypto && (dataDescriptor ? rawLastModDate >>> 8 & MAX_8_BITS : crc32 >>> 24 & MAX_8_BITS),
+              outputSize,
+              crc32,
+              compressed,
+              encrypted,
+              useWebWorkers: getOptionValue(zipEntry, options, OPTION_USE_WEB_WORKERS),
+              useCompressionStream,
+              deflate64,
+              format: registeredCodec ? registeredCodec.format : UNDEFINED_VALUE,
+              codecURI: registeredCodec ? registeredCodec.codecURI : UNDEFINED_VALUE,
+              compressionMethod,
+              rawBitFlag,
+              checkPasswordOnly
+            },
+            config: config2,
+            streamOptions: { signal, size, onstart, onprogress, onend }
+          };
+          if (checkOverlappingEntry) {
+            await detectOverlappingEntry({
+              reader,
+              fileEntry,
+              index,
+              offset: localHeaderOffset,
+              crc32,
+              compressedSize,
+              uncompressedSize,
+              dataOffset,
+              dataDescriptor: dataDescriptor || localDirectory.bitFlag.dataDescriptor,
+              extraFieldZip64: extraFieldZip64 || localDirectory.extraFieldZip64,
+              readRanges
+            });
+            validateDataDescriptor(zipEntry, localDirectory, checkLocalDirectory ? UNDEFINED_VALUE : warnings);
+          }
+          let writable, abortError, aborted;
+          try {
+            if (!checkOverlappingEntryOnly) {
+              if (checkPasswordOnly) {
+                writer = new WritableStream();
+              }
+              writer = new GenericWriter(writer);
+              await initStream(writer, getDecodableOutputSize(outputSize, compressedSize, compressed));
+              ({ writable } = writer);
+              const readable = toCompatibleReadable(reader.createReadable({ offset: dataOffset, size }));
+              const { outputSize: writtenSize } = await runWorker2({ readable, writable }, workerOptions);
+              throwIfAborted(signal);
+              if (writtenSize != outputSize) {
+                throw Object.assign(new Error(ERR_INVALID_UNCOMPRESSED_SIZE), { outputSize: writtenSize });
+              }
+              writer.size += writtenSize;
+            }
+          } catch (error) {
+            if (isErrorObject(error) && error.outputSize !== UNDEFINED_VALUE) {
+              writer.size += error.outputSize;
+            }
+            if (!checkPasswordOnly || !isErrorObject(error) || error.message != ERR_ABORT_CHECK_PASSWORD) {
+              abortError = error;
+              aborted = true;
+              throw error;
+            }
+          } finally {
+            const preventClose = !ownsWritable(writer) && getOptionValue(zipEntry, options, OPTION_PREVENT_CLOSE);
+            if (writable && !writable.locked) {
+              const writableWriter = writable.getWriter();
+              try {
+                if (!aborted && writableWriter.desiredSize === null) {
+                  await writableWriter.closed;
+                } else if (!preventClose && aborted) {
+                  await writableWriter.abort(abortError).catch(() => {
+                  });
+                } else if (!preventClose) {
+                  await writableWriter.close();
+                }
+              } finally {
+                writableWriter.releaseLock();
+              }
+            }
+          }
+          return checkPasswordOnly || checkOverlappingEntryOnly ? UNDEFINED_VALUE : writer.getData ? writer.getData() : writable;
+        }
+      };
+    }
+  });
+
   // src/v100/catalog-lookup.mjs
   var CATALOGS = /* @__PURE__ */ new Map();
   var DECLARED_KEYS = /* @__PURE__ */ new Set();
@@ -5976,7 +10622,7 @@ function gltText(key) {
     if (CATALOGS.has(language)) {
       throw new Error(`catalog: ${language} is already registered`);
     }
-    const table2 = /* @__PURE__ */ new Map();
+    const table = /* @__PURE__ */ new Map();
     for (const [key, value] of Object.entries(entries)) {
       if (!KEY_PATTERN.test(key)) {
         throw new Error(`catalog ${language}: "${key}" is not a namespace.name key`);
@@ -5984,11 +10630,11 @@ function gltText(key) {
       if (typeof value !== "string") {
         throw new Error(`catalog ${language}: "${key}" must be a string, got ${typeof value}`);
       }
-      table2.set(key, value);
+      table.set(key, value);
       DECLARED_KEYS.add(key);
     }
-    CATALOGS.set(language, table2);
-    return table2;
+    CATALOGS.set(language, table);
+    return table;
   }
   function fill(template2, values, context) {
     return template2.replace(PLACEHOLDER_PATTERN, (_match, name) => {
@@ -6003,30 +10649,30 @@ function gltText(key) {
     });
   }
   function text(key, language, values = {}) {
-    const table2 = CATALOGS.get(language);
-    if (!table2) {
+    const table = CATALOGS.get(language);
+    if (!table) {
       throw new Error(`catalog: no catalog registered for ${JSON.stringify(language)}`);
     }
     if (!DECLARED_KEYS.has(key)) {
       throw new Error(`catalog: no such key ${JSON.stringify(key)}`);
     }
-    const template2 = table2.get(key);
+    const template2 = table.get(key);
     if (template2 === void 0) {
       throw new Error(`catalog: ${JSON.stringify(key)} has no ${language} wording`);
     }
     return fill(template2, values, `${language}/${key}`);
   }
   function template(key, language) {
-    const table2 = CATALOGS.get(language);
-    if (!table2) throw new Error(`catalog: no catalog registered for ${JSON.stringify(language)}`);
-    const value = table2.get(key);
+    const table = CATALOGS.get(language);
+    if (!table) throw new Error(`catalog: no catalog registered for ${JSON.stringify(language)}`);
+    const value = table.get(key);
     if (value === void 0) throw new Error(`catalog: ${JSON.stringify(key)} has no ${language} wording`);
     return value;
   }
   function pair(key) {
     const value = {};
-    for (const [language, table2] of CATALOGS) {
-      const wording = table2.get(key);
+    for (const [language, table] of CATALOGS) {
+      const wording = table.get(key);
       if (wording === void 0) {
         throw new Error(`catalog: ${JSON.stringify(key)} has no ${language} wording`);
       }
@@ -7845,7 +12491,7 @@ function gltText(key) {
 
   // src/v100/locale-format.mjs
   var UNIT_SEPARATOR = " ";
-  var UNREADABLE = Symbol.for("glt.unreadable");
+  var UNREADABLE = /* @__PURE__ */ Symbol.for("glt.unreadable");
   var PLURAL_CATEGORIES = Object.freeze([
     "zero",
     "one",
@@ -8216,22 +12862,22 @@ function gltText(key) {
     return "";
   }
   function profileById(id) {
-    return COMPONENT_PROFILES.find((p) => p.id === id) || COMPONENT_PROFILES.find((p) => p.id === "generic");
+    return COMPONENT_PROFILES.find((p2) => p2.id === id) || COMPONENT_PROFILES.find((p2) => p2.id === "generic");
   }
   function profileForEquipment(item = {}) {
     const base = String(item.symbol_variant || item.symbol || "").split("@")[0];
-    const symbol = BASE_SYMBOLS.find((s) => s.id === base);
+    const symbol = BASE_SYMBOLS.find((s2) => s2.id === base);
     return profileById(item.profile || symbol?.profile || item.type || "generic");
   }
   function portsForEquipment(item = {}) {
-    const p = profileForEquipment(item);
-    return Array.isArray(item.ports) && item.ports.length ? item.ports : p.ports;
+    const p2 = profileForEquipment(item);
+    return Array.isArray(item.ports) && item.ports.length ? item.ports : p2.ports;
   }
   var ln = (x1, y1, x2, y2, cls = "") => ["line", x1, y1, x2, y2, cls];
-  var rc = (x2, y, w, h, r = 2, cls = "") => ["rect", x2, y, w, h, r, cls];
-  var ci = (cx, cy, r, cls = "") => ["circle", cx, cy, r, cls];
+  var rc = (x, y, w, h, r2 = 2, cls = "") => ["rect", x, y, w, h, r2, cls];
+  var ci = (cx, cy, r2, cls = "") => ["circle", cx, cy, r2, cls];
   var pa = (d, cls = "") => ["path", d, cls];
-  var tx = (x2, y, value, cls = "txt") => ["text", x2, y, value, cls];
+  var tx = (x, y, value, cls = "txt") => ["text", x, y, value, cls];
   var TANK_SHELL = "M18 9 Q18 4 32 4 Q46 4 46 9 L46 55 Q46 60 32 60 Q18 60 18 55 Z";
   var gauge = (label) => [
     ci(32, 32, 22, "body"),
@@ -8429,20 +13075,20 @@ function gltText(key) {
       return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" ${common}/>`;
     }
     if (kind === "rect") {
-      const [, x2, y, w, h, r] = primitive;
-      return `<rect x="${x2}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="none" ${common}/>`;
+      const [, x, y, w, h, r2] = primitive;
+      return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r2}" fill="none" ${common}/>`;
     }
     if (kind === "circle") {
-      const [, cx, cy, r] = primitive;
-      return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" ${common}/>`;
+      const [, cx, cy, r2] = primitive;
+      return `<circle cx="${cx}" cy="${cy}" r="${r2}" fill="none" ${common}/>`;
     }
     if (kind === "path") {
       const [, d] = primitive;
       return `<path d="${escapeXml(d)}" fill="none" ${common}/>`;
     }
     if (kind === "text") {
-      const [, x2, y, value] = primitive;
-      return `<text x="${x2}" y="${y}" text-anchor="middle" font-size="9" font-weight="700" fill="${stroke}" stroke="none">${escapeXml(value)}</text>`;
+      const [, x, y, value] = primitive;
+      return `<text x="${x}" y="${y}" text-anchor="middle" font-size="9" font-weight="700" fill="${stroke}" stroke="none">${escapeXml(value)}</text>`;
     }
     throw new Error(`unknown symbol primitive: ${String(kind)}`);
   }
@@ -52388,7 +57034,7 @@ function gltText(key) {
 
   // src/v100/project-contract.mjs
   var { contractLimits: contractLimits2 } = project_validators_exports;
-  var PROJECT_VALIDATORS = Object.keys(project_validators_exports).filter((name) => /^project\d+$/.test(name)).sort((a, b) => Number(a.slice(7)) - Number(b.slice(7))).map((name) => project_validators_exports[name]);
+  var PROJECT_VALIDATORS = Object.keys(project_validators_exports).filter((name) => /^project\d+$/.test(name)).sort((a2, b) => Number(a2.slice(7)) - Number(b.slice(7))).map((name) => project_validators_exports[name]);
   var ID_COLLECTIONS = [
     "alarms",
     "assets",
@@ -52492,7 +57138,7 @@ function gltText(key) {
     const bitLength = source.length * 8;
     view.setUint32(paddedLength - 8, Math.floor(bitLength / 4294967296), false);
     view.setUint32(paddedLength - 4, bitLength >>> 0, false);
-    const hash2 = Uint32Array.from([
+    const hash = Uint32Array.from([
       1779033703,
       3144134277,
       1013904242,
@@ -52512,33 +57158,33 @@ function gltText(key) {
         const sigma1 = rotateRight(right, 17) ^ rotateRight(right, 19) ^ right >>> 10;
         words2[index] = words2[index - 16] + sigma0 + words2[index - 7] + sigma1 >>> 0;
       }
-      let [a, b, c, d, e, f, g3, h] = hash2;
+      let [a2, b, c2, d, e2, f2, g3, h] = hash;
       for (let index = 0; index < 64; index += 1) {
-        const sum1 = rotateRight(e, 6) ^ rotateRight(e, 11) ^ rotateRight(e, 25);
-        const choice = e & f ^ ~e & g3;
+        const sum1 = rotateRight(e2, 6) ^ rotateRight(e2, 11) ^ rotateRight(e2, 25);
+        const choice = e2 & f2 ^ ~e2 & g3;
         const temporary1 = h + sum1 + choice + SHA256_ROUND_CONSTANTS[index] + words2[index] >>> 0;
-        const sum0 = rotateRight(a, 2) ^ rotateRight(a, 13) ^ rotateRight(a, 22);
-        const majority = a & b ^ a & c ^ b & c;
+        const sum0 = rotateRight(a2, 2) ^ rotateRight(a2, 13) ^ rotateRight(a2, 22);
+        const majority = a2 & b ^ a2 & c2 ^ b & c2;
         const temporary2 = sum0 + majority >>> 0;
         h = g3;
-        g3 = f;
-        f = e;
-        e = d + temporary1 >>> 0;
-        d = c;
-        c = b;
-        b = a;
-        a = temporary1 + temporary2 >>> 0;
+        g3 = f2;
+        f2 = e2;
+        e2 = d + temporary1 >>> 0;
+        d = c2;
+        c2 = b;
+        b = a2;
+        a2 = temporary1 + temporary2 >>> 0;
       }
-      hash2[0] = hash2[0] + a >>> 0;
-      hash2[1] = hash2[1] + b >>> 0;
-      hash2[2] = hash2[2] + c >>> 0;
-      hash2[3] = hash2[3] + d >>> 0;
-      hash2[4] = hash2[4] + e >>> 0;
-      hash2[5] = hash2[5] + f >>> 0;
-      hash2[6] = hash2[6] + g3 >>> 0;
-      hash2[7] = hash2[7] + h >>> 0;
+      hash[0] = hash[0] + a2 >>> 0;
+      hash[1] = hash[1] + b >>> 0;
+      hash[2] = hash[2] + c2 >>> 0;
+      hash[3] = hash[3] + d >>> 0;
+      hash[4] = hash[4] + e2 >>> 0;
+      hash[5] = hash[5] + f2 >>> 0;
+      hash[6] = hash[6] + g3 >>> 0;
+      hash[7] = hash[7] + h >>> 0;
     }
-    return [...hash2].map((value) => value.toString(16).padStart(8, "0")).join("");
+    return [...hash].map((value) => value.toString(16).padStart(8, "0")).join("");
   }
   function escapePointer(value) {
     return String(value).replaceAll("~", "~0").replaceAll("/", "~1");
@@ -53070,1629 +57716,159 @@ function gltText(key) {
     };
   }
 
-  // node_modules/@zip.js/zip.js/lib/core/constants.js
-  var MAX_32_BITS = 4294967295;
-  var MAX_16_BITS = 65535;
-  var MAX_8_BITS = 255;
-  var COMPRESSION_METHOD_DEFLATE = 8;
-  var COMPRESSION_METHOD_DEFLATE_64 = 9;
-  var COMPRESSION_METHOD_STORE = 0;
-  var COMPRESSION_METHOD_AES = 99;
-  var LOCAL_FILE_HEADER_SIGNATURE = 67324752;
-  var SPLIT_ZIP_FILE_SIGNATURE = 134695760;
-  var DATA_DESCRIPTOR_RECORD_SIGNATURE = SPLIT_ZIP_FILE_SIGNATURE;
-  var CENTRAL_FILE_HEADER_SIGNATURE = 33639248;
-  var END_OF_CENTRAL_DIR_SIGNATURE = 101010256;
-  var ZIP64_END_OF_CENTRAL_DIR_SIGNATURE = 101075792;
-  var ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE = 117853008;
-  var CENTRAL_FILE_HEADER_LENGTH = 46;
-  var END_OF_CENTRAL_DIR_LENGTH = 22;
-  var ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH = 20;
-  var ZIP64_END_OF_CENTRAL_DIR_LENGTH = 56;
-  var ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH = END_OF_CENTRAL_DIR_LENGTH + ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH + ZIP64_END_OF_CENTRAL_DIR_LENGTH;
-  var DATA_DESCRIPTOR_RECORD_LENGTH = 12;
-  var DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH = 20;
-  var DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH = 4;
-  var EXTRAFIELD_TYPE_ZIP64 = 1;
-  var EXTRAFIELD_TYPE_AES = 39169;
-  var EXTRAFIELD_TYPE_NTFS = 10;
-  var EXTRAFIELD_TYPE_NTFS_TAG1 = 1;
-  var EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP = 21589;
-  var EXTRAFIELD_TYPE_UNICODE_PATH = 28789;
-  var EXTRAFIELD_TYPE_UNICODE_COMMENT = 25461;
-  var EXTRAFIELD_TYPE_USDZ = 6534;
-  var EXTRAFIELD_TYPE_INFOZIP = 30837;
-  var EXTRAFIELD_TYPE_UNIX = 30805;
-  var BITFLAG_ENCRYPTED = 1;
-  var BITFLAG_LEVEL = 6;
-  var BITFLAG_LEVEL_MAX_MASK = 2;
-  var BITFLAG_LEVEL_FAST_MASK = 4;
-  var BITFLAG_LEVEL_SUPER_FAST_MASK = 6;
-  var BITFLAG_DATA_DESCRIPTOR = 8;
-  var BITFLAG_LANG_ENCODING_FLAG = 2048;
-  var FILE_ATTR_MSDOS_DIR_MASK = 16;
-  var FILE_ATTR_MSDOS_READONLY_MASK = 1;
-  var FILE_ATTR_MSDOS_HIDDEN_MASK = 2;
-  var FILE_ATTR_MSDOS_SYSTEM_MASK = 4;
-  var FILE_ATTR_MSDOS_ARCHIVE_MASK = 32;
-  var FILE_ATTR_UNIX_TYPE_MASK = 61440;
-  var FILE_ATTR_UNIX_TYPE_DIR = 16384;
-  var FILE_ATTR_UNIX_EXECUTABLE_MASK = 73;
-  var FILE_ATTR_UNIX_DEFAULT_MASK = 420;
-  var FILE_ATTR_UNIX_SETUID_MASK = 2048;
-  var FILE_ATTR_UNIX_SETGID_MASK = 1024;
-  var FILE_ATTR_UNIX_STICKY_MASK = 512;
-  var VERSION_DEFLATE = 20;
-  var VERSION_ZIP64 = 45;
-  var VERSION_AES = 51;
-  var DIRECTORY_SIGNATURE = "/";
-  var HEADER_SIZE = 30;
-  var HEADER_OFFSET_VERSION = 0;
-  var HEADER_OFFSET_SIGNATURE = 10;
-  var HEADER_OFFSET_COMPRESSED_SIZE = 14;
-  var HEADER_OFFSET_UNCOMPRESSED_SIZE = 18;
-  var LOCAL_HEADER_COMMON_OFFSET = 4;
-  var MAX_DATE = new Date(2107, 11, 31);
-  var MIN_DATE = new Date(1980, 0, 1);
-  var UNDEFINED_VALUE = void 0;
-  var INFINITY_VALUE = Infinity;
-  var UNDEFINED_TYPE = "undefined";
-  var FUNCTION_TYPE = "function";
-  var OBJECT_TYPE = "object";
-
-  // node_modules/@zip.js/zip.js/lib/core/configuration.js
-  var MINIMUM_CHUNK_SIZE = 64;
-  var maxWorkers = 2;
-  try {
-    if (typeof navigator != UNDEFINED_TYPE && navigator.hardwareConcurrency) {
-      maxWorkers = navigator.hardwareConcurrency;
-    }
-  } catch {
-  }
-  var DEFAULT_CONFIGURATION = {
-    workerURI: "./core/web-worker-wasm.js",
-    wasmURI: "./core/streams/zlib-wasm/zlib-streams.wasm",
-    chunkSize: 64 * 1024,
-    maxWorkers,
-    terminateWorkerTimeout: 5e3,
-    workerStarvationTimeout: 5e3,
-    useWebWorkers: true,
-    useCompressionStream: true,
-    CompressionStream: typeof CompressionStream != UNDEFINED_TYPE && CompressionStream,
-    DecompressionStream: typeof DecompressionStream != UNDEFINED_TYPE && DecompressionStream
-  };
-  var config = Object.assign({}, DEFAULT_CONFIGURATION);
-  function getConfiguration() {
-    return config;
-  }
-  function getChunkSize(config2) {
-    return Math.max(config2.chunkSize, MINIMUM_CHUNK_SIZE);
-  }
-  function configure(configuration) {
-    const {
-      baseURI,
-      chunkSize,
-      maxWorkers: maxWorkers2,
-      terminateWorkerTimeout,
-      workerStarvationTimeout,
-      useCompressionStream,
-      useWebWorkers,
-      CompressionStream: CompressionStream2,
-      DecompressionStream: DecompressionStream2,
-      CompressionStreamZlib,
-      DecompressionStreamZlib,
-      workerURI,
-      wasmURI
-    } = configuration;
-    setIfDefined("baseURI", baseURI);
-    setIfDefined("wasmURI", wasmURI);
-    setIfDefined("workerURI", workerURI);
-    setIfDefined("chunkSize", chunkSize);
-    setIfDefined("maxWorkers", maxWorkers2);
-    setIfDefined("terminateWorkerTimeout", terminateWorkerTimeout);
-    setIfDefined("workerStarvationTimeout", workerStarvationTimeout);
-    setIfDefined("useCompressionStream", useCompressionStream);
-    setIfDefined("useWebWorkers", useWebWorkers);
-    setIfDefined("CompressionStream", CompressionStream2);
-    setIfDefined("DecompressionStream", DecompressionStream2);
-    setIfDefined("CompressionStreamZlib", CompressionStreamZlib);
-    setIfDefined("DecompressionStreamZlib", DecompressionStreamZlib);
-  }
-  function setIfDefined(propertyName, propertyValue) {
-    if (propertyValue !== UNDEFINED_VALUE) {
-      config[propertyName] = propertyValue;
-    }
-  }
+  // node_modules/@zip.js/zip.js/lib/zip-fs-native.js
+  init_configuration();
 
   // node_modules/@zip.js/zip.js/lib/core/web-worker-inline-native.js
-  var A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
-  function g(g3) {
-    g3({ workerURI: (g4) => {
-      const B = "text/javascript", I = ((g5) => {
-        g5 = ((g6) => {
-          const B3 = (g6 = (g6 + "").replace(/[^A-Za-z0-9+/=]/g, "")).length, I3 = [];
-          for (let E3 = 0; B3 > E3; E3 += 4) {
-            const B4 = A.indexOf(g6[E3]) << 18 | A.indexOf(g6[E3 + 1]) << 12 | (63 & A.indexOf(g6[E3 + 2])) << 6 | 63 & A.indexOf(g6[E3 + 3]);
-            I3.push(B4 >> 16 & 255), "=" !== g6[E3 + 2] && I3.push(B4 >> 8 & 255), "=" !== g6[E3 + 3] && I3.push(255 & B4);
-          }
-          return new Uint8Array(I3);
-        })(g5);
-        let B2 = new Uint8Array(1024), I2 = 0;
-        for (let A2 = 0; A2 < g5.length; ) {
-          const C = g5[A2++];
-          if (128 & C) {
-            const Y = 3 + (127 & C), Q2 = g5[A2++] << 8 | g5[A2++], F = I2 - Q2;
-            E2(I2 + Y);
-            for (let A3 = 0; Y > A3; A3++) B2[I2++] = B2[F + A3];
-          } else {
-            const Y = C;
-            E2(I2 + Y);
-            for (let E3 = 0; Y > E3 && A2 < g5.length; E3++) B2[I2++] = g5[A2++];
-          }
-        }
-        return ((g6) => {
-          let B3 = "";
-          const I3 = g6.length;
-          let E3 = 0;
-          for (; I3 > E3 + 2; E3 += 3) {
-            const I4 = g6[E3] << 16 | g6[E3 + 1] << 8 | g6[E3 + 2];
-            B3 += A[I4 >> 18 & 63] + A[I4 >> 12 & 63] + A[I4 >> 6 & 63] + A[63 & I4];
-          }
-          const C = I3 - E3;
-          if (1 === C) {
-            const I4 = g6[E3] << 16;
-            B3 += A[I4 >> 18 & 63] + A[I4 >> 12 & 63] + "==";
-          } else if (2 === C) {
-            const I4 = g6[E3] << 16 | g6[E3 + 1] << 8;
-            B3 += A[I4 >> 18 & 63] + A[I4 >> 12 & 63] + A[I4 >> 6 & 63] + "=";
-          }
-          return B3;
-        })(new Uint8Array(B2.buffer.slice(0, I2)));
-        function E2(A2) {
-          if (B2.length < A2) {
-            let g6 = 2 * B2.length;
-            for (; A2 > g6; ) g6 *= 2;
-            const E3 = new Uint8Array(g6);
-            E3.set(B2.subarray(0, I2)), B2 = E3;
-          }
-        }
-      })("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");
-      if (g4) {
-        const A2 = atob(I), g5 = new Blob([A2], { type: B });
-        return URL.createObjectURL(g5);
-      }
-      return "data:" + B + ";base64," + I;
-    } });
+  var r = [3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258];
+  var l = [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0];
+  var s = [1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577];
+  var e = [0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13];
+  var n = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15];
+  var f = new Uint8Array(288);
+  f.fill(8, 0, 144), f.fill(9, 144, 256), f.fill(7, 256, 280), f.fill(8, 280, 288);
+  var t = new Uint8Array(30).fill(5);
+  function o(r2) {
+    const l2 = new Uint16Array(16);
+    for (const s3 of r2) l2[s3]++;
+    l2[0] = 0;
+    const s2 = new Uint16Array(17);
+    for (let r3 = 1; r3 <= 15; r3++) s2[r3 + 1] = s2[r3] + l2[r3];
+    const e2 = new Uint16Array(r2.length);
+    for (let l3 = 0; l3 < r2.length; l3++) r2[l3] && (e2[s2[r2[l3]]++] = l3);
+    return { lengthCounts: l2, symbols: e2 };
   }
+  var c = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  var g = (a = () => (function(c2) {
+    let g3 = 0, a2 = 0, W2 = 0, y = new Uint8Array(1024), U = 0, d = 0;
+    for (; !d; ) {
+      d = F(1);
+      const r2 = F(2);
+      if (0 == r2) J2();
+      else if (1 == r2) i(o(f), o(t));
+      else {
+        if (2 != r2) throw new Error("invalid deflate block type");
+        i(...V());
+      }
+    }
+    return y.subarray(0, U);
+    function q2() {
+      if (g3 >= c2.length) throw new Error("unexpected end of deflate data");
+      return c2[g3++];
+    }
+    function F(r2) {
+      for (; W2 < r2; ) a2 |= q2() << W2, W2 += 8;
+      const l2 = a2 & (1 << r2) - 1;
+      return a2 >>>= r2, W2 -= r2, l2;
+    }
+    function J2() {
+      a2 = 0, W2 = 0;
+      const r2 = q2() | q2() << 8;
+      g3 += 2, Y(U + r2);
+      for (let l2 = 0; l2 < r2; l2++) y[U++] = q2();
+    }
+    function i(n2, f2) {
+      let t2 = T9(n2);
+      for (; 256 != t2; ) {
+        if (t2 < 256) Y(U + 1), y[U++] = t2;
+        else {
+          const n3 = t2 - 257, o2 = r[n3] + F(l[n3]), c3 = T9(f2), g4 = s[c3] + F(e[c3]);
+          Y(U + o2);
+          const a3 = U - g4;
+          for (let r2 = 0; r2 < o2; r2++) y[U++] = y[a3 + r2];
+        }
+        t2 = T9(n2);
+      }
+    }
+    function V() {
+      const r2 = F(5) + 257, l2 = F(5) + 1, s2 = F(4) + 4, e2 = new Uint8Array(19);
+      for (let r3 = 0; r3 < s2; r3++) e2[n[r3]] = F(3);
+      const f2 = o(e2), t2 = new Uint8Array(r2 + l2);
+      let c3 = 0;
+      for (; c3 < t2.length; ) {
+        const r3 = T9(f2);
+        if (r3 < 16) t2[c3++] = r3;
+        else if (16 == r3) {
+          const r4 = t2[c3 - 1];
+          let l3 = F(2) + 3;
+          for (; l3--; ) t2[c3++] = r4;
+        } else c3 += 17 == r3 ? F(3) + 3 : F(7) + 11;
+      }
+      return [o(t2.subarray(0, r2)), o(t2.subarray(r2))];
+    }
+    function T9(r2) {
+      const { lengthCounts: l2, symbols: s2 } = r2;
+      let e2 = 0, n2 = 0, f2 = 0;
+      for (let r3 = 1; r3 <= 15; r3++) {
+        e2 |= F(1);
+        const t2 = l2[r3];
+        if (e2 - n2 < t2) return s2[f2 + (e2 - n2)];
+        f2 += t2, n2 = n2 + t2 << 1, e2 <<= 1;
+      }
+      throw new Error("invalid huffman code");
+    }
+    function Y(r2) {
+      if (y.length < r2) {
+        let l2 = 2 * y.length;
+        for (; l2 < r2; ) l2 *= 2;
+        const s2 = new Uint8Array(l2);
+        s2.set(y.subarray(0, U)), y = s2;
+      }
+    }
+  })((function(r2) {
+    const l2 = (r2 = String(r2).replace(/[^A-Za-z0-9+/=]/g, "")).length, s2 = [];
+    for (let e2 = 0; e2 < l2; e2 += 4) {
+      const l3 = c.indexOf(r2[e2]) << 18 | c.indexOf(r2[e2 + 1]) << 12 | (63 & c.indexOf(r2[e2 + 2])) << 6 | 63 & c.indexOf(r2[e2 + 3]);
+      s2.push(l3 >> 16 & 255), "=" !== r2[e2 + 2] && s2.push(l3 >> 8 & 255), "=" !== r2[e2 + 3] && s2.push(255 & l3);
+    }
+    return new Uint8Array(s2);
+  })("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")), (r2) => r2({ workerURI: (r3) => {
+    const l2 = "text/javascript";
+    let s2 = a();
+    if ("string" == typeof s2 && (s2 = new TextEncoder().encode(s2)), r3) {
+      const r4 = new Blob([s2], { type: l2 });
+      return URL.createObjectURL(r4);
+    }
+    return "data:" + l2 + ";base64," + (function(r4) {
+      let l3 = "";
+      const s3 = r4.length;
+      let e2 = 0;
+      for (; e2 + 2 < s3; e2 += 3) {
+        const s4 = r4[e2] << 16 | r4[e2 + 1] << 8 | r4[e2 + 2];
+        l3 += c[s4 >> 18 & 63] + c[s4 >> 12 & 63] + c[s4 >> 6 & 63] + c[63 & s4];
+      }
+      const n2 = s3 - e2;
+      if (1 === n2) {
+        const s4 = r4[e2] << 16;
+        l3 += c[s4 >> 18 & 63] + c[s4 >> 12 & 63] + "==";
+      } else if (2 === n2) {
+        const s4 = r4[e2] << 16 | r4[e2 + 1] << 8;
+        l3 += c[s4 >> 18 & 63] + c[s4 >> 12 & 63] + c[s4 >> 6 & 63] + "=";
+      }
+      return l3;
+    })(s2);
+  } }));
+  var a;
 
-  // node_modules/@zip.js/zip.js/lib/core/streams/codecs/crc32.js
-  var T = [[], [], [], [], [], [], [], []];
-  for (let n = 0; n < 256; n++) {
-    let t = n;
-    for (let j2 = 0; j2 < 8; j2++) {
-      t = t & 1 ? t >>> 1 ^ 3988292384 : t >>> 1;
-    }
-    T[0][n] = t;
-  }
-  for (let n = 0; n < 256; n++) {
-    for (let k2 = 1; k2 < 8; k2++) {
-      const previous = T[k2 - 1][n];
-      T[k2][n] = previous >>> 8 ^ T[0][previous & 255];
-    }
-  }
-  var [T0, T1, T2, T3, T4, T5, T6, T7] = T;
-  var Crc32 = class {
-    constructor(crc) {
-      this.crc = crc || -1;
-    }
-    append(data) {
-      let crc = this.crc | 0;
-      const length = data.length | 0;
-      let offset = 0;
-      if (length >= 8 && data.buffer) {
-        const view = new DataView(data.buffer, data.byteOffset, length);
-        const end = length - 8;
-        for (; offset <= end; offset += 8) {
-          const a = crc ^ view.getInt32(offset, true);
-          const b = view.getInt32(offset + 4, true);
-          crc = T7[a & 255] ^ T6[a >>> 8 & 255] ^ T5[a >>> 16 & 255] ^ T4[a >>> 24 & 255] ^ T3[b & 255] ^ T2[b >>> 8 & 255] ^ T1[b >>> 16 & 255] ^ T0[b >>> 24 & 255];
-        }
-      }
-      for (; offset < length; offset++) {
-        crc = crc >>> 8 ^ T0[(crc ^ data[offset]) & 255];
-      }
-      this.crc = crc;
-    }
-    get() {
-      return ~this.crc;
-    }
-  };
+  // node_modules/@zip.js/zip.js/lib/zip-core-base.js
+  init_configuration();
 
-  // node_modules/@zip.js/zip.js/lib/core/streams/crc32-stream.js
-  var Crc32Stream = class extends TransformStream {
-    constructor() {
-      let stream;
-      const crc32 = new Crc32();
-      super({
-        transform(chunk, controller) {
-          crc32.append(chunk);
-          controller.enqueue(chunk);
-        },
-        flush() {
-          const value = new Uint8Array(4);
-          const dataView = new DataView(value.buffer);
-          dataView.setUint32(0, crc32.get());
-          stream.value = value;
-        }
-      });
-      stream = this;
-    }
-  };
-
-  // node_modules/@zip.js/zip.js/lib/core/util/encode-text.js
-  function encodeText(value) {
-    if (typeof TextEncoder == UNDEFINED_TYPE) {
-      value = unescape(encodeURIComponent(value));
-      const result2 = new Uint8Array(value.length);
-      for (let i = 0; i < result2.length; i++) {
-        result2[i] = value.charCodeAt(i);
-      }
-      return result2;
-    } else {
-      return new TextEncoder().encode(value);
-    }
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/streams/codecs/sjcl.js
-  var bitArray = {
-    /**
-     * Concatenate two bit arrays.
-     * @param {bitArray} a1 The first array.
-     * @param {bitArray} a2 The second array.
-     * @return {bitArray} The concatenation of a1 and a2.
-     */
-    concat(a1, a2) {
-      if (a1.length === 0 || a2.length === 0) {
-        return a1.concat(a2);
-      }
-      const last = a1[a1.length - 1], shift = bitArray.getPartial(last);
-      if (shift === 32) {
-        return a1.concat(a2);
-      } else {
-        return bitArray._shiftRight(a2, shift, last | 0, a1.slice(0, a1.length - 1));
-      }
-    },
-    /**
-     * Find the length of an array of bits.
-     * @param {bitArray} a The array.
-     * @return {Number} The length of a, in bits.
-     */
-    bitLength(a) {
-      const l = a.length;
-      if (l === 0) {
-        return 0;
-      }
-      const x2 = a[l - 1];
-      return (l - 1) * 32 + bitArray.getPartial(x2);
-    },
-    /**
-     * Truncate an array.
-     * @param {bitArray} a The array.
-     * @param {Number} len The length to truncate to, in bits.
-     * @return {bitArray} A new array, truncated to len bits.
-     */
-    clamp(a, len) {
-      if (a.length * 32 < len) {
-        return a;
-      }
-      a = a.slice(0, Math.ceil(len / 32));
-      const l = a.length;
-      len = len & 31;
-      if (l > 0 && len) {
-        a[l - 1] = bitArray.partial(len, a[l - 1] & 2147483648 >> len - 1, 1);
-      }
-      return a;
-    },
-    /**
-     * Make a partial word for a bit array.
-     * @param {Number} len The number of bits in the word.
-     * @param {Number} x The bits.
-     * @param {Number} [_end=0] Pass 1 if x has already been shifted to the high side.
-     * @return {Number} The partial word.
-     */
-    partial(len, x2, _end) {
-      if (len === 32) {
-        return x2;
-      }
-      return (_end ? x2 | 0 : x2 << 32 - len) + len * 1099511627776;
-    },
-    /**
-     * Get the number of bits used by a partial word.
-     * @param {Number} x The partial word.
-     * @return {Number} The number of bits used by the partial word.
-     */
-    getPartial(x2) {
-      return Math.round(x2 / 1099511627776) || 32;
-    },
-    /** Shift an array right.
-     * @param {bitArray} a The array to shift.
-     * @param {Number} shift The number of bits to shift.
-     * @param {Number} [carry=0] A byte to carry in
-     * @param {bitArray} [out=[]] An array to prepend to the output.
-     * @private
-     */
-    _shiftRight(a, shift, carry, out) {
-      if (out === void 0) {
-        out = [];
-      }
-      for (; shift >= 32; shift -= 32) {
-        out.push(carry);
-        carry = 0;
-      }
-      if (shift === 0) {
-        return out.concat(a);
-      }
-      for (let i = 0; i < a.length; i++) {
-        out.push(carry | a[i] >>> shift);
-        carry = a[i] << 32 - shift;
-      }
-      const last2 = a.length ? a[a.length - 1] : 0;
-      const shift2 = bitArray.getPartial(last2);
-      out.push(bitArray.partial(shift + shift2 & 31, shift + shift2 > 32 ? carry : out.pop(), 1));
-      return out;
-    }
-  };
-  var codec = {
-    bytes: {
-      /** Convert from a bitArray to an array of bytes. */
-      fromBits(arr2) {
-        const bl = bitArray.bitLength(arr2);
-        const byteLength = bl / 8;
-        const out = new Uint8Array(byteLength);
-        let tmp;
-        for (let i = 0; i < byteLength; i++) {
-          if ((i & 3) === 0) {
-            tmp = arr2[i / 4];
-          }
-          out[i] = tmp >>> 24;
-          tmp <<= 8;
-        }
-        return out;
-      },
-      /** Convert from an array of bytes to a bitArray. */
-      toBits(bytes) {
-        const out = [];
-        let i;
-        let tmp = 0;
-        for (i = 0; i < bytes.length; i++) {
-          tmp = tmp << 8 | bytes[i];
-          if ((i & 3) === 3) {
-            out.push(tmp);
-            tmp = 0;
-          }
-        }
-        if (i & 3) {
-          out.push(bitArray.partial(8 * (i & 3), tmp));
-        }
-        return out;
-      }
-    }
-  };
-  var hash = {};
-  hash.sha1 = class {
-    constructor(hash2) {
-      const sha1 = this;
-      sha1.blockSize = 512;
-      sha1._init = [1732584193, 4023233417, 2562383102, 271733878, 3285377520];
-      sha1._key = [1518500249, 1859775393, 2400959708, 3395469782];
-      if (hash2) {
-        sha1._h = hash2._h.slice(0);
-        sha1._buffer = hash2._buffer.slice(0);
-        sha1._length = hash2._length;
-      } else {
-        sha1.reset();
-      }
-    }
-    /**
-     * Reset the hash state.
-     * @return this
-     */
-    reset() {
-      const sha1 = this;
-      sha1._h = sha1._init.slice(0);
-      sha1._buffer = [];
-      sha1._length = 0;
-      return sha1;
-    }
-    /**
-     * Input several words to the hash.
-     * @param {bitArray|String} data the data to hash.
-     * @return this
-     */
-    update(data) {
-      const sha1 = this;
-      if (typeof data === "string") {
-        data = codec.utf8String.toBits(data);
-      }
-      const b = sha1._buffer = bitArray.concat(sha1._buffer, data);
-      const ol = sha1._length;
-      const nl = sha1._length = ol + bitArray.bitLength(data);
-      if (nl > 9007199254740991) {
-        throw new Error("Cannot hash more than 2^53 - 1 bits");
-      }
-      const c = new Uint32Array(b);
-      let j2 = 0;
-      for (let i = sha1.blockSize + ol - (sha1.blockSize + ol & sha1.blockSize - 1); i <= nl; i += sha1.blockSize) {
-        sha1._block(c.subarray(16 * j2, 16 * (j2 + 1)));
-        j2 += 1;
-      }
-      b.splice(0, 16 * j2);
-      return sha1;
-    }
-    /**
-     * Complete hashing and output the hash value.
-     * @return {bitArray} The hash value, an array of 5 big-endian words. TODO
-     */
-    finalize() {
-      const sha1 = this;
-      let b = sha1._buffer;
-      const h = sha1._h;
-      b = bitArray.concat(b, [bitArray.partial(1, 1)]);
-      for (let i = b.length + 2; i & 15; i++) {
-        b.push(0);
-      }
-      b.push(Math.floor(sha1._length / 4294967296));
-      b.push(sha1._length | 0);
-      while (b.length) {
-        sha1._block(b.splice(0, 16));
-      }
-      sha1.reset();
-      return h;
-    }
-    /**
-     * The SHA-1 logical functions f(0), f(1), ..., f(79).
-     * @private
-     */
-    _f(t, b, c, d) {
-      if (t <= 19) {
-        return b & c | ~b & d;
-      } else if (t <= 39) {
-        return b ^ c ^ d;
-      } else if (t <= 59) {
-        return b & c | b & d | c & d;
-      } else if (t <= 79) {
-        return b ^ c ^ d;
-      }
-    }
-    /**
-     * Circular left-shift operator.
-     * @private
-     */
-    _S(n, x2) {
-      return x2 << n | x2 >>> 32 - n;
-    }
-    /**
-     * Perform one cycle of SHA-1.
-     * @param {Uint32Array|bitArray} words one block of words.
-     * @private
-     */
-    _block(words2) {
-      const sha1 = this;
-      const h = sha1._h;
-      const w = Array(80);
-      for (let j2 = 0; j2 < 16; j2++) {
-        w[j2] = words2[j2];
-      }
-      let a = h[0];
-      let b = h[1];
-      let c = h[2];
-      let d = h[3];
-      let e = h[4];
-      for (let t = 0; t <= 79; t++) {
-        if (t >= 16) {
-          w[t] = sha1._S(1, w[t - 3] ^ w[t - 8] ^ w[t - 14] ^ w[t - 16]);
-        }
-        const tmp = sha1._S(5, a) + sha1._f(t, b, c, d) + e + w[t] + sha1._key[Math.floor(t / 20)] | 0;
-        e = d;
-        d = c;
-        c = sha1._S(30, b);
-        b = a;
-        a = tmp;
-      }
-      h[0] = h[0] + a | 0;
-      h[1] = h[1] + b | 0;
-      h[2] = h[2] + c | 0;
-      h[3] = h[3] + d | 0;
-      h[4] = h[4] + e | 0;
-    }
-  };
-  var cipher = {};
-  cipher.aes = class {
-    constructor(key) {
-      const aes = this;
-      aes._tables = [[[], [], [], [], []], [[], [], [], [], []]];
-      if (!aes._tables[0][0][0]) {
-        aes._precompute();
-      }
-      const sbox = aes._tables[0][4];
-      const decTable = aes._tables[1];
-      const keyLen = key.length;
-      let i, encKey, decKey, rcon = 1;
-      if (keyLen !== 4 && keyLen !== 6 && keyLen !== 8) {
-        throw new Error("invalid aes key size");
-      }
-      aes._key = [encKey = key.slice(0), decKey = []];
-      for (i = keyLen; i < 4 * keyLen + 28; i++) {
-        let tmp = encKey[i - 1];
-        if (i % keyLen === 0 || keyLen === 8 && i % keyLen === 4) {
-          tmp = sbox[tmp >>> 24] << 24 ^ sbox[tmp >> 16 & 255] << 16 ^ sbox[tmp >> 8 & 255] << 8 ^ sbox[tmp & 255];
-          if (i % keyLen === 0) {
-            tmp = tmp << 8 ^ tmp >>> 24 ^ rcon << 24;
-            rcon = rcon << 1 ^ (rcon >> 7) * 283;
-          }
-        }
-        encKey[i] = encKey[i - keyLen] ^ tmp;
-      }
-      for (let j2 = 0; i; j2++, i--) {
-        const tmp = encKey[j2 & 3 ? i : i - 4];
-        if (i <= 4 || j2 < 4) {
-          decKey[j2] = tmp;
-        } else {
-          decKey[j2] = decTable[0][sbox[tmp >>> 24]] ^ decTable[1][sbox[tmp >> 16 & 255]] ^ decTable[2][sbox[tmp >> 8 & 255]] ^ decTable[3][sbox[tmp & 255]];
-        }
-      }
-    }
-    // public
-    /* Something like this might appear here eventually
-    name: "AES",
-    blockSize: 4,
-    keySizes: [4,6,8],
-    */
-    /**
-     * Encrypt an array of 4 big-endian words.
-     * @param {Array} data The plaintext.
-     * @return {Array} The ciphertext.
-     */
-    encrypt(data) {
-      return this._crypt(data, 0);
-    }
-    /**
-     * Decrypt an array of 4 big-endian words.
-     * @param {Array} data The ciphertext.
-     * @return {Array} The plaintext.
-     */
-    decrypt(data) {
-      return this._crypt(data, 1);
-    }
-    /**
-     * Expand the S-box tables.
-     *
-     * @private
-     */
-    _precompute() {
-      const encTable = this._tables[0];
-      const decTable = this._tables[1];
-      const sbox = encTable[4];
-      const sboxInv = decTable[4];
-      const d = [];
-      const th = [];
-      let xInv, x2, x4, x8;
-      for (let i = 0; i < 256; i++) {
-        th[(d[i] = i << 1 ^ (i >> 7) * 283) ^ i] = i;
-      }
-      for (let x3 = xInv = 0; !sbox[x3]; x3 ^= x2 || 1, xInv = th[xInv] || 1) {
-        let s = xInv ^ xInv << 1 ^ xInv << 2 ^ xInv << 3 ^ xInv << 4;
-        s = s >> 8 ^ s & 255 ^ 99;
-        sbox[x3] = s;
-        sboxInv[s] = x3;
-        x8 = d[x4 = d[x2 = d[x3]]];
-        let tDec = x8 * 16843009 ^ x4 * 65537 ^ x2 * 257 ^ x3 * 16843008;
-        let tEnc = d[s] * 257 ^ s * 16843008;
-        for (let i = 0; i < 4; i++) {
-          encTable[i][x3] = tEnc = tEnc << 24 ^ tEnc >>> 8;
-          decTable[i][s] = tDec = tDec << 24 ^ tDec >>> 8;
-        }
-      }
-      for (let i = 0; i < 5; i++) {
-        encTable[i] = encTable[i].slice(0);
-        decTable[i] = decTable[i].slice(0);
-      }
-    }
-    /**
-     * Encryption and decryption core.
-     * @param {Array} input Four words to be encrypted or decrypted.
-     * @param dir The direction, 0 for encrypt and 1 for decrypt.
-     * @return {Array} The four encrypted or decrypted words.
-     * @private
-     */
-    _crypt(input, dir) {
-      if (input.length !== 4) {
-        throw new Error("invalid aes block size");
-      }
-      const key = this._key[dir];
-      const nInnerRounds = key.length / 4 - 2;
-      const out = [0, 0, 0, 0];
-      const table2 = this._tables[dir];
-      const t0 = table2[0];
-      const t1 = table2[1];
-      const t2 = table2[2];
-      const t3 = table2[3];
-      const sbox = table2[4];
-      let a = input[0] ^ key[0];
-      let b = input[dir ? 3 : 1] ^ key[1];
-      let c = input[2] ^ key[2];
-      let d = input[dir ? 1 : 3] ^ key[3];
-      let kIndex = 4;
-      let a2, b2, c2;
-      for (let i = 0; i < nInnerRounds; i++) {
-        a2 = t0[a >>> 24] ^ t1[b >> 16 & 255] ^ t2[c >> 8 & 255] ^ t3[d & 255] ^ key[kIndex];
-        b2 = t0[b >>> 24] ^ t1[c >> 16 & 255] ^ t2[d >> 8 & 255] ^ t3[a & 255] ^ key[kIndex + 1];
-        c2 = t0[c >>> 24] ^ t1[d >> 16 & 255] ^ t2[a >> 8 & 255] ^ t3[b & 255] ^ key[kIndex + 2];
-        d = t0[d >>> 24] ^ t1[a >> 16 & 255] ^ t2[b >> 8 & 255] ^ t3[c & 255] ^ key[kIndex + 3];
-        kIndex += 4;
-        a = a2;
-        b = b2;
-        c = c2;
-      }
-      for (let i = 0; i < 4; i++) {
-        out[dir ? 3 & -i : i] = sbox[a >>> 24] << 24 ^ sbox[b >> 16 & 255] << 16 ^ sbox[c >> 8 & 255] << 8 ^ sbox[d & 255] ^ key[kIndex++];
-        a2 = a;
-        a = b;
-        b = c;
-        c = d;
-        d = a2;
-      }
-      return out;
-    }
-  };
-  var mode = {};
-  mode.ctrGladman = class {
-    constructor(prf, iv) {
-      this._prf = prf;
-      this._initIv = iv;
-      this._iv = iv;
-    }
-    reset() {
-      this._iv = this._initIv;
-    }
-    /** Input some data to calculate.
-     * @param {bitArray} data the data to process, it must be intergral multiple of 128 bits unless it's the last.
-     */
-    update(data) {
-      return this.calculate(this._prf, data, this._iv);
-    }
-    incWord(word) {
-      if ((word >> 24 & 255) === 255) {
-        let b1 = word >> 16 & 255;
-        let b2 = word >> 8 & 255;
-        let b3 = word & 255;
-        if (b1 === 255) {
-          b1 = 0;
-          if (b2 === 255) {
-            b2 = 0;
-            if (b3 === 255) {
-              b3 = 0;
-            } else {
-              ++b3;
-            }
-          } else {
-            ++b2;
-          }
-        } else {
-          ++b1;
-        }
-        word = 0;
-        word += b1 << 16;
-        word += b2 << 8;
-        word += b3;
-      } else {
-        word += 1 << 24;
-      }
-      return word;
-    }
-    incCounter(counter) {
-      if ((counter[0] = this.incWord(counter[0])) === 0) {
-        counter[1] = this.incWord(counter[1]);
-      }
-    }
-    calculate(prf, data, iv) {
-      let l;
-      if (!(l = data.length)) {
-        return [];
-      }
-      const bl = bitArray.bitLength(data);
-      for (let i = 0; i < l; i += 4) {
-        this.incCounter(iv);
-        const e = prf.encrypt(iv);
-        data[i] ^= e[0];
-        data[i + 1] ^= e[1];
-        data[i + 2] ^= e[2];
-        data[i + 3] ^= e[3];
-      }
-      return bitArray.clamp(data, bl);
-    }
-  };
-  var misc = {
-    importKey(password) {
-      return new misc.hmacSha1(codec.bytes.toBits(password));
-    },
-    pbkdf2(prf, salt, count, length) {
-      count = count || 1e4;
-      if (length < 0 || count < 0) {
-        throw new Error("invalid params to pbkdf2");
-      }
-      const byteLength = (length >> 5) + 1 << 2;
-      let u, ui, i, j2, k2;
-      const arrayBuffer = new ArrayBuffer(byteLength);
-      const out = new DataView(arrayBuffer);
-      let outLength = 0;
-      const b = bitArray;
-      salt = codec.bytes.toBits(salt);
-      for (k2 = 1; outLength < (byteLength || 1); k2++) {
-        u = ui = prf.encrypt(b.concat(salt, [k2]));
-        for (i = 1; i < count; i++) {
-          ui = prf.encrypt(ui);
-          for (j2 = 0; j2 < ui.length; j2++) {
-            u[j2] ^= ui[j2];
-          }
-        }
-        for (i = 0; outLength < (byteLength || 1) && i < u.length; i++) {
-          out.setInt32(outLength, u[i]);
-          outLength += 4;
-        }
-      }
-      return arrayBuffer.slice(0, length / 8);
-    }
-  };
-  misc.hmacSha1 = class {
-    constructor(key) {
-      const hmac = this;
-      const Hash = hmac._hash = hash.sha1;
-      const exKey = [[], []];
-      hmac._baseHash = [new Hash(), new Hash()];
-      const bs = hmac._baseHash[0].blockSize / 32;
-      if (key.length > bs) {
-        key = new Hash().update(key).finalize();
-      }
-      for (let i = 0; i < bs; i++) {
-        exKey[0][i] = key[i] ^ 909522486;
-        exKey[1][i] = key[i] ^ 1549556828;
-      }
-      hmac._baseHash[0].update(exKey[0]);
-      hmac._baseHash[1].update(exKey[1]);
-      hmac._resultHash = new Hash(hmac._baseHash[0]);
-    }
-    reset() {
-      const hmac = this;
-      hmac._resultHash = new hmac._hash(hmac._baseHash[0]);
-      hmac._updated = false;
-    }
-    update(data) {
-      const hmac = this;
-      hmac._updated = true;
-      hmac._resultHash.update(data);
-    }
-    digest() {
-      const hmac = this;
-      const w = hmac._resultHash.finalize();
-      const result2 = new hmac._hash(hmac._baseHash[1]).update(w).finalize();
-      hmac.reset();
-      return result2;
-    }
-    encrypt(data) {
-      if (!this._updated) {
-        this.update(data);
-        return this.digest(data);
-      } else {
-        throw new Error("encrypt on already updated hmac called!");
-      }
-    }
-  };
-
-  // node_modules/@zip.js/zip.js/lib/core/streams/common-crypto.js
-  var GET_RANDOM_VALUES_SUPPORTED = typeof crypto != UNDEFINED_TYPE && typeof crypto.getRandomValues == FUNCTION_TYPE;
-  var ERR_INVALID_PASSWORD = "Invalid password";
-  var ERR_INVALID_SIGNATURE = "Invalid signature";
-  var ERR_ABORT_CHECK_PASSWORD = "zipjs-abort-check-password";
-  var ERR_UNSUPPORTED_CRYPTO_API = "Crypto API not supported";
-  function getRandomValues(array) {
-    if (GET_RANDOM_VALUES_SUPPORTED) {
-      return crypto.getRandomValues(array);
-    } else {
-      throw new Error(ERR_UNSUPPORTED_CRYPTO_API);
-    }
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/streams/aes-crypto-stream.js
-  var BLOCK_LENGTH = 16;
-  var RAW_FORMAT = "raw";
-  var PBKDF2_ALGORITHM = { name: "PBKDF2" };
-  var HASH_ALGORITHM = { name: "HMAC" };
-  var HASH_FUNCTION = "SHA-1";
-  var BASE_KEY_ALGORITHM = Object.assign({ hash: HASH_ALGORITHM }, PBKDF2_ALGORITHM);
-  var DERIVED_BITS_ALGORITHM = Object.assign({ iterations: 1e3, hash: { name: HASH_FUNCTION } }, PBKDF2_ALGORITHM);
-  var DERIVED_BITS_USAGE = ["deriveBits"];
-  var SALT_LENGTH = [8, 12, 16];
-  var KEY_LENGTH = [16, 24, 32];
-  var SIGNATURE_LENGTH = 10;
-  var COUNTER_DEFAULT_VALUE = [0, 0, 0, 0];
-  var CRYPTO_API_SUPPORTED = typeof crypto != UNDEFINED_TYPE;
-  var subtle = CRYPTO_API_SUPPORTED && crypto.subtle;
-  var SUBTLE_API_SUPPORTED = CRYPTO_API_SUPPORTED && typeof subtle != UNDEFINED_TYPE;
-  var codecBytes = codec.bytes;
-  var Aes = cipher.aes;
-  var CtrGladman = mode.ctrGladman;
-  var HmacSha1 = misc.hmacSha1;
-  var IMPORT_KEY_SUPPORTED = CRYPTO_API_SUPPORTED && SUBTLE_API_SUPPORTED && typeof subtle.importKey == FUNCTION_TYPE;
-  var DERIVE_BITS_SUPPORTED = CRYPTO_API_SUPPORTED && SUBTLE_API_SUPPORTED && typeof subtle.deriveBits == FUNCTION_TYPE;
-  var AESDecryptionStream = class extends TransformStream {
-    constructor({ password, rawPassword, encryptionStrength, checkPasswordOnly }) {
-      super({
-        start() {
-          Object.assign(this, {
-            ready: new Promise((resolve) => this.resolveReady = resolve),
-            password: encodePassword(password, rawPassword),
-            strength: encryptionStrength - 1,
-            pending: new Uint8Array()
-          });
-        },
-        async transform(chunk, controller) {
-          const aesCrypto = this;
-          const {
-            password: password2,
-            strength,
-            resolveReady,
-            ready
-          } = aesCrypto;
-          if (password2) {
-            await createDecryptionKeys(aesCrypto, strength, password2, subarray(chunk, 0, SALT_LENGTH[strength] + 2));
-            chunk = subarray(chunk, SALT_LENGTH[strength] + 2);
-            if (checkPasswordOnly) {
-              controller.error(new Error(ERR_ABORT_CHECK_PASSWORD));
-            } else {
-              resolveReady();
-            }
-          } else {
-            await ready;
-          }
-          const output = new Uint8Array(chunk.length - SIGNATURE_LENGTH - (chunk.length - SIGNATURE_LENGTH) % BLOCK_LENGTH);
-          controller.enqueue(append(aesCrypto, chunk, output, 0, SIGNATURE_LENGTH, true));
-        },
-        async flush(controller) {
-          const {
-            ctr,
-            hmac,
-            pending: pending2,
-            ready
-          } = this;
-          if (hmac && ctr) {
-            await ready;
-            const chunkToDecrypt = subarray(pending2, 0, pending2.length - SIGNATURE_LENGTH);
-            const originalSignature = subarray(pending2, pending2.length - SIGNATURE_LENGTH);
-            let decryptedChunkArray = new Uint8Array();
-            if (chunkToDecrypt.length) {
-              const encryptedChunk = toBits(codecBytes, chunkToDecrypt);
-              hmac.update(encryptedChunk);
-              const decryptedChunk = ctr.update(encryptedChunk);
-              decryptedChunkArray = fromBits(codecBytes, decryptedChunk);
-            }
-            const signature = subarray(fromBits(codecBytes, hmac.digest()), 0, SIGNATURE_LENGTH);
-            let invalidSignature = pending2.length < SIGNATURE_LENGTH ? 1 : 0;
-            for (let indexSignature = 0; indexSignature < SIGNATURE_LENGTH; indexSignature++) {
-              invalidSignature |= signature[indexSignature] ^ originalSignature[indexSignature];
-            }
-            if (invalidSignature) {
-              throw new Error(ERR_INVALID_SIGNATURE);
-            }
-            controller.enqueue(decryptedChunkArray);
-          }
-        }
-      });
-    }
-  };
-  var AESEncryptionStream = class extends TransformStream {
-    constructor({ password, rawPassword, encryptionStrength }) {
-      let stream;
-      super({
-        start() {
-          Object.assign(this, {
-            ready: new Promise((resolve) => this.resolveReady = resolve),
-            password: encodePassword(password, rawPassword),
-            strength: encryptionStrength - 1,
-            pending: new Uint8Array()
-          });
-        },
-        async transform(chunk, controller) {
-          const aesCrypto = this;
-          const {
-            password: password2,
-            strength,
-            resolveReady,
-            ready
-          } = aesCrypto;
-          let preamble = new Uint8Array();
-          if (password2) {
-            preamble = await createEncryptionKeys(aesCrypto, strength, password2);
-            resolveReady();
-          } else {
-            await ready;
-          }
-          const output = new Uint8Array(preamble.length + chunk.length - chunk.length % BLOCK_LENGTH);
-          output.set(preamble, 0);
-          controller.enqueue(append(aesCrypto, chunk, output, preamble.length, 0));
-        },
-        async flush(controller) {
-          const {
-            ctr,
-            hmac,
-            pending: pending2,
-            ready
-          } = this;
-          if (hmac && ctr) {
-            await ready;
-            let encryptedChunkArray = new Uint8Array();
-            if (pending2.length) {
-              const encryptedChunk = ctr.update(toBits(codecBytes, pending2));
-              hmac.update(encryptedChunk);
-              encryptedChunkArray = fromBits(codecBytes, encryptedChunk);
-            }
-            stream.signature = fromBits(codecBytes, hmac.digest()).slice(0, SIGNATURE_LENGTH);
-            controller.enqueue(concat(encryptedChunkArray, stream.signature));
-          }
-        }
-      });
-      stream = this;
-    }
-  };
-  function append(aesCrypto, input, output, paddingStart, paddingEnd, verifySignature) {
-    const {
-      ctr,
-      hmac,
-      pending: pending2
-    } = aesCrypto;
-    if (pending2.length) {
-      input = concat(pending2, input);
-    }
-    const inputLength = input.length - paddingEnd;
-    output = expand(output, paddingStart + (inputLength - inputLength % BLOCK_LENGTH));
-    let offset;
-    for (offset = 0; offset <= inputLength - BLOCK_LENGTH; offset += BLOCK_LENGTH) {
-      const inputChunk = toBits(codecBytes, subarray(input, offset, offset + BLOCK_LENGTH));
-      if (verifySignature) {
-        hmac.update(inputChunk);
-      }
-      const outputChunk = ctr.update(inputChunk);
-      if (!verifySignature) {
-        hmac.update(outputChunk);
-      }
-      output.set(fromBits(codecBytes, outputChunk), offset + paddingStart);
-    }
-    aesCrypto.pending = subarray(input, offset);
-    return output;
-  }
-  async function createDecryptionKeys(decrypt2, strength, password, preamble) {
-    const passwordVerificationKey = await createKeys(decrypt2, strength, password, subarray(preamble, 0, SALT_LENGTH[strength]));
-    const passwordVerification = subarray(preamble, SALT_LENGTH[strength]);
-    if (passwordVerificationKey[0] != passwordVerification[0] || passwordVerificationKey[1] != passwordVerification[1]) {
-      throw new Error(ERR_INVALID_PASSWORD);
-    }
-  }
-  async function createEncryptionKeys(encrypt2, strength, password) {
-    const salt = getRandomValues(new Uint8Array(SALT_LENGTH[strength]));
-    const passwordVerification = await createKeys(encrypt2, strength, password, salt);
-    return concat(salt, passwordVerification);
-  }
-  async function createKeys(aesCrypto, strength, password, salt) {
-    aesCrypto.password = null;
-    const baseKey = await importKey(RAW_FORMAT, password, BASE_KEY_ALGORITHM, false, DERIVED_BITS_USAGE);
-    const derivedBits = await deriveBits(Object.assign({ salt }, DERIVED_BITS_ALGORITHM), baseKey, 8 * (KEY_LENGTH[strength] * 2 + 2));
-    const compositeKey = new Uint8Array(derivedBits);
-    const key = toBits(codecBytes, subarray(compositeKey, 0, KEY_LENGTH[strength]));
-    const authentication = toBits(codecBytes, subarray(compositeKey, KEY_LENGTH[strength], KEY_LENGTH[strength] * 2));
-    const passwordVerification = subarray(compositeKey, KEY_LENGTH[strength] * 2);
-    Object.assign(aesCrypto, {
-      keys: {
-        key,
-        authentication,
-        passwordVerification
-      },
-      ctr: new CtrGladman(new Aes(key), Array.from(COUNTER_DEFAULT_VALUE)),
-      hmac: new HmacSha1(authentication)
-    });
-    return passwordVerification;
-  }
-  async function importKey(format, password, algorithm, extractable, keyUsages) {
-    if (IMPORT_KEY_SUPPORTED) {
-      try {
-        return await subtle.importKey(format, password, algorithm, extractable, keyUsages);
-      } catch {
-        IMPORT_KEY_SUPPORTED = false;
-        return misc.importKey(password);
-      }
-    } else {
-      return misc.importKey(password);
-    }
-  }
-  async function deriveBits(algorithm, baseKey, length) {
-    if (DERIVE_BITS_SUPPORTED) {
-      try {
-        return await subtle.deriveBits(algorithm, baseKey, length);
-      } catch {
-        DERIVE_BITS_SUPPORTED = false;
-        return misc.pbkdf2(baseKey, algorithm.salt, DERIVED_BITS_ALGORITHM.iterations, length);
-      }
-    } else {
-      return misc.pbkdf2(baseKey, algorithm.salt, DERIVED_BITS_ALGORITHM.iterations, length);
-    }
-  }
-  function encodePassword(password, rawPassword) {
-    if (rawPassword === UNDEFINED_VALUE) {
-      return encodeText(password);
-    } else {
-      return rawPassword;
-    }
-  }
-  function concat(leftArray, rightArray) {
-    let array = leftArray;
-    if (leftArray.length + rightArray.length) {
-      array = new Uint8Array(leftArray.length + rightArray.length);
-      array.set(leftArray, 0);
-      array.set(rightArray, leftArray.length);
-    }
-    return array;
-  }
-  function expand(inputArray, length) {
-    if (length && length > inputArray.length) {
-      const array = inputArray;
-      inputArray = new Uint8Array(length);
-      inputArray.set(array, 0);
-    }
-    return inputArray;
-  }
-  function subarray(array, begin, end) {
-    return array.subarray(begin, end);
-  }
-  function fromBits(codecBytes2, chunk) {
-    return codecBytes2.fromBits(chunk);
-  }
-  function toBits(codecBytes2, chunk) {
-    return codecBytes2.toBits(chunk);
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/streams/zip-crypto-stream.js
-  var HEADER_LENGTH = 12;
-  var ZipCryptoDecryptionStream = class extends TransformStream {
-    constructor({ password, rawPassword, passwordVerification, checkPasswordOnly }) {
-      super({
-        start() {
-          Object.assign(this, {
-            password,
-            rawPassword,
-            passwordVerification
-          });
-          createKeys2(this, password, rawPassword);
-        },
-        transform(chunk, controller) {
-          const zipCrypto = this;
-          if (zipCrypto.password || zipCrypto.rawPassword) {
-            const decryptedHeader = decrypt(zipCrypto, chunk.subarray(0, HEADER_LENGTH));
-            zipCrypto.password = zipCrypto.rawPassword = null;
-            if ((decryptedHeader.at(-1) ^ zipCrypto.passwordVerification) != 0) {
-              throw new Error(ERR_INVALID_PASSWORD);
-            }
-            chunk = chunk.subarray(HEADER_LENGTH);
-          }
-          if (checkPasswordOnly) {
-            controller.error(new Error(ERR_ABORT_CHECK_PASSWORD));
-          } else {
-            controller.enqueue(decrypt(zipCrypto, chunk));
-          }
-        }
-      });
-    }
-  };
-  var ZipCryptoEncryptionStream = class extends TransformStream {
-    constructor({ password, rawPassword, passwordVerification }) {
-      super({
-        start() {
-          Object.assign(this, {
-            password,
-            rawPassword,
-            passwordVerification
-          });
-          createKeys2(this, password, rawPassword);
-        },
-        transform(chunk, controller) {
-          const zipCrypto = this;
-          let output;
-          let offset;
-          if (zipCrypto.password || zipCrypto.rawPassword) {
-            zipCrypto.password = zipCrypto.rawPassword = null;
-            const header = getRandomValues(new Uint8Array(HEADER_LENGTH));
-            header[HEADER_LENGTH - 1] = zipCrypto.passwordVerification;
-            output = new Uint8Array(chunk.length + header.length);
-            output.set(encrypt(zipCrypto, header), 0);
-            offset = HEADER_LENGTH;
-          } else {
-            output = new Uint8Array(chunk.length);
-            offset = 0;
-          }
-          output.set(encrypt(zipCrypto, chunk), offset);
-          controller.enqueue(output);
-        }
-      });
-    }
-  };
-  function decrypt(target, input) {
-    const output = new Uint8Array(input.length);
-    for (let index = 0; index < input.length; index++) {
-      output[index] = getByte(target) ^ input[index];
-      updateKeys(target, output[index]);
-    }
-    return output;
-  }
-  function encrypt(target, input) {
-    const output = new Uint8Array(input.length);
-    for (let index = 0; index < input.length; index++) {
-      output[index] = getByte(target) ^ input[index];
-      updateKeys(target, input[index]);
-    }
-    return output;
-  }
-  function createKeys2(target, password, rawPassword) {
-    const keys = [305419896, 591751049, 878082192];
-    Object.assign(target, {
-      keys,
-      crcKey0: new Crc32(keys[0]),
-      crcKey2: new Crc32(keys[2])
-    });
-    if (rawPassword) {
-      for (let index = 0; index < rawPassword.length; index++) {
-        updateKeys(target, rawPassword[index]);
-      }
-    } else {
-      for (let index = 0; index < password.length; index++) {
-        updateKeys(target, password.charCodeAt(index));
-      }
-    }
-  }
-  function updateKeys(target, byte) {
-    let [, key1] = target.keys;
-    target.crcKey0.append([byte]);
-    const key0 = ~target.crcKey0.get();
-    key1 = getInt32(Math.imul(getInt32(key1 + getInt8(key0)), 134775813) + 1);
-    target.crcKey2.append([key1 >>> 24]);
-    const key2 = ~target.crcKey2.get();
-    target.keys = [key0, key1, key2];
-  }
-  function getByte(target) {
-    const temp = target.keys[2] | 2;
-    return getInt8(Math.imul(temp, temp ^ 1) >>> 8);
-  }
-  function getInt8(number) {
-    return number & 255;
-  }
-  function getInt32(number) {
-    return number & 4294967295;
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/streams/zip-entry-stream.js
-  var ERR_INVALID_UNCOMPRESSED_SIZE = "Invalid uncompressed size";
-  var ERR_INVALID_COMPRESSED_DATA = "Invalid compressed data";
-  var FORMAT_DEFLATE_RAW = "deflate-raw";
-  var FORMAT_DEFLATE64_RAW = "deflate64-raw";
-  var FORMAT_GZIP = "gzip";
-  var GZIP_HEADER_LENGTH = 10;
-  var GZIP_TRAILER_LENGTH = 8;
-  var DeflateStream = class extends TransformStream {
-    constructor(options, { chunkSize, CompressionStreamZlib, CompressionStream: CompressionStream2 }) {
-      super({});
-      const { compressed, encrypted, useCompressionStream, zipCrypto, signed, level, deflate64 } = options;
-      const stream = this;
-      let crc32Stream, encryptionStream, gzipCrc32Stream;
-      let readable = super.readable;
-      const useGzipCrc32 = signed && compressed && !deflate64 && (!encrypted || zipCrypto) && Boolean(useCompressionStream && CompressionStream2);
-      if ((!encrypted || zipCrypto) && signed && !useGzipCrc32) {
-        crc32Stream = new Crc32Stream();
-        readable = pipeThrough(readable, crc32Stream);
-      }
-      if (compressed) {
-        if (useGzipCrc32) {
-          gzipCrc32Stream = new GzipToRawDeflateStream();
-          readable = pipeThroughBackpressured(readable, new CompressionStream2(FORMAT_GZIP));
-          readable = pipeThrough(readable, gzipCrc32Stream);
-        } else {
-          readable = pipeThroughCommpressionStream(readable, useCompressionStream, { level, chunkSize }, CompressionStream2, CompressionStreamZlib, CompressionStream2);
-        }
-      }
-      if (encrypted) {
-        if (zipCrypto) {
-          readable = pipeThrough(readable, new ZipCryptoEncryptionStream(options));
-        } else {
-          encryptionStream = new AESEncryptionStream(options);
-          readable = pipeThrough(readable, encryptionStream);
-        }
-      }
-      setReadable(stream, readable, () => {
-        let signature;
-        if (encrypted && !zipCrypto) {
-          signature = encryptionStream.signature;
-        }
-        if ((!encrypted || zipCrypto) && signed) {
-          signature = useGzipCrc32 ? gzipCrc32Stream.signature : new DataView(crc32Stream.value.buffer).getUint32(0);
-        }
-        stream.signature = signature;
-      });
-    }
-  };
-  var GzipToRawDeflateStream = class extends TransformStream {
-    constructor() {
-      let stream;
-      let headerLeft = GZIP_HEADER_LENGTH;
-      let tail = new Uint8Array(0);
-      super({
-        transform(chunk, controller) {
-          if (headerLeft) {
-            const dropped = Math.min(headerLeft, chunk.length);
-            headerLeft -= dropped;
-            chunk = chunk.subarray(dropped);
-            if (!chunk.length) {
-              return;
-            }
-          }
-          const available = tail.length + chunk.length;
-          if (available <= GZIP_TRAILER_LENGTH) {
-            const pending2 = new Uint8Array(available);
-            pending2.set(tail);
-            pending2.set(chunk, tail.length);
-            tail = pending2;
-            return;
-          }
-          const emitLength = available - GZIP_TRAILER_LENGTH;
-          const output = new Uint8Array(emitLength);
-          const fromTail = Math.min(emitLength, tail.length);
-          output.set(tail.subarray(0, fromTail), 0);
-          if (emitLength > fromTail) {
-            output.set(chunk.subarray(0, emitLength - fromTail), fromTail);
-          }
-          controller.enqueue(output);
-          const nextTail = new Uint8Array(GZIP_TRAILER_LENGTH);
-          const tailRemaining = tail.length - fromTail;
-          if (tailRemaining) {
-            nextTail.set(tail.subarray(fromTail), 0);
-          }
-          nextTail.set(chunk.subarray(emitLength - fromTail), tailRemaining);
-          tail = nextTail;
-        },
-        flush() {
-          const dataView = new DataView(tail.buffer, tail.byteOffset, tail.byteLength);
-          stream.signature = dataView.getUint32(0, true);
-          stream.uncompressedSize = dataView.getUint32(4, true);
-        }
-      });
-      stream = this;
-    }
-  };
-  var InflateStream = class extends TransformStream {
-    constructor(options, { chunkSize, DecompressionStreamZlib, DecompressionStream: DecompressionStream2 }) {
-      super({});
-      const { zipCrypto, encrypted, signed, signature, compressed, useCompressionStream, deflate64 } = options;
-      let crc32Stream, decryptionStream;
-      let readable = super.readable;
-      if (encrypted) {
-        if (zipCrypto) {
-          readable = pipeThrough(readable, new ZipCryptoDecryptionStream(options));
-        } else {
-          decryptionStream = new AESDecryptionStream(options);
-          readable = pipeThrough(readable, decryptionStream);
-        }
-      }
-      if (compressed) {
-        readable = pipeThroughCommpressionStream(readable, useCompressionStream, { chunkSize, deflate64 }, DecompressionStream2, DecompressionStreamZlib, DecompressionStream2);
-        readable = mapInflateStreamError(readable);
-      }
-      if ((!encrypted || zipCrypto) && signed) {
-        crc32Stream = new Crc32Stream();
-        readable = pipeThrough(readable, crc32Stream);
-      }
-      setReadable(this, readable, () => {
-        if ((!encrypted || zipCrypto) && signed) {
-          const dataViewSignature = new DataView(crc32Stream.value.buffer);
-          if (signature != dataViewSignature.getUint32(0, false)) {
-            throw new Error(ERR_INVALID_SIGNATURE);
-          }
-        }
-      });
-    }
-  };
-  function setReadable(stream, readable, flush) {
-    readable = pipeThrough(readable, new TransformStream({ flush }));
-    Object.defineProperty(stream, "readable", {
-      get() {
-        return readable;
-      }
-    });
-  }
-  function pipeThroughCommpressionStream(readable, useCompressionStream, options, CompressionStreamNative, CompressionStreamZlib, CompressionStream2) {
-    const Stream2 = useCompressionStream && CompressionStreamNative ? CompressionStreamNative : CompressionStreamZlib || CompressionStream2;
-    const format = options.deflate64 ? FORMAT_DEFLATE64_RAW : FORMAT_DEFLATE_RAW;
-    let codecStream;
-    try {
-      codecStream = new Stream2(format, options);
-    } catch (error) {
-      if (useCompressionStream) {
-        if (CompressionStreamZlib) {
-          codecStream = new CompressionStreamZlib(format, options);
-        } else if (CompressionStream2) {
-          codecStream = new CompressionStream2(format, options);
-        } else {
-          throw error;
-        }
-      } else {
-        throw error;
-      }
-    }
-    return pipeThroughBackpressured(readable, codecStream);
-  }
-  function pipeThrough(readable, transformStream) {
-    return readable.pipeThrough(transformStream);
-  }
-  function pipeThroughBackpressured(readable, transformStream) {
-    const writer = transformStream.writable.getWriter();
-    const reader = readable.getReader();
-    pump();
-    return transformStream.readable;
-    async function pump() {
-      try {
-        for (; ; ) {
-          await writer.ready;
-          const result2 = await reader.read();
-          if (result2.done) {
-            await writer.close();
-            break;
-          }
-          await writer.write(result2.value);
-        }
-      } catch (error) {
-        await abort(writer, error);
-        await cancel(reader, error);
-      }
-    }
-  }
-  async function abort(writer, error) {
-    try {
-      await writer.abort(error);
-    } catch {
-    }
-  }
-  async function cancel(reader, error) {
-    try {
-      await reader.cancel(error);
-    } catch {
-    }
-  }
-  function mapInflateStreamError(readable) {
-    const reader = readable.getReader();
-    return new ReadableStream({
-      async pull(controller) {
-        let result2;
-        try {
-          result2 = await reader.read();
-        } catch (error) {
-          if (error && error.message) {
-            throw error;
-          }
-          const mappedError = new Error(ERR_INVALID_COMPRESSED_DATA);
-          mappedError.cause = error;
-          throw mappedError;
-        }
-        const { value, done } = result2;
-        if (done) {
-          controller.close();
-        } else {
-          controller.enqueue(value);
-        }
-      },
-      cancel(reason) {
-        return reader.cancel(reason);
-      }
-    });
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/streams/codec-stream.js
-  var DEFAULT_CHUNK_SIZE = 64 * 1024;
-  var MESSAGE_EVENT_TYPE = "message";
-  var MESSAGE_START = "start";
-  var MESSAGE_PULL = "pull";
-  var MESSAGE_DATA = "data";
-  var MESSAGE_ACK_DATA = "ack";
-  var MESSAGE_CLOSE = "close";
-  var CODEC_DEFLATE = "deflate";
-  var CODEC_INFLATE = "inflate";
-  var CodecStream = class extends TransformStream {
-    constructor(options, config2) {
-      super({});
-      const codec2 = this;
-      const { codecType } = options;
-      let Stream2;
-      if (codecType.startsWith(CODEC_DEFLATE)) {
-        Stream2 = DeflateStream;
-      } else if (codecType.startsWith(CODEC_INFLATE)) {
-        Stream2 = InflateStream;
-      }
-      codec2.outputSize = 0;
-      let inputSize = 0;
-      const stream = new Stream2(options, config2);
-      const readable = super.readable;
-      const inputSizeStream = new TransformStream({
-        transform(chunk, controller) {
-          if (chunk && chunk.length) {
-            inputSize += chunk.length;
-            controller.enqueue(chunk);
-          }
-        },
-        flush() {
-          Object.assign(codec2, {
-            inputSize
-          });
-        }
-      });
-      const outputSizeStream = new TransformStream({
-        transform(chunk, controller) {
-          if (chunk && chunk.length) {
-            controller.enqueue(chunk);
-            codec2.outputSize += chunk.length;
-            if (options.outputSize !== UNDEFINED_VALUE && codec2.outputSize > options.outputSize) {
-              throw new Error(ERR_INVALID_UNCOMPRESSED_SIZE);
-            }
-          }
-        },
-        flush() {
-          const { signature } = stream;
-          Object.assign(codec2, {
-            signature,
-            inputSize
-          });
-        }
-      });
-      Object.defineProperty(codec2, "readable", {
-        get() {
-          return readable.pipeThrough(inputSizeStream).pipeThrough(stream).pipeThrough(outputSizeStream);
-        }
-      });
-    }
-  };
-  var ChunkStream = class extends TransformStream {
-    constructor(chunkSize) {
-      let pendingChunk;
-      if (!(chunkSize >= 1)) {
-        chunkSize = DEFAULT_CHUNK_SIZE;
-      }
-      super({
-        transform,
-        flush(controller) {
-          if (pendingChunk && pendingChunk.length) {
-            controller.enqueue(pendingChunk);
-          }
-        }
-      });
-      function transform(chunk, controller) {
-        if (pendingChunk) {
-          const newChunk = new Uint8Array(pendingChunk.length + chunk.length);
-          newChunk.set(pendingChunk);
-          newChunk.set(chunk, pendingChunk.length);
-          chunk = newChunk;
-          pendingChunk = null;
-        }
-        let offset = 0;
-        while (chunk.length - offset > chunkSize) {
-          controller.enqueue(chunk.slice(offset, offset + chunkSize));
-          offset += chunkSize;
-        }
-        pendingChunk = offset ? chunk.slice(offset) : chunk;
-      }
-    }
-  };
-
-  // node_modules/@zip.js/zip.js/lib/core/codec-worker.js
+  // node_modules/@zip.js/zip.js/lib/core/codec-worker-web.js
+  init_constants();
+  init_array();
+  init_error();
+  init_codec_stream();
+  init_codec_worker();
   var MODULE_WORKER_OPTIONS = { type: "module" };
   var ERROR_EVENT_TYPE = "error";
   var MESSAGE_ERROR_EVENT_TYPE = "messageerror";
-  var webWorkerSupported;
+  var ABORT_EVENT_TYPE = "abort";
   var webWorkerSource;
   var webWorkerURI;
   var webWorkerOptions;
-  var transferStreamsSupported = true;
-  try {
-    transferStreamsSupported = typeof structuredClone == FUNCTION_TYPE && structuredClone(new DOMException("", "AbortError")).code !== UNDEFINED_VALUE;
-  } catch {
-  }
-  var initModule = () => {
-  };
-  var CodecWorker = class {
-    constructor(workerData, { readable, writable }, { options, config: config2, streamOptions, useWebWorkers, transferStreams, workerURI }, onTaskFinished) {
-      const { signal } = streamOptions;
-      Object.assign(workerData, {
-        busy: true,
-        generation: (workerData.generation || 0) + 1,
-        readable: readable.pipeThrough(new ChunkStream(getChunkSize(config2))).pipeThrough(new ProgressWatcherStream(streamOptions), { signal }),
-        writable,
-        options: Object.assign({}, options),
-        workerURI,
-        transferStreams,
-        terminate() {
-          return new Promise((resolve) => {
-            const { worker, busy } = workerData;
-            if (worker) {
-              if (busy) {
-                workerData.resolveTerminated = resolve;
-              } else {
-                worker.terminate();
-                resolve();
-              }
-              workerData.interface = null;
-            } else {
-              resolve();
-            }
-          });
-        },
-        onTaskFinished() {
-          if (workerData.busy) {
-            const { resolveTerminated } = workerData;
-            if (resolveTerminated) {
-              workerData.resolveTerminated = null;
-              workerData.terminated = true;
-              workerData.worker.terminate();
-              resolveTerminated();
-            }
-            workerData.busy = false;
-            onTaskFinished(workerData);
-          }
-        }
-      });
-      if (webWorkerSupported === UNDEFINED_VALUE) {
-        webWorkerSupported = typeof Worker != UNDEFINED_TYPE;
-      }
-      return (useWebWorkers && webWorkerSupported ? createWebWorkerInterface : createWorkerInterface)(workerData, config2);
-    }
-  };
-  var ProgressWatcherStream = class extends TransformStream {
-    constructor({ onstart, onprogress, size, onend }) {
-      let chunkOffset = 0;
-      super({
-        async start() {
-          if (onstart) {
-            await callHandler(onstart, size);
-          }
-        },
-        async transform(chunk, controller) {
-          chunkOffset += chunk.length;
-          if (onprogress) {
-            await callHandler(onprogress, chunkOffset, size);
-          }
-          controller.enqueue(chunk);
-        },
-        async flush() {
-          if (onend) {
-            await callHandler(onend, chunkOffset);
-          }
-        }
-      });
-    }
-  };
-  async function callHandler(handler, ...parameters) {
-    try {
-      await handler(...parameters);
-    } catch {
-    }
-  }
-  function createWorkerInterface(workerData, config2) {
-    return {
-      run: () => runWorker(workerData, config2)
-    };
-  }
+  setWebWorkerBackend(createWebWorkerInterface);
   function createWebWorkerInterface(workerData, config2) {
-    const { baseURI, chunkSize } = config2;
+    const { baseURI, chunkSize, workerStartupTimeout } = config2;
     let { wasmURI } = config2;
     if (!workerData.interface) {
       if (typeof wasmURI == FUNCTION_TYPE) {
@@ -54702,76 +57878,79 @@ function gltText(key) {
       try {
         worker = getWebWorker(workerData.workerURI, baseURI, workerData);
       } catch {
-        webWorkerSupported = false;
+        disableWebWorker(workerData);
         return createWorkerInterface(workerData, config2);
       }
       Object.assign(workerData, {
         worker,
+        workerAlive: false,
         terminated: false,
+        startupError: null,
         interface: {
-          run: () => runWebWorker(workerData, { chunkSize, wasmURI, baseURI })
+          run: async () => {
+            try {
+              return await runWebWorker(workerData, { chunkSize, wasmURI, baseURI, workerStartupTimeout });
+            } catch (error) {
+              if (error && error.workerStartupFailed) {
+                disableWebWorker(workerData);
+                releaseWorkerStreams(workerData);
+                return runWorker(workerData, config2);
+              }
+              if (error && error.codecImportFailed) {
+                if (workerData.reader) {
+                  releaseWorkerStreams(workerData);
+                  return runWorker(workerData, config2);
+                }
+                workerData.onTaskFinished();
+              }
+              throw error;
+            }
+          }
         }
       });
     }
     return workerData.interface;
   }
-  async function runWorker({ options, readable, writable, onTaskFinished }, config2) {
-    let codecStream;
-    try {
-      if (!options.useCompressionStream) {
-        try {
-          await initModule(config2);
-        } catch {
-          const ZlibStream = options.codecType.startsWith(CODEC_DEFLATE) ? config2.CompressionStreamZlib : config2.DecompressionStreamZlib;
-          if (!ZlibStream || ZlibStream.requiresModule) {
-            options.useCompressionStream = true;
-          }
-        }
-      }
-      codecStream = new CodecStream(options, config2);
-      await readable.pipeThrough(codecStream).pipeTo(writable, { preventClose: true, preventAbort: true });
-      const {
-        signature,
-        inputSize,
-        outputSize
-      } = codecStream;
-      return {
-        signature,
-        inputSize,
-        outputSize
-      };
-    } catch (error) {
-      if (codecStream) {
-        error.outputSize = codecStream.outputSize;
-      }
-      throw error;
-    } finally {
-      onTaskFinished();
-    }
-  }
   async function runWebWorker(workerData, config2) {
+    if (!workerData.worker) {
+      const { startupError } = workerData;
+      workerData.startupError = null;
+      const error = startupError || new Error(ERR_WORKER_STARTUP_TIMEOUT);
+      error.workerStartupFailed = true;
+      throw error;
+    }
     let resolveResult, rejectResult;
     const result2 = new Promise((resolve, reject) => {
       resolveResult = resolve;
-      rejectResult = reject;
+      rejectResult = (error) => {
+        const { outputSize, workerOptions } = workerData;
+        workerOptions.outputSize = outputSize;
+        if (isErrorObject(error)) {
+          try {
+            error.outputSize = outputSize;
+          } catch {
+          }
+        }
+        reject(error);
+      };
     });
     Object.assign(workerData, {
       reader: null,
       writer: null,
+      outputSize: 0,
+      destinationFailed: false,
+      destinationError: null,
       resolveResult,
       rejectResult,
       result: result2
     });
     const { readable, options } = workerData;
-    const { writable, closed, abortPipe } = watchClosedStream(workerData.writable);
-    let streamsTransferred;
+    const { writable, closed, abortPipe } = watchClosedStream(workerData.writable, workerData);
     try {
-      streamsTransferred = sendMessage({
+      sendMessage({
         type: MESSAGE_START,
         options,
-        config: config2,
-        readable,
-        writable
+        config: config2
       }, workerData);
     } catch (error) {
       abortPipe();
@@ -54782,11 +57961,13 @@ function gltText(key) {
       workerData.onTaskFinished();
       throw error;
     }
-    if (!streamsTransferred) {
-      Object.assign(workerData, {
-        reader: readable.getReader(),
-        writer: writable.getWriter()
-      });
+    Object.assign(workerData, {
+      reader: readable.getReader(),
+      writer: writable.getWriter()
+    });
+    const { workerStartupTimeout } = config2;
+    if (!workerData.workerAlive && Number.isFinite(workerStartupTimeout) && workerStartupTimeout >= 0) {
+      workerData.startupTimeout = setTimeout(() => onStartupTimeout(workerData), workerStartupTimeout);
     }
     try {
       const resultValue = await result2;
@@ -54800,10 +57981,20 @@ function gltText(key) {
         await closed;
       } catch {
       }
-      throw error;
+      const { outputSize, workerOptions, destinationFailed, destinationError } = workerData;
+      workerOptions.outputSize = outputSize;
+      const workerFailed = isErrorObject(error) && (error.codecImportFailed || error.workerStartupFailed);
+      const reportedError = destinationFailed && !workerFailed ? destinationError : error;
+      if (isErrorObject(reportedError)) {
+        try {
+          reportedError.outputSize = outputSize;
+        } catch {
+        }
+      }
+      throw reportedError;
     }
     async function closeWritable() {
-      if (!streamsTransferred && !writable.locked) {
+      if (!writable.locked) {
         try {
           await writable.getWriter().close();
         } catch {
@@ -54811,13 +58002,44 @@ function gltText(key) {
       }
     }
   }
-  function watchClosedStream(writableSource) {
+  function watchClosedStream(writableSource, workerData) {
     const abortController = new AbortController();
-    const { writable, readable } = new TransformStream();
-    const closed = readable.pipeTo(writableSource, { preventClose: true, preventAbort: true, signal: abortController.signal });
-    closed.catch(() => {
+    let aborting;
+    const { writable, readable } = new TransformStream({
+      transform(chunk, controller) {
+        workerData.outputSize += chunk.length;
+        controller.enqueue(chunk);
+      }
     });
-    return { writable, closed, abortPipe: () => abortController.abort() };
+    const closed = readable.pipeTo(writableSource, { preventClose: true, preventAbort: true, signal: abortController.signal });
+    closed.catch((error) => {
+      if (!aborting) {
+        Object.assign(workerData, { destinationFailed: true, destinationError: error });
+      }
+    });
+    const { signal } = workerData.workerOptions.streamOptions;
+    if (signal) {
+      const onAbort = () => abortController.abort(signal.reason);
+      const removeAbortListener = () => signal.removeEventListener(ABORT_EVENT_TYPE, onAbort);
+      signal.addEventListener(ABORT_EVENT_TYPE, onAbort);
+      closed.then(removeAbortListener, removeAbortListener);
+    }
+    return {
+      writable,
+      closed,
+      abortPipe: () => {
+        aborting = true;
+        abortController.abort();
+      }
+    };
+  }
+  function releaseWorkerStreams(workerData) {
+    const { reader } = workerData;
+    if (reader) {
+      reader.releaseLock();
+    }
+    workerData.reader = null;
+    workerData.writer = null;
   }
   function terminateWorker(workerData) {
     const { worker } = workerData;
@@ -54830,8 +58052,11 @@ function gltText(key) {
     workerData.interface = null;
   }
   function getWebWorker(url, baseURI, workerData, isModuleType, useBlobURI = true) {
+    const { createWorker } = workerData;
     let worker, resolvedURI, resolvedOptions;
-    if (webWorkerURI === UNDEFINED_VALUE || webWorkerSource !== url) {
+    if (createWorker) {
+      worker = createWorker();
+    } else if (webWorkerURI === UNDEFINED_VALUE || webWorkerSource !== url) {
       const isFunctionURI = typeof url == FUNCTION_TYPE;
       if (isFunctionURI) {
         resolvedURI = url(useBlobURI);
@@ -54878,7 +58103,7 @@ function gltText(key) {
         try {
           worker = new Worker(resolvedURI, resolvedOptions);
         } catch (error) {
-          if (!isModuleType) {
+          if (isModuleType) {
             return getWebWorker(url, baseURI, workerData, false, useBlobURI);
           } else {
             throw error;
@@ -54891,50 +58116,72 @@ function gltText(key) {
     } else {
       worker = new Worker(webWorkerURI, webWorkerOptions);
     }
-    worker.addEventListener(MESSAGE_EVENT_TYPE, (event) => onMessage(event, workerData));
+    worker.addEventListener(MESSAGE_EVENT_TYPE, (event) => {
+      workerData.workerAlive = true;
+      clearStartupTimeout(workerData);
+      onMessage(event, workerData);
+    });
     worker.addEventListener(ERROR_EVENT_TYPE, (event) => onWorkerError(event, workerData));
     worker.addEventListener(MESSAGE_ERROR_EVENT_TYPE, (event) => onWorkerError(event, workerData));
     return worker;
+  }
+  function onStartupTimeout(workerData) {
+    workerData.startupTimeout = null;
+    if (workerData.workerAlive) {
+      return;
+    }
+    const { rejectResult, writer } = workerData;
+    terminateWorker(workerData);
+    workerData.worker = null;
+    if (rejectResult) {
+      const error = new Error(ERR_WORKER_STARTUP_TIMEOUT);
+      error.workerStartupFailed = true;
+      rejectResult(error);
+      if (writer) {
+        writer.releaseLock();
+      }
+    }
+  }
+  function clearStartupTimeout(workerData) {
+    const { startupTimeout } = workerData;
+    if (startupTimeout) {
+      clearTimeout(startupTimeout);
+      workerData.startupTimeout = null;
+    }
   }
   function onWorkerError(event, workerData) {
     if (event.preventDefault) {
       event.preventDefault();
     }
-    const { rejectResult, writer, onTaskFinished } = workerData;
+    clearStartupTimeout(workerData);
+    const { workerAlive, rejectResult, writer, onTaskFinished } = workerData;
     terminateWorker(workerData);
+    if (!workerAlive) {
+      workerData.worker = null;
+    }
+    let error = event.error || new Error(event.message || ERROR_EVENT_TYPE);
+    if (!workerAlive) {
+      error = Object.assign(new Error(error.message || ERROR_EVENT_TYPE), { workerStartupFailed: true });
+      workerData.startupError = error;
+    }
     if (rejectResult) {
-      rejectResult(event.error || new Error(event.message || ERROR_EVENT_TYPE));
+      rejectResult(error);
       if (writer) {
         writer.releaseLock();
       }
-      onTaskFinished();
+      if (workerAlive) {
+        onTaskFinished();
+      }
     }
   }
-  function sendMessage(message, { worker, writer, transferStreams }) {
+  function sendMessage(message, { worker, writer }) {
     try {
-      const { value, readable, writable } = message;
-      const transferables = [];
+      const { value } = message;
       if (value) {
-        message.value = value;
-        transferables.push(message.value.buffer);
-      }
-      if (transferStreams && transferStreamsSupported) {
-        if (readable) {
-          transferables.push(readable);
-        }
-        if (writable) {
-          transferables.push(writable);
-        }
-      } else {
-        message.readable = message.writable = null;
-      }
-      if (transferables.length) {
+        message.value = toExactUint8Array(value);
         try {
-          worker.postMessage(message, transferables);
-          return true;
+          worker.postMessage(message, [message.value.buffer]);
         } catch {
-          transferStreamsSupported = false;
-          message.readable = message.writable = null;
           worker.postMessage(message);
         }
       } else {
@@ -54948,15 +58195,12 @@ function gltText(key) {
     }
   }
   async function onMessage({ data }, workerData) {
-    const { type, value, messageId, result: result2, error } = data;
+    const { type, value, messageId, result: result2, error, errorValue } = data;
     const { reader, writer, resolveResult, rejectResult, onTaskFinished, generation } = workerData;
     const stale = () => workerData.generation != generation;
     try {
       if (error) {
-        const { message, stack, code, name, outputSize } = error;
-        const responseError = new Error(message);
-        Object.assign(responseError, { stack, code, name, outputSize });
-        close(responseError);
+        fail2(getResponseError(error, errorValue));
       } else {
         if (type == MESSAGE_PULL) {
           const { value: value2, done } = await reader.read();
@@ -54965,1595 +58209,126 @@ function gltText(key) {
           }
         }
         if (type == MESSAGE_DATA) {
+          const chunk = new Uint8Array(value);
           await writer.ready;
-          await writer.write(new Uint8Array(value));
+          await writer.write(chunk);
           if (!stale()) {
             sendMessage({ type: MESSAGE_ACK_DATA, messageId }, workerData);
           }
         }
         if (type == MESSAGE_CLOSE) {
-          close(null, result2);
+          succeed(result2);
         }
       }
     } catch (error2) {
       if (!stale()) {
         terminateWorker(workerData);
-        close(error2);
+        fail2(error2);
       }
     }
-    function close(error2, result3) {
-      if (stale()) {
-        return;
-      }
-      if (error2) {
+    function fail2(error2) {
+      if (!stale()) {
         rejectResult(error2);
-      } else {
-        resolveResult(result3);
+        releaseWriter();
+        if (!(isErrorObject(error2) && error2.codecImportFailed)) {
+          onTaskFinished();
+        }
       }
+    }
+    function succeed(result3) {
+      if (!stale()) {
+        resolveResult(result3);
+        releaseWriter();
+        onTaskFinished();
+      }
+    }
+    function releaseWriter() {
       if (writer) {
         writer.releaseLock();
       }
-      onTaskFinished();
     }
   }
-
-  // node_modules/@zip.js/zip.js/lib/core/codec-pool.js
-  var pool = [];
-  var pendingRequests = [];
-  var starvationTimeout;
-  var starvationDelay;
-  var indexWorker = 0;
-  async function runWorker2(stream, workerOptions) {
-    const { options, config: config2 } = workerOptions;
-    const { transferStreams, useWebWorkers, useCompressionStream, compressed, signed, encrypted } = options;
-    const { workerURI, maxWorkers: maxWorkers2 } = config2;
-    workerOptions.transferStreams = transferStreams || transferStreams === UNDEFINED_VALUE;
-    const streamCopy = !compressed && !signed && !encrypted && !workerOptions.transferStreams;
-    workerOptions.useWebWorkers = !streamCopy && (useWebWorkers || useWebWorkers === UNDEFINED_VALUE && config2.useWebWorkers);
-    workerOptions.workerURI = workerOptions.useWebWorkers && workerURI ? workerURI : UNDEFINED_VALUE;
-    options.useCompressionStream = useCompressionStream || useCompressionStream === UNDEFINED_VALUE && config2.useCompressionStream;
-    return (await getWorker()).run();
-    async function getWorker() {
-      const workerData = pool.find((workerData2) => !workerData2.busy);
-      if (workerData) {
-        clearTerminateTimeout(workerData);
-        return new CodecWorker(workerData, stream, workerOptions, onTaskFinished);
-      } else if (pool.length < maxWorkers2) {
-        const workerData2 = { indexWorker };
-        indexWorker++;
-        pool.push(workerData2);
-        return new CodecWorker(workerData2, stream, workerOptions, onTaskFinished);
-      } else {
-        return new Promise((resolve) => {
-          pendingRequests.push({ resolve, stream, workerOptions });
-          starvationDelay = config2.workerStarvationTimeout;
-          armStarvationTimeout();
-        });
-      }
-    }
-    function onTaskFinished(workerData) {
-      clearStarvationTimeout();
-      if (pendingRequests.length) {
-        const [{ resolve, stream: stream2, workerOptions: workerOptions2 }] = pendingRequests.splice(0, 1);
-        resolve(new CodecWorker(workerData, stream2, workerOptions2, onTaskFinished));
-        armStarvationTimeout();
-      } else if (workerData.worker) {
-        clearTerminateTimeout(workerData);
-        terminateWorker2(workerData, workerOptions);
-      } else {
-        pool = pool.filter((data) => data != workerData);
-      }
-    }
-  }
-  function armStarvationTimeout() {
-    if (!starvationTimeout && pendingRequests.length && Number.isFinite(starvationDelay) && starvationDelay >= 0) {
-      starvationTimeout = setTimeout(onWorkerStarvation, starvationDelay);
-    }
-  }
-  function clearStarvationTimeout() {
-    if (starvationTimeout) {
-      clearTimeout(starvationTimeout);
-      starvationTimeout = null;
-    }
-  }
-  function onWorkerStarvation() {
-    starvationTimeout = null;
-    if (pendingRequests.length) {
-      const [{ resolve, stream, workerOptions }] = pendingRequests.splice(0, 1);
-      const inlineWorkerOptions = Object.assign({}, workerOptions, { useWebWorkers: false, workerURI: UNDEFINED_VALUE });
-      resolve(new CodecWorker({}, stream, inlineWorkerOptions, onInlineTaskFinished));
-      armStarvationTimeout();
-    }
-  }
-  function onInlineTaskFinished() {
-    clearStarvationTimeout();
-    armStarvationTimeout();
-  }
-  function terminateWorker2(workerData, workerOptions) {
-    const { config: config2 } = workerOptions;
-    const { terminateWorkerTimeout } = config2;
-    if (Number.isFinite(terminateWorkerTimeout) && terminateWorkerTimeout >= 0) {
-      if (workerData.terminated) {
-        workerData.terminated = false;
-      } else {
-        workerData.terminateTimeout = setTimeout(async () => {
-          pool = pool.filter((data) => data != workerData);
-          try {
-            await workerData.terminate();
-          } catch {
-          }
-        }, terminateWorkerTimeout);
-      }
-    }
-  }
-  function clearTerminateTimeout(workerData) {
-    const { terminateTimeout } = workerData;
-    if (terminateTimeout) {
-      clearTimeout(terminateTimeout);
-      workerData.terminateTimeout = null;
-    }
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/io.js
-  var ERR_ITERATOR_COMPLETED_TOO_SOON = "Writer iterator completed too soon";
-  var ERR_WRITER_NOT_INITIALIZED = "Writer not initialized";
-  var DEFAULT_CHUNK_SIZE2 = 64 * 1024;
-  var DEFAULT_BUFFER_SIZE = 256 * 1024;
-  var PROPERTY_NAME_WRITABLE = "writable";
-  var Stream = class {
-    constructor() {
-      this.size = 0;
-    }
-    init() {
-      this.initialized = true;
-    }
-  };
-  var Reader = class extends Stream {
-    get readable() {
-      const reader = this;
-      const { chunkSize = DEFAULT_CHUNK_SIZE2 } = reader;
-      const readable = new ReadableStream({
-        start() {
-          this.chunkOffset = 0;
-        },
-        async pull(controller) {
-          const { offset = 0, size, diskNumberStart } = readable;
-          const { chunkOffset } = this;
-          const dataSize = size === UNDEFINED_VALUE ? chunkSize : Math.min(chunkSize, size - chunkOffset);
-          const data = await readUint8Array(reader, offset + chunkOffset, dataSize, diskNumberStart);
-          controller.enqueue(data);
-          if (chunkOffset + chunkSize > size || size === UNDEFINED_VALUE && !data.length && dataSize) {
-            controller.close();
-          } else {
-            this.chunkOffset += chunkSize;
-          }
-        }
-      });
-      return readable;
-    }
-  };
-  var Writer = class extends Stream {
-    constructor() {
-      super();
-      const writer = this;
-      const writable = new WritableStream({
-        write(chunk) {
-          if (!writer.initialized) {
-            throw new Error(ERR_WRITER_NOT_INITIALIZED);
-          }
-          return writer.writeUint8Array(chunk);
-        }
-      });
-      Object.defineProperty(writer, PROPERTY_NAME_WRITABLE, {
-        get() {
-          return writable;
-        }
-      });
-    }
-    writeUint8Array() {
-    }
-  };
-  var BlobReader = class extends Reader {
-    constructor(blob) {
-      super();
-      Object.assign(this, {
-        blob,
-        size: blob.size
-      });
-    }
-    async readUint8Array(offset, length) {
-      const reader = this;
-      const offsetEnd = offset + length;
-      const blob = offset || offsetEnd < reader.size ? reader.blob.slice(offset, offsetEnd) : reader.blob;
-      let arrayBuffer = await blob.arrayBuffer();
-      if (arrayBuffer.byteLength > length) {
-        arrayBuffer = arrayBuffer.slice(offset, offsetEnd);
-      }
-      return new Uint8Array(arrayBuffer);
-    }
-  };
-  var Uint8ArrayReader = class extends Reader {
-    constructor(array) {
-      super();
-      array = new Uint8Array(array.buffer, array.byteOffset, array.byteLength);
-      Object.assign(this, {
-        array,
-        size: array.length
-      });
-    }
-    readUint8Array(index, length) {
-      return this.array.slice(index, index + length);
-    }
-  };
-  var Uint8ArrayWriter = class extends Writer {
-    constructor(defaultBufferSize) {
-      super();
-      this.defaultBufferSize = defaultBufferSize || DEFAULT_BUFFER_SIZE;
-    }
-    init(initSize = 0) {
-      Object.assign(this, {
-        offset: 0,
-        array: new Uint8Array(initSize > 0 ? initSize : this.defaultBufferSize)
-      });
-      super.init();
-    }
-    writeUint8Array(array) {
-      const writer = this;
-      const requiredLength = writer.offset + array.length;
-      if (requiredLength > writer.array.length) {
-        let newLength = writer.array.length ? writer.array.length * 2 : writer.defaultBufferSize;
-        while (newLength < requiredLength) {
-          newLength *= 2;
-        }
-        const previousArray = writer.array;
-        writer.array = new Uint8Array(newLength);
-        writer.array.set(previousArray);
-      }
-      writer.array.set(array, writer.offset);
-      writer.offset += array.length;
-    }
-    getData() {
-      if (this.offset === this.array.length) {
-        return this.array;
-      } else {
-        return this.array.slice(0, this.offset);
-      }
-    }
-  };
-  var SplitDataReader = class extends Reader {
-    constructor(readers) {
-      super();
-      this.readers = readers;
-    }
-    async init() {
-      const reader = this;
-      const { readers } = reader;
-      reader.lastDiskNumber = 0;
-      reader.lastDiskOffset = 0;
-      await Promise.all(readers.map(async (diskReader, indexDiskReader) => {
-        await initStream(diskReader);
-        if (indexDiskReader != readers.length - 1) {
-          reader.lastDiskOffset += diskReader.size;
-        }
-        reader.size += diskReader.size;
-      }));
-      super.init();
-    }
-    async readUint8Array(offset, length, diskNumber = 0) {
-      const reader = this;
-      const { readers } = this;
-      let result2;
-      let currentDiskNumber = diskNumber;
-      if (currentDiskNumber == -1) {
-        currentDiskNumber = readers.length - 1;
-      }
-      let currentReaderOffset = offset;
-      while (readers[currentDiskNumber] && currentReaderOffset >= readers[currentDiskNumber].size) {
-        currentReaderOffset -= readers[currentDiskNumber].size;
-        currentDiskNumber++;
-      }
-      const currentReader = readers[currentDiskNumber];
-      if (currentReader) {
-        const currentReaderSize = currentReader.size;
-        if (currentReaderOffset + length <= currentReaderSize) {
-          result2 = await readUint8Array(currentReader, currentReaderOffset, length);
-        } else {
-          const chunkLength = currentReaderSize - currentReaderOffset;
-          result2 = new Uint8Array(length);
-          const firstPart = await readUint8Array(currentReader, currentReaderOffset, chunkLength);
-          result2.set(firstPart, 0);
-          const secondPart = await reader.readUint8Array(offset + chunkLength, length - chunkLength, diskNumber);
-          result2.set(secondPart, chunkLength);
-          if (firstPart.length + secondPart.length < length) {
-            result2 = result2.subarray(0, firstPart.length + secondPart.length);
-          }
-        }
-      } else {
-        result2 = new Uint8Array();
-      }
-      reader.lastDiskNumber = Math.max(currentDiskNumber, reader.lastDiskNumber);
-      return result2;
-    }
-  };
-  var SplitDataWriter = class extends Stream {
-    constructor(writerGenerator, maxSize = 4294967295) {
-      super();
-      const writer = this;
-      Object.assign(writer, {
-        diskNumber: 0,
-        diskOffset: 0,
-        size: 0,
-        maxSize,
-        availableSize: maxSize
-      });
-      let diskSourceWriter, diskWritable, diskWriter;
-      const writable = new WritableStream({
-        async write(chunk) {
-          const { availableSize } = writer;
-          if (!diskWriter) {
-            const { value, done } = await writerGenerator.next();
-            if (done && !value) {
-              throw new Error(ERR_ITERATOR_COMPLETED_TOO_SOON);
-            } else {
-              diskSourceWriter = value;
-              diskSourceWriter.size = 0;
-              if (diskSourceWriter.maxSize) {
-                writer.maxSize = diskSourceWriter.maxSize;
-              }
-              writer.availableSize = writer.maxSize;
-              await initStream(diskSourceWriter);
-              diskWritable = value.writable;
-              diskWriter = diskWritable.getWriter();
-            }
-            await this.write(chunk);
-          } else if (chunk.length >= availableSize) {
-            await writeChunk(chunk.subarray(0, availableSize));
-            await closeDisk();
-            writer.diskOffset += diskSourceWriter.size;
-            writer.diskNumber++;
-            diskWriter = null;
-            writer.availableSize = writer.maxSize;
-            if (chunk.length > availableSize) {
-              await this.write(chunk.subarray(availableSize));
-            }
-          } else {
-            await writeChunk(chunk);
-          }
-        },
-        async close() {
-          if (diskWriter) {
-            await diskWriter.ready;
-            await closeDisk();
-          }
-        },
-        async abort(reason) {
-          if (diskWriter) {
-            await diskWriter.abort(reason);
-          }
-        }
-      });
-      Object.defineProperty(writer, PROPERTY_NAME_WRITABLE, {
-        get() {
-          return writable;
-        }
-      });
-      async function writeChunk(chunk) {
-        const chunkLength = chunk.length;
-        if (chunkLength) {
-          await diskWriter.ready;
-          await diskWriter.write(chunk);
-          diskSourceWriter.size += chunkLength;
-          writer.availableSize -= chunkLength;
-        }
-      }
-      async function closeDisk() {
-        await diskWriter.close();
-      }
-    }
-  };
-  var GenericReader = class {
-    constructor(reader) {
-      if (Array.isArray(reader)) {
-        reader = new SplitDataReader(reader);
-      }
-      if (reader instanceof ReadableStream) {
-        reader = {
-          readable: reader
-        };
-      }
-      return reader;
-    }
-  };
-  var GenericWriter = class {
-    constructor(writer) {
-      if (writer.writable === UNDEFINED_VALUE && typeof writer.next == FUNCTION_TYPE) {
-        writer = new SplitDataWriter(writer);
-      }
-      if (writer instanceof WritableStream) {
-        writer = {
-          writable: writer
-        };
-      }
-      if (writer.size === UNDEFINED_VALUE) {
-        writer.size = 0;
-      }
-      if (!(writer instanceof SplitDataWriter)) {
-        Object.assign(writer, {
-          diskNumber: 0,
-          diskOffset: 0,
-          availableSize: INFINITY_VALUE,
-          maxSize: INFINITY_VALUE
-        });
-      }
-      return writer;
-    }
-  };
-  async function initStream(stream, initSize) {
-    if (stream.init && !stream.initialized) {
-      await stream.init(initSize);
+  function getResponseError(errorData, errorValue) {
+    const { message, stack, code, name, outputSize, cause, codecImportFailed } = errorData;
+    let responseError;
+    if (errorValue) {
+      responseError = errorValue.value;
     } else {
-      return Promise.resolve();
+      responseError = Object.assign(new Error(message), { stack, code, name });
     }
-  }
-  function readUint8Array(reader, offset, size, diskNumber) {
-    return reader.readUint8Array(offset, size, diskNumber);
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/util/decode-cp437.js
-  var CP437 = "\0☺☻♥♦♣♠•◘○◙♂♀♪♫☼►◄↕‼¶§▬↨↑↓→←∟↔▲▼ !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~⌂ÇüéâäàåçêëèïîìÄÅÉæÆôöòûùÿÖÜ¢£¥₧ƒáíóúñÑªº¿⌐¬½¼¡«»░▒▓│┤╡╢╖╕╣║╗╝╜╛┐└┴┬├─┼╞╟╚╔╩╦╠═╬╧╨╤╥╙╘╒╓╫╪┘┌█▄▌▐▀αßΓπΣσµτΦΘΩδ∞φε∩≡±≥≤⌠⌡÷≈°∙·√ⁿ²■ ".split("");
-  var VALID_CP437 = CP437.length == 256;
-  function decodeCP437(stringValue) {
-    if (VALID_CP437) {
-      let result2 = "";
-      for (let indexCharacter = 0; indexCharacter < stringValue.length; indexCharacter++) {
-        result2 += CP437[stringValue[indexCharacter]];
-      }
-      return result2;
-    } else {
-      return new TextDecoder().decode(stringValue);
-    }
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/util/decode-text.js
-  function decodeText(value, encoding) {
-    if (encoding && encoding.trim().toLowerCase() == "cp437") {
-      return decodeCP437(value);
-    } else {
-      return new TextDecoder(encoding, { ignoreBOM: true }).decode(value);
-    }
-  }
-
-  // node_modules/@zip.js/zip.js/lib/core/zip-entry.js
-  var PROPERTY_NAME_FILENAME = "filename";
-  var PROPERTY_NAME_RAW_FILENAME = "rawFilename";
-  var PROPERTY_NAME_COMMENT = "comment";
-  var PROPERTY_NAME_RAW_COMMENT = "rawComment";
-  var PROPERTY_NAME_UNCOMPRESSED_SIZE = "uncompressedSize";
-  var PROPERTY_NAME_COMPRESSED_SIZE = "compressedSize";
-  var PROPERTY_NAME_OFFSET = "offset";
-  var PROPERTY_NAME_DISK_NUMBER_START = "diskNumberStart";
-  var PROPERTY_NAME_LAST_MODIFICATION_DATE = "lastModDate";
-  var PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE = "rawLastModDate";
-  var PROPERTY_NAME_LAST_ACCESS_DATE = "lastAccessDate";
-  var PROPERTY_NAME_RAW_LAST_ACCESS_DATE = "rawLastAccessDate";
-  var PROPERTY_NAME_CREATION_DATE = "creationDate";
-  var PROPERTY_NAME_RAW_CREATION_DATE = "rawCreationDate";
-  var PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES = "internalFileAttributes";
-  var PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES = "externalFileAttributes";
-  var PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW = "msdosAttributesRaw";
-  var PROPERTY_NAME_MSDOS_ATTRIBUTES = "msdosAttributes";
-  var PROPERTY_NAME_MS_DOS_COMPATIBLE = "msDosCompatible";
-  var PROPERTY_NAME_ZIP64 = "zip64";
-  var PROPERTY_NAME_ENCRYPTED = "encrypted";
-  var PROPERTY_NAME_VERSION = "version";
-  var PROPERTY_NAME_VERSION_MADE_BY = "versionMadeBy";
-  var PROPERTY_NAME_ZIPCRYPTO = "zipCrypto";
-  var PROPERTY_NAME_DIRECTORY = "directory";
-  var PROPERTY_NAME_EXECUTABLE = "executable";
-  var PROPERTY_NAME_COMPRESSION_METHOD = "compressionMethod";
-  var PROPERTY_NAME_SIGNATURE = "signature";
-  var PROPERTY_NAME_EXTRA_FIELD = "extraField";
-  var PROPERTY_NAME_EXTRA_FIELD_INFOZIP = "extraFieldInfoZip";
-  var PROPERTY_NAME_EXTRA_FIELD_UNIX = "extraFieldUnix";
-  var PROPERTY_NAME_UID = "uid";
-  var PROPERTY_NAME_GID = "gid";
-  var PROPERTY_NAME_UNIX_MODE = "unixMode";
-  var PROPERTY_NAME_SETUID = "setuid";
-  var PROPERTY_NAME_SETGID = "setgid";
-  var PROPERTY_NAME_STICKY = "sticky";
-  var PROPERTY_NAME_BITFLAG = "bitFlag";
-  var PROPERTY_NAME_FILENAME_UTF8 = "filenameUTF8";
-  var PROPERTY_NAME_COMMENT_UTF8 = "commentUTF8";
-  var PROPERTY_NAME_RAW_EXTRA_FIELD = "rawExtraField";
-  var PROPERTY_NAME_EXTRA_FIELD_ZIP64 = "extraFieldZip64";
-  var PROPERTY_NAME_EXTRA_FIELD_UNICODE_PATH = "extraFieldUnicodePath";
-  var PROPERTY_NAME_EXTRA_FIELD_UNICODE_COMMENT = "extraFieldUnicodeComment";
-  var PROPERTY_NAME_EXTRA_FIELD_AES = "extraFieldAES";
-  var PROPERTY_NAME_EXTRA_FIELD_NTFS = "extraFieldNTFS";
-  var PROPERTY_NAME_EXTRA_FIELD_EXTENDED_TIMESTAMP = "extraFieldExtendedTimestamp";
-  var PROPERTY_NAMES = [
-    PROPERTY_NAME_FILENAME,
-    PROPERTY_NAME_RAW_FILENAME,
-    PROPERTY_NAME_UNCOMPRESSED_SIZE,
-    PROPERTY_NAME_COMPRESSED_SIZE,
-    PROPERTY_NAME_LAST_MODIFICATION_DATE,
-    PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE,
-    PROPERTY_NAME_COMMENT,
-    PROPERTY_NAME_RAW_COMMENT,
-    PROPERTY_NAME_LAST_ACCESS_DATE,
-    PROPERTY_NAME_CREATION_DATE,
-    PROPERTY_NAME_RAW_CREATION_DATE,
-    PROPERTY_NAME_OFFSET,
-    PROPERTY_NAME_DISK_NUMBER_START,
-    PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES,
-    PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES,
-    PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW,
-    PROPERTY_NAME_MSDOS_ATTRIBUTES,
-    PROPERTY_NAME_MS_DOS_COMPATIBLE,
-    PROPERTY_NAME_ZIP64,
-    PROPERTY_NAME_ENCRYPTED,
-    PROPERTY_NAME_VERSION,
-    PROPERTY_NAME_VERSION_MADE_BY,
-    PROPERTY_NAME_ZIPCRYPTO,
-    PROPERTY_NAME_DIRECTORY,
-    PROPERTY_NAME_EXECUTABLE,
-    PROPERTY_NAME_COMPRESSION_METHOD,
-    PROPERTY_NAME_SIGNATURE,
-    PROPERTY_NAME_EXTRA_FIELD,
-    PROPERTY_NAME_EXTRA_FIELD_UNIX,
-    PROPERTY_NAME_EXTRA_FIELD_INFOZIP,
-    PROPERTY_NAME_UID,
-    PROPERTY_NAME_GID,
-    PROPERTY_NAME_UNIX_MODE,
-    PROPERTY_NAME_SETUID,
-    PROPERTY_NAME_SETGID,
-    PROPERTY_NAME_STICKY,
-    PROPERTY_NAME_BITFLAG,
-    PROPERTY_NAME_FILENAME_UTF8,
-    PROPERTY_NAME_COMMENT_UTF8,
-    PROPERTY_NAME_RAW_EXTRA_FIELD,
-    PROPERTY_NAME_EXTRA_FIELD_ZIP64,
-    PROPERTY_NAME_EXTRA_FIELD_UNICODE_PATH,
-    PROPERTY_NAME_EXTRA_FIELD_UNICODE_COMMENT,
-    PROPERTY_NAME_EXTRA_FIELD_AES,
-    PROPERTY_NAME_EXTRA_FIELD_NTFS,
-    PROPERTY_NAME_EXTRA_FIELD_EXTENDED_TIMESTAMP
-  ];
-  var Entry = class {
-    constructor(data) {
-      PROPERTY_NAMES.forEach((name) => this[name] = data[name]);
-    }
-  };
-
-  // node_modules/@zip.js/zip.js/lib/core/options.js
-  var OPTION_FILENAME_ENCODING = "filenameEncoding";
-  var OPTION_COMMENT_ENCODING = "commentEncoding";
-  var OPTION_DECODE_TEXT = "decodeText";
-  var OPTION_EXTRACT_PREPENDED_DATA = "extractPrependedData";
-  var OPTION_EXTRACT_APPENDED_DATA = "extractAppendedData";
-  var OPTION_PASSWORD = "password";
-  var OPTION_RAW_PASSWORD = "rawPassword";
-  var OPTION_PASS_THROUGH = "passThrough";
-  var OPTION_SIGNAL = "signal";
-  var OPTION_CHECK_PASSWORD_ONLY = "checkPasswordOnly";
-  var OPTION_CHECK_OVERLAPPING_ENTRY_ONLY = "checkOverlappingEntryOnly";
-  var OPTION_CHECK_OVERLAPPING_ENTRY = "checkOverlappingEntry";
-  var OPTION_CHECK_AMBIGUITY = "checkAmbiguity";
-  var OPTION_CHECK_SIGNATURE = "checkSignature";
-  var OPTION_USE_WEB_WORKERS = "useWebWorkers";
-  var OPTION_USE_COMPRESSION_STREAM = "useCompressionStream";
-  var OPTION_TRANSFER_STREAMS = "transferStreams";
-  var OPTION_PREVENT_CLOSE = "preventClose";
-  var OPTION_ENCRYPTION_STRENGTH = "encryptionStrength";
-  var OPTION_EXTENDED_TIMESTAMP = "extendedTimestamp";
-  var OPTION_KEEP_ORDER = "keepOrder";
-  var OPTION_LEVEL = "level";
-  var OPTION_BUFFERED_WRITE = "bufferedWrite";
-  var OPTION_CREATE_TEMP_STREAM = "createTempStream";
-  var OPTION_DATA_DESCRIPTOR_SIGNATURE = "dataDescriptorSignature";
-  var OPTION_USE_UNICODE_FILE_NAMES = "useUnicodeFileNames";
-  var OPTION_DATA_DESCRIPTOR = "dataDescriptor";
-  var OPTION_SUPPORT_ZIP64_SPLIT_FILE = "supportZip64SplitFile";
-  var OPTION_ENCODE_TEXT = "encodeText";
-  var OPTION_OFFSET = "offset";
-  var OPTION_USDZ = "usdz";
-  var OPTION_UNIX_EXTRA_FIELD_TYPE = "unixExtraFieldType";
-  var OPTION_STRICTNESS = "strictness";
-  var OPTION_MAX_APPENDED_DATA_SIZE = "maxAppendedDataSize";
-  var STRICTNESS_STRICT = "strict";
-  var STRICTNESS_BALANCED = "balanced";
-  var STRICTNESS_TOLERANT = "tolerant";
-
-  // node_modules/@zip.js/zip.js/lib/core/zip-reader.js
-  var ERR_BAD_FORMAT = "File format is not recognized";
-  var ERR_EOCDR_NOT_FOUND = "End of central directory not found";
-  var ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND = "End of Zip64 central directory locator not found";
-  var ERR_CENTRAL_DIRECTORY_NOT_FOUND = "Central directory header not found";
-  var ERR_LOCAL_FILE_HEADER_NOT_FOUND = "Local file header not found";
-  var ERR_EXTRAFIELD_ZIP64_NOT_FOUND = "Zip64 extra field not found";
-  var ERR_ENCRYPTED = "File contains encrypted entry";
-  var ERR_UNSUPPORTED_ENCRYPTION = "Encryption method not supported";
-  var ERR_UNSUPPORTED_COMPRESSION = "Compression method not supported";
-  var ERR_SPLIT_ZIP_FILE = "Split zip file";
-  var ERR_OVERLAPPING_ENTRY = "Overlapping entry found";
-  var ERR_AMBIGUOUS_ARCHIVE = "Ambiguous archive";
-  var CHARSET_UTF8 = "utf-8";
-  var PROPERTY_NAME_UTF8_SUFFIX = "UTF8";
-  var CHARSET_CP437 = "cp437";
-  var BITFLAG_AMBIGUITY_MASK = BITFLAG_ENCRYPTED | BITFLAG_DATA_DESCRIPTOR | BITFLAG_LANG_ENCODING_FLAG;
-  var ZIP64_PROPERTIES = [
-    [PROPERTY_NAME_UNCOMPRESSED_SIZE, MAX_32_BITS],
-    [PROPERTY_NAME_COMPRESSED_SIZE, MAX_32_BITS],
-    [PROPERTY_NAME_OFFSET, MAX_32_BITS],
-    [PROPERTY_NAME_DISK_NUMBER_START, MAX_16_BITS]
-  ];
-  var ZIP64_EXTRACTION = {
-    [MAX_16_BITS]: {
-      getValue: getUint32,
-      bytes: 4
-    },
-    [MAX_32_BITS]: {
-      getValue: getBigUint64,
-      bytes: 8
-    }
-  };
-  var ZipReader = class {
-    constructor(reader, options = {}) {
-      Object.assign(this, {
-        reader: new GenericReader(reader),
-        options,
-        config: getConfiguration(),
-        readRanges: /* @__PURE__ */ new Map()
-      });
-    }
-    async *getEntriesGenerator(options = {}) {
-      const zipReader = this;
-      let { reader } = zipReader;
-      const { config: config2 } = zipReader;
-      await initStream(reader);
-      if (reader.size === UNDEFINED_VALUE || !reader.readUint8Array) {
-        reader = new BlobReader(await new Response(reader.readable).blob());
-        await initStream(reader);
-      }
-      if (reader.size < END_OF_CENTRAL_DIR_LENGTH) {
-        throw new Error(ERR_BAD_FORMAT);
-      }
-      reader.chunkSize = getChunkSize(config2);
-      const strictness = getStrictness(getOptionValue(zipReader, options, OPTION_STRICTNESS), getOptionValue(zipReader, options, OPTION_CHECK_AMBIGUITY));
-      const checkAmbiguity = strictness == STRICTNESS_STRICT;
-      const rejectAmbiguousEndOfDirectory = strictness != STRICTNESS_TOLERANT;
-      const maxAppendedDataSize = getMaxAppendedDataSize(getOptionValue(zipReader, options, OPTION_MAX_APPENDED_DATA_SIZE), strictness);
-      const { endOfDirectoryInfo, endOfDirectoryReachingEndCount } = await findEndOfCentralDirectory(reader, rejectAmbiguousEndOfDirectory, maxAppendedDataSize);
-      if (!endOfDirectoryInfo) {
-        const signatureArray = await readUint8Array(reader, 0, 4);
-        const signatureView = getDataView(signatureArray);
-        if (getUint32(signatureView) == SPLIT_ZIP_FILE_SIGNATURE) {
-          throw new Error(ERR_SPLIT_ZIP_FILE);
-        } else {
-          throw new Error(ERR_EOCDR_NOT_FOUND);
-        }
-      }
-      if (rejectAmbiguousEndOfDirectory && endOfDirectoryReachingEndCount > 1) {
-        throwAmbiguousArchive("multiple end of central directory records");
-      }
-      const endOfDirectoryView = getDataView(endOfDirectoryInfo);
-      let directoryDataLength = getUint32(endOfDirectoryView, 12);
-      let directoryDataOffset = getUint32(endOfDirectoryView, 16);
-      const commentOffset = endOfDirectoryInfo.offset;
-      const commentLength = getUint16(endOfDirectoryView, 20);
-      const appendedDataOffset = commentOffset + END_OF_CENTRAL_DIR_LENGTH + commentLength;
-      if (reader.size - appendedDataOffset > maxAppendedDataSize) {
-        throwAmbiguousArchive("appended data");
-      }
-      let lastDiskNumber = getUint16(endOfDirectoryView, 4);
-      const expectedLastDiskNumber = reader.lastDiskNumber || 0;
-      let diskNumber = getUint16(endOfDirectoryView, 6);
-      let filesLength = getUint16(endOfDirectoryView, 10);
-      let prependedDataLength = 0;
-      let startOffset;
-      let zip64EndOfDirectory;
-      if (directoryDataOffset == MAX_32_BITS || directoryDataLength == MAX_32_BITS || filesLength == MAX_16_BITS || diskNumber == MAX_16_BITS) {
-        const endOfDirectoryLocatorArray = endOfDirectoryInfo.offset >= ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH ? await readUint8Array(reader, endOfDirectoryInfo.offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH) : new Uint8Array();
-        const endOfDirectoryLocatorView = getDataView(endOfDirectoryLocatorArray);
-        if (endOfDirectoryLocatorArray.length == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH && getUint32(endOfDirectoryLocatorView, 0) == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE) {
-          directoryDataOffset = getBigUint64(endOfDirectoryLocatorView, 8);
-          let endOfDirectoryArray = await readUint8Array(reader, directoryDataOffset, ZIP64_END_OF_CENTRAL_DIR_LENGTH, -1);
-          let endOfDirectoryView2 = getDataView(endOfDirectoryArray);
-          const expectedDirectoryDataOffset = endOfDirectoryInfo.offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH - ZIP64_END_OF_CENTRAL_DIR_LENGTH - (reader.lastDiskOffset || 0);
-          if ((endOfDirectoryArray.length < ZIP64_END_OF_CENTRAL_DIR_LENGTH || getUint32(endOfDirectoryView2, 0) != ZIP64_END_OF_CENTRAL_DIR_SIGNATURE) && directoryDataOffset != expectedDirectoryDataOffset && expectedDirectoryDataOffset >= 0) {
-            const originalDirectoryDataOffset = directoryDataOffset;
-            directoryDataOffset = expectedDirectoryDataOffset;
-            if (directoryDataOffset > originalDirectoryDataOffset) {
-              prependedDataLength = directoryDataOffset - originalDirectoryDataOffset;
-            }
-            endOfDirectoryArray = await readUint8Array(reader, directoryDataOffset, ZIP64_END_OF_CENTRAL_DIR_LENGTH, -1);
-            endOfDirectoryView2 = getDataView(endOfDirectoryArray);
-          }
-          if (endOfDirectoryArray.length < ZIP64_END_OF_CENTRAL_DIR_LENGTH || getUint32(endOfDirectoryView2, 0) != ZIP64_END_OF_CENTRAL_DIR_SIGNATURE) {
-            throw new Error(ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND);
-          }
-          zip64EndOfDirectory = true;
-          if (lastDiskNumber == MAX_16_BITS) {
-            lastDiskNumber = getUint32(endOfDirectoryView2, 16);
-          } else if (checkAmbiguity && lastDiskNumber != getUint32(endOfDirectoryView2, 16)) {
-            throwAmbiguousArchive("mismatched zip64 end of central directory record");
-          }
-          if (diskNumber == MAX_16_BITS) {
-            diskNumber = getUint32(endOfDirectoryView2, 20);
-          } else if (checkAmbiguity && diskNumber != getUint32(endOfDirectoryView2, 20)) {
-            throwAmbiguousArchive("mismatched zip64 end of central directory record");
-          }
-          if (filesLength == MAX_16_BITS) {
-            filesLength = getBigUint64(endOfDirectoryView2, 32);
-          } else if (checkAmbiguity && filesLength != getBigUint64(endOfDirectoryView2, 32)) {
-            throwAmbiguousArchive("mismatched zip64 end of central directory record");
-          }
-          if (directoryDataLength == MAX_32_BITS) {
-            directoryDataLength = getBigUint64(endOfDirectoryView2, 40);
-          } else if (checkAmbiguity && directoryDataLength != getBigUint64(endOfDirectoryView2, 40)) {
-            throwAmbiguousArchive("mismatched zip64 end of central directory record");
-          }
-          directoryDataOffset = getBigUint64(endOfDirectoryView2, 48) + prependedDataLength;
-        }
-      }
-      const declaredDirectoryDataLength = directoryDataLength;
-      const centralDirectoryEndOffset = endOfDirectoryInfo.offset - (zip64EndOfDirectory ? ZIP64_END_OF_CENTRAL_DIR_LENGTH + ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH : 0);
-      if (directoryDataOffset >= reader.size) {
-        prependedDataLength = reader.size - directoryDataOffset - directoryDataLength - END_OF_CENTRAL_DIR_LENGTH;
-        directoryDataOffset = reader.size - directoryDataLength - END_OF_CENTRAL_DIR_LENGTH;
-      }
-      if (expectedLastDiskNumber != lastDiskNumber) {
-        throw new Error(ERR_SPLIT_ZIP_FILE);
-      }
-      if (directoryDataOffset < 0) {
-        throw new Error(ERR_BAD_FORMAT);
-      }
-      let offset = 0;
-      let directoryArray = await readUint8Array(reader, directoryDataOffset, directoryDataLength, diskNumber);
-      let directoryView = getDataView(directoryArray);
-      if (directoryDataLength) {
-        if (directoryArray.length < 4) {
-          throw new Error(ERR_BAD_FORMAT);
-        }
-        const expectedDirectoryDataOffset = centralDirectoryEndOffset - directoryDataLength - (reader.lastDiskOffset || 0);
-        if (directoryDataOffset != expectedDirectoryDataOffset && diskNumber == lastDiskNumber) {
-          const storedPointsAtDirectory = getUint32(directoryView, offset) == CENTRAL_FILE_HEADER_SIGNATURE;
-          let reconcile = !storedPointsAtDirectory;
-          if (!reconcile && expectedDirectoryDataOffset >= 0 && expectedDirectoryDataOffset + 4 <= reader.size) {
-            const expectedSignatureArray = await readUint8Array(reader, expectedDirectoryDataOffset, 4, diskNumber);
-            reconcile = getUint32(getDataView(expectedSignatureArray), 0) == CENTRAL_FILE_HEADER_SIGNATURE;
-          }
-          if (reconcile) {
-            const originalDirectoryDataOffset = directoryDataOffset;
-            directoryDataOffset = expectedDirectoryDataOffset;
-            if (directoryDataOffset > originalDirectoryDataOffset) {
-              prependedDataLength += directoryDataOffset - originalDirectoryDataOffset;
-            }
-            directoryArray = await readUint8Array(reader, directoryDataOffset, directoryDataLength, diskNumber);
-            directoryView = getDataView(directoryArray);
-          }
-        }
-      }
-      const expectedDirectoryDataLength = centralDirectoryEndOffset - directoryDataOffset - (reader.lastDiskOffset || 0);
-      if (directoryDataLength != expectedDirectoryDataLength && expectedDirectoryDataLength >= 0 && diskNumber == lastDiskNumber) {
-        directoryDataLength = expectedDirectoryDataLength;
-        directoryArray = await readUint8Array(reader, directoryDataOffset, directoryDataLength, diskNumber);
-        directoryView = getDataView(directoryArray);
-      }
-      if (directoryDataOffset < 0 || directoryDataOffset >= reader.size) {
-        throw new Error(ERR_BAD_FORMAT);
-      }
-      startOffset = directoryDataOffset;
-      const filenameEncoding = getOptionValue(zipReader, options, OPTION_FILENAME_ENCODING);
-      const commentEncoding = getOptionValue(zipReader, options, OPTION_COMMENT_ENCODING);
-      const filenames = checkAmbiguity ? /* @__PURE__ */ new Set() : UNDEFINED_VALUE;
-      let duplicateFilename;
-      for (let indexFile = 0; indexFile < filesLength; indexFile++) {
-        const fileEntry = new ZipEntry(reader, config2, zipReader.options);
-        if (offset + CENTRAL_FILE_HEADER_LENGTH > directoryArray.length || getUint32(directoryView, offset) != CENTRAL_FILE_HEADER_SIGNATURE) {
-          throw new Error(ERR_CENTRAL_DIRECTORY_NOT_FOUND);
-        }
-        readCommonHeader(fileEntry, directoryView, offset + 6);
-        const languageEncodingFlag = Boolean(fileEntry.bitFlag.languageEncodingFlag);
-        const filenameOffset = offset + CENTRAL_FILE_HEADER_LENGTH;
-        const extraFieldOffset = filenameOffset + fileEntry.filenameLength;
-        const commentOffset2 = extraFieldOffset + fileEntry.extraFieldLength;
-        const versionMadeBy = getUint16(directoryView, offset + 4);
-        const msDosCompatible = versionMadeBy >> 8 == 0;
-        const unixCompatible = versionMadeBy >> 8 == 3;
-        const rawFilename = directoryArray.subarray(filenameOffset, extraFieldOffset);
-        const commentLength2 = getUint16(directoryView, offset + 32);
-        const endOffset = commentOffset2 + commentLength2;
-        const rawComment = directoryArray.subarray(commentOffset2, endOffset);
-        const filenameUTF8 = languageEncodingFlag;
-        const commentUTF8 = languageEncodingFlag;
-        const externalFileAttributes = getUint32(directoryView, offset + 38);
-        const msdosAttributesRaw = externalFileAttributes & MAX_8_BITS;
-        const msdosAttributes = {
-          readOnly: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_READONLY_MASK),
-          hidden: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_HIDDEN_MASK),
-          system: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_SYSTEM_MASK),
-          directory: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_DIR_MASK),
-          archive: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_ARCHIVE_MASK)
-        };
-        const offsetFileEntry = getUint32(directoryView, offset + 42);
-        const decode = getOptionValue(zipReader, options, OPTION_DECODE_TEXT) || decodeText;
-        const rawFilenameEncoding = filenameUTF8 ? CHARSET_UTF8 : filenameEncoding || CHARSET_CP437;
-        const rawCommentEncoding = commentUTF8 ? CHARSET_UTF8 : commentEncoding || CHARSET_CP437;
-        let filename = decode(rawFilename, rawFilenameEncoding);
-        if (filename === UNDEFINED_VALUE) {
-          filename = decodeText(rawFilename, rawFilenameEncoding);
-        }
-        let comment = decode(rawComment, rawCommentEncoding);
-        if (comment === UNDEFINED_VALUE) {
-          comment = decodeText(rawComment, rawCommentEncoding);
-        }
-        Object.assign(fileEntry, {
-          index: indexFile,
-          versionMadeBy,
-          msDosCompatible,
-          compressedSize: 0,
-          uncompressedSize: 0,
-          commentLength: commentLength2,
-          offset: offsetFileEntry,
-          diskNumberStart: getUint16(directoryView, offset + 34),
-          internalFileAttributes: getUint16(directoryView, offset + 36),
-          externalFileAttributes,
-          msdosAttributesRaw,
-          msdosAttributes,
-          rawFilename,
-          filenameUTF8,
-          commentUTF8,
-          rawExtraField: directoryArray.subarray(extraFieldOffset, commentOffset2),
-          rawComment,
-          filename,
-          comment
-        });
-        readCommonFooter(fileEntry, fileEntry, directoryView, offset + 6);
-        fileEntry.offset += prependedDataLength;
-        startOffset = Math.min(fileEntry.offset, startOffset);
-        if (checkAmbiguity) {
-          if (filenames.has(fileEntry.filename)) {
-            duplicateFilename = true;
-          }
-          filenames.add(fileEntry.filename);
-        }
-        const unixExternalUpper = fileEntry.externalFileAttributes >> 16 & MAX_16_BITS;
-        if (fileEntry.unixMode === UNDEFINED_VALUE && (unixExternalUpper & (FILE_ATTR_UNIX_DEFAULT_MASK | FILE_ATTR_UNIX_EXECUTABLE_MASK | FILE_ATTR_UNIX_TYPE_DIR)) != 0) {
-          fileEntry.unixMode = unixExternalUpper;
-        }
-        const setuid = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_SETUID_MASK);
-        const setgid = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_SETGID_MASK);
-        const sticky = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_STICKY_MASK);
-        const executable = fileEntry.unixMode !== UNDEFINED_VALUE ? (fileEntry.unixMode & FILE_ATTR_UNIX_EXECUTABLE_MASK) != 0 : unixCompatible && (unixExternalUpper & FILE_ATTR_UNIX_EXECUTABLE_MASK) != 0;
-        const modeIsDir = fileEntry.unixMode !== UNDEFINED_VALUE && (fileEntry.unixMode & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_DIR;
-        const upperIsDir = (unixExternalUpper & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_DIR;
-        Object.assign(fileEntry, {
-          setuid,
-          setgid,
-          sticky,
-          unixExternalUpper,
-          internalFileAttribute: fileEntry.internalFileAttributes,
-          externalFileAttribute: fileEntry.externalFileAttributes,
-          executable,
-          directory: modeIsDir || upperIsDir || msDosCompatible && msdosAttributes.directory || fileEntry.filename.endsWith(DIRECTORY_SIGNATURE) && !fileEntry.uncompressedSize,
-          zipCrypto: fileEntry.encrypted && !fileEntry.extraFieldAES
-        });
-        const entry = new Entry(fileEntry);
-        entry.getData = (writer, options2) => fileEntry.getData(writer, entry, zipReader.readRanges, options2);
-        entry.arrayBuffer = async (options2) => {
-          const writer = new TransformStream();
-          const [arrayBuffer] = await Promise.all([
-            new Response(writer.readable).arrayBuffer(),
-            fileEntry.getData(writer, entry, zipReader.readRanges, options2)
-          ]);
-          return arrayBuffer;
-        };
-        offset = endOffset;
-        const { onprogress } = options;
-        if (onprogress) {
-          try {
-            await onprogress(indexFile + 1, filesLength, new Entry(fileEntry));
-          } catch {
-          }
-        }
-        yield entry;
-      }
-      if (checkAmbiguity && offset != declaredDirectoryDataLength) {
-        throwAmbiguousArchive("trailing central directory data");
-      }
-      if (duplicateFilename) {
-        throwAmbiguousArchive("duplicate filename");
-      }
-      if (checkAmbiguity && (prependedDataLength || filesLength && startOffset > 0)) {
-        throwAmbiguousArchive("prepended data");
-      }
-      const extractPrependedData = getOptionValue(zipReader, options, OPTION_EXTRACT_PREPENDED_DATA);
-      const extractAppendedData = getOptionValue(zipReader, options, OPTION_EXTRACT_APPENDED_DATA);
-      if (extractPrependedData) {
-        zipReader.prependedData = startOffset > 0 ? await readUint8Array(reader, 0, startOffset) : new Uint8Array();
-      }
-      zipReader.comment = commentLength ? await readUint8Array(reader, commentOffset + END_OF_CENTRAL_DIR_LENGTH, commentLength) : new Uint8Array();
-      if (extractAppendedData) {
-        zipReader.appendedData = appendedDataOffset < reader.size ? await readUint8Array(reader, appendedDataOffset, reader.size - appendedDataOffset) : new Uint8Array();
-      }
-      return true;
-    }
-    async getEntries(options = {}) {
-      const entries = [];
-      for await (const entry of this.getEntriesGenerator(options)) {
-        entries.push(entry);
-      }
-      return entries;
-    }
-    async close() {
-    }
-  };
-  var ZipEntry = class {
-    constructor(reader, config2, options) {
-      Object.assign(this, {
-        reader,
-        config: config2,
-        options
-      });
-    }
-    async getData(writer, fileEntry, readRanges, options = {}) {
-      const zipEntry = this;
-      const {
-        reader,
-        index,
-        offset,
-        diskNumberStart,
-        extraFieldAES,
-        extraFieldZip64,
-        compressionMethod,
-        config: config2,
-        bitFlag,
-        signature,
-        rawLastModDate,
-        uncompressedSize,
-        compressedSize
-      } = zipEntry;
-      const {
-        dataDescriptor
-      } = bitFlag;
-      const localDirectory = fileEntry.localDirectory = {};
-      const dataArray = await readUint8Array(reader, offset, HEADER_SIZE, diskNumberStart);
-      const dataView = getDataView(dataArray);
-      let password = getOptionValue(zipEntry, options, OPTION_PASSWORD);
-      let rawPassword = getOptionValue(zipEntry, options, OPTION_RAW_PASSWORD);
-      const passThrough = getOptionValue(zipEntry, options, OPTION_PASS_THROUGH);
-      password = password && password.length && password;
-      rawPassword = rawPassword && rawPassword.length && rawPassword;
-      if (extraFieldAES) {
-        if (extraFieldAES.originalCompressionMethod != COMPRESSION_METHOD_AES) {
-          throw new Error(ERR_UNSUPPORTED_COMPRESSION);
-        }
-      }
-      if (compressionMethod != COMPRESSION_METHOD_STORE && compressionMethod != COMPRESSION_METHOD_DEFLATE && compressionMethod != COMPRESSION_METHOD_DEFLATE_64 && !passThrough) {
-        throw new Error(ERR_UNSUPPORTED_COMPRESSION);
-      }
-      if (dataArray.length < HEADER_SIZE || getUint32(dataView, 0) != LOCAL_FILE_HEADER_SIGNATURE) {
-        throw new Error(ERR_LOCAL_FILE_HEADER_NOT_FOUND);
-      }
-      readCommonHeader(localDirectory, dataView, 4);
-      const {
-        extraFieldLength,
-        filenameLength
-      } = localDirectory;
-      const checkAmbiguity = getStrictness(getOptionValue(zipEntry, options, OPTION_STRICTNESS), getOptionValue(zipEntry, options, OPTION_CHECK_AMBIGUITY)) == STRICTNESS_STRICT;
-      let rawLocalFilename = new Uint8Array();
-      if (checkAmbiguity && (filenameLength || extraFieldLength)) {
-        const trailingDataArray = await readUint8Array(reader, offset + HEADER_SIZE, filenameLength + extraFieldLength, diskNumberStart);
-        rawLocalFilename = trailingDataArray.subarray(0, filenameLength);
-        localDirectory.rawExtraField = trailingDataArray.subarray(filenameLength);
-      } else {
-        localDirectory.rawExtraField = extraFieldLength ? await readUint8Array(reader, offset + HEADER_SIZE + filenameLength, extraFieldLength, diskNumberStart) : new Uint8Array();
-      }
-      readCommonFooter(zipEntry, localDirectory, dataView, 4, true);
-      if (checkAmbiguity) {
-        checkLocalDirectory(zipEntry, localDirectory, rawLocalFilename);
-      }
-      const { lastAccessDate, creationDate } = localDirectory;
-      if (lastAccessDate) {
-        fileEntry.lastAccessDate = lastAccessDate;
-      }
-      if (creationDate) {
-        fileEntry.creationDate = creationDate;
-      }
-      const encrypted = zipEntry.encrypted && localDirectory.encrypted && !passThrough;
-      const zipCrypto = encrypted && !extraFieldAES;
-      if (!passThrough) {
-        fileEntry.zipCrypto = zipCrypto;
-      }
-      if (encrypted) {
-        if (!zipCrypto && extraFieldAES.strength === UNDEFINED_VALUE) {
-          throw new Error(ERR_UNSUPPORTED_ENCRYPTION);
-        } else if (!password && !rawPassword) {
-          throw new Error(ERR_ENCRYPTED);
-        }
-      }
-      const dataOffset = offset + HEADER_SIZE + filenameLength + extraFieldLength;
-      const size = compressedSize;
-      const readable = reader.readable;
-      Object.assign(readable, {
-        diskNumberStart,
-        offset: dataOffset,
-        size
-      });
-      const signal = getOptionValue(zipEntry, options, OPTION_SIGNAL);
-      const checkPasswordOnly = getOptionValue(zipEntry, options, OPTION_CHECK_PASSWORD_ONLY);
-      let checkOverlappingEntry = getOptionValue(zipEntry, options, OPTION_CHECK_OVERLAPPING_ENTRY);
-      const checkOverlappingEntryOnly = getOptionValue(zipEntry, options, OPTION_CHECK_OVERLAPPING_ENTRY_ONLY);
-      if (checkOverlappingEntryOnly) {
-        checkOverlappingEntry = true;
-      }
-      const { onstart, onprogress, onend } = options;
-      const deflate64 = compressionMethod == COMPRESSION_METHOD_DEFLATE_64;
-      let useCompressionStream = getOptionValue(zipEntry, options, OPTION_USE_COMPRESSION_STREAM);
-      if (deflate64) {
-        useCompressionStream = false;
-      }
-      const workerOptions = {
-        options: {
-          codecType: CODEC_INFLATE,
-          password,
-          rawPassword,
-          zipCrypto,
-          encryptionStrength: extraFieldAES && extraFieldAES.strength,
-          signed: getOptionValue(zipEntry, options, OPTION_CHECK_SIGNATURE) && !passThrough,
-          passwordVerification: zipCrypto && (dataDescriptor ? rawLastModDate >>> 8 & MAX_8_BITS : signature >>> 24 & MAX_8_BITS),
-          outputSize: passThrough ? compressedSize : uncompressedSize,
-          signature,
-          compressed: compressionMethod != 0 && !passThrough,
-          encrypted,
-          useWebWorkers: getOptionValue(zipEntry, options, OPTION_USE_WEB_WORKERS),
-          useCompressionStream,
-          transferStreams: getOptionValue(zipEntry, options, OPTION_TRANSFER_STREAMS),
-          deflate64,
-          checkPasswordOnly
-        },
-        config: config2,
-        streamOptions: { signal, size, onstart, onprogress, onend }
-      };
-      if (checkOverlappingEntry) {
-        await detectOverlappingEntry({
-          reader,
-          fileEntry,
-          index,
-          offset,
-          diskNumberStart,
-          signature,
-          compressedSize,
-          uncompressedSize,
-          dataOffset,
-          dataDescriptor: dataDescriptor || localDirectory.bitFlag.dataDescriptor,
-          extraFieldZip64: extraFieldZip64 || localDirectory.extraFieldZip64,
-          readRanges
-        });
-      }
-      let writable;
+    if (isErrorObject(responseError)) {
       try {
-        if (!checkOverlappingEntryOnly) {
-          if (checkPasswordOnly) {
-            writer = new WritableStream();
+        if (outputSize !== UNDEFINED_VALUE) {
+          responseError.outputSize = outputSize;
+        }
+        if (codecImportFailed) {
+          responseError.codecImportFailed = true;
+        }
+        if (cause) {
+          if (!isErrorObject(responseError.cause)) {
+            responseError.cause = Object.assign(new Error(cause.message), { name: cause.name });
           }
-          writer = new GenericWriter(writer);
-          await initStream(writer, passThrough ? compressedSize : uncompressedSize);
-          ({ writable } = writer);
-          const { outputSize } = await runWorker2({ readable, writable }, workerOptions);
-          writer.size += outputSize;
-          if (outputSize != (passThrough ? compressedSize : uncompressedSize)) {
-            throw new Error(ERR_INVALID_UNCOMPRESSED_SIZE);
-          }
-        }
-      } catch (error) {
-        if (error.outputSize !== UNDEFINED_VALUE) {
-          writer.size += error.outputSize;
-        }
-        if (!checkPasswordOnly || error.message != ERR_ABORT_CHECK_PASSWORD) {
-          throw error;
-        }
-      } finally {
-        const preventClose = getOptionValue(zipEntry, options, OPTION_PREVENT_CLOSE);
-        if (!preventClose && writable && !writable.locked) {
-          await writable.getWriter().close();
-        }
-      }
-      return checkPasswordOnly || checkOverlappingEntryOnly ? UNDEFINED_VALUE : writer.getData ? writer.getData() : writable;
-    }
-  };
-  function readCommonHeader(directory, dataView, offset) {
-    const rawBitFlag = directory.rawBitFlag = getUint16(dataView, offset + 2);
-    const encrypted = (rawBitFlag & BITFLAG_ENCRYPTED) == BITFLAG_ENCRYPTED;
-    const rawLastModDate = getUint32(dataView, offset + 6);
-    Object.assign(directory, {
-      encrypted,
-      version: getUint16(dataView, offset),
-      bitFlag: {
-        level: (rawBitFlag & BITFLAG_LEVEL) >> 1,
-        dataDescriptor: (rawBitFlag & BITFLAG_DATA_DESCRIPTOR) == BITFLAG_DATA_DESCRIPTOR,
-        languageEncodingFlag: (rawBitFlag & BITFLAG_LANG_ENCODING_FLAG) == BITFLAG_LANG_ENCODING_FLAG
-      },
-      rawLastModDate,
-      lastModDate: getDate(rawLastModDate),
-      filenameLength: getUint16(dataView, offset + 22),
-      extraFieldLength: getUint16(dataView, offset + 24)
-    });
-  }
-  function readCommonFooter(fileEntry, directory, dataView, offset, localDirectory) {
-    const { rawExtraField } = directory;
-    const extraField = directory.extraField = /* @__PURE__ */ new Map();
-    const rawExtraFieldView = getDataView(new Uint8Array(rawExtraField));
-    let offsetExtraField = 0;
-    try {
-      while (offsetExtraField < rawExtraField.length) {
-        const type = getUint16(rawExtraFieldView, offsetExtraField);
-        const size = getUint16(rawExtraFieldView, offsetExtraField + 2);
-        extraField.set(type, {
-          type,
-          data: rawExtraField.slice(offsetExtraField + 4, offsetExtraField + 4 + size)
-        });
-        offsetExtraField += 4 + size;
-      }
-    } catch {
-    }
-    const compressionMethod = getUint16(dataView, offset + 4);
-    Object.assign(directory, {
-      signature: getUint32(dataView, offset + HEADER_OFFSET_SIGNATURE),
-      compressedSize: getUint32(dataView, offset + HEADER_OFFSET_COMPRESSED_SIZE),
-      uncompressedSize: getUint32(dataView, offset + HEADER_OFFSET_UNCOMPRESSED_SIZE)
-    });
-    const extraFieldZip64 = extraField.get(EXTRAFIELD_TYPE_ZIP64);
-    if (extraFieldZip64) {
-      readExtraFieldZip64(extraFieldZip64, directory);
-      directory.extraFieldZip64 = extraFieldZip64;
-    }
-    const extraFieldUnicodePath = extraField.get(EXTRAFIELD_TYPE_UNICODE_PATH);
-    if (extraFieldUnicodePath) {
-      readExtraFieldUnicode(extraFieldUnicodePath, PROPERTY_NAME_FILENAME, PROPERTY_NAME_RAW_FILENAME, directory, fileEntry);
-      directory.extraFieldUnicodePath = extraFieldUnicodePath;
-    }
-    const extraFieldUnicodeComment = extraField.get(EXTRAFIELD_TYPE_UNICODE_COMMENT);
-    if (extraFieldUnicodeComment) {
-      readExtraFieldUnicode(extraFieldUnicodeComment, PROPERTY_NAME_COMMENT, PROPERTY_NAME_RAW_COMMENT, directory, fileEntry);
-      directory.extraFieldUnicodeComment = extraFieldUnicodeComment;
-    }
-    const extraFieldAES = extraField.get(EXTRAFIELD_TYPE_AES);
-    if (extraFieldAES && extraFieldAES.data.length >= 7) {
-      readExtraFieldAES(extraFieldAES, directory, compressionMethod);
-      directory.extraFieldAES = extraFieldAES;
-    } else {
-      directory.compressionMethod = compressionMethod;
-    }
-    const extraFieldNTFS = extraField.get(EXTRAFIELD_TYPE_NTFS);
-    if (extraFieldNTFS) {
-      readExtraFieldNTFS(extraFieldNTFS, directory);
-      directory.extraFieldNTFS = extraFieldNTFS;
-    }
-    const extraFieldUnix = extraField.get(EXTRAFIELD_TYPE_UNIX);
-    if (extraFieldUnix) {
-      readExtraFieldUnix(extraFieldUnix, directory, false);
-      directory.extraFieldUnix = extraFieldUnix;
-    } else {
-      const extraFieldInfoZip = extraField.get(EXTRAFIELD_TYPE_INFOZIP);
-      if (extraFieldInfoZip) {
-        readExtraFieldUnix(extraFieldInfoZip, directory, true);
-        directory.extraFieldInfoZip = extraFieldInfoZip;
-      }
-    }
-    const extraFieldExtendedTimestamp = extraField.get(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
-    if (extraFieldExtendedTimestamp) {
-      readExtraFieldExtendedTimestamp(extraFieldExtendedTimestamp, directory, localDirectory);
-      directory.extraFieldExtendedTimestamp = extraFieldExtendedTimestamp;
-    }
-    const extraFieldUSDZ = extraField.get(EXTRAFIELD_TYPE_USDZ);
-    if (extraFieldUSDZ) {
-      directory.extraFieldUSDZ = extraFieldUSDZ;
-    }
-  }
-  function readExtraFieldZip64(extraFieldZip64, directory) {
-    directory.zip64 = true;
-    const extraFieldView = getDataView(extraFieldZip64.data);
-    const missingProperties = ZIP64_PROPERTIES.filter(([propertyName, max]) => directory[propertyName] == max);
-    const requiredLength = missingProperties.reduce((length, [, max]) => length + ZIP64_EXTRACTION[max].bytes, 0);
-    if (extraFieldZip64.data.length < requiredLength) {
-      throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
-    }
-    for (let indexMissingProperty = 0, offset = 0; indexMissingProperty < missingProperties.length; indexMissingProperty++) {
-      const [propertyName, max] = missingProperties[indexMissingProperty];
-      const extraction = ZIP64_EXTRACTION[max];
-      directory[propertyName] = extraFieldZip64[propertyName] = extraction.getValue(extraFieldView, offset);
-      offset += extraction.bytes;
-    }
-  }
-  function readExtraFieldUnicode(extraFieldUnicode, propertyName, rawPropertyName, directory, fileEntry) {
-    if (extraFieldUnicode.data.length < 5) {
-      extraFieldUnicode.valid = false;
-      return;
-    }
-    const extraFieldView = getDataView(extraFieldUnicode.data);
-    const crc32 = new Crc32();
-    crc32.append(fileEntry[rawPropertyName]);
-    const dataViewSignature = getDataView(new Uint8Array(4));
-    dataViewSignature.setUint32(0, crc32.get(), true);
-    const signature = getUint32(extraFieldView, 1);
-    Object.assign(extraFieldUnicode, {
-      version: getUint8(extraFieldView, 0),
-      [propertyName]: decodeText(extraFieldUnicode.data.subarray(5)),
-      valid: !fileEntry.bitFlag.languageEncodingFlag && signature == getUint32(dataViewSignature, 0)
-    });
-    if (extraFieldUnicode.valid) {
-      directory[propertyName] = extraFieldUnicode[propertyName];
-      directory[propertyName + PROPERTY_NAME_UTF8_SUFFIX] = true;
-    }
-  }
-  function readExtraFieldAES(extraFieldAES, directory, compressionMethod) {
-    const extraFieldView = getDataView(extraFieldAES.data);
-    const strength = getUint8(extraFieldView, 4);
-    Object.assign(extraFieldAES, {
-      vendorVersion: getUint8(extraFieldView, 0),
-      vendorId: getUint8(extraFieldView, 2),
-      strength,
-      originalCompressionMethod: compressionMethod,
-      compressionMethod: getUint16(extraFieldView, 5)
-    });
-    directory.compressionMethod = extraFieldAES.compressionMethod;
-  }
-  function readExtraFieldNTFS(extraFieldNTFS, directory) {
-    const extraFieldView = getDataView(extraFieldNTFS.data);
-    let offsetExtraField = 4;
-    let tag1Data;
-    try {
-      while (offsetExtraField < extraFieldNTFS.data.length && !tag1Data) {
-        const tagValue = getUint16(extraFieldView, offsetExtraField);
-        const attributeSize = getUint16(extraFieldView, offsetExtraField + 2);
-        if (tagValue == EXTRAFIELD_TYPE_NTFS_TAG1) {
-          tag1Data = extraFieldNTFS.data.slice(offsetExtraField + 4, offsetExtraField + 4 + attributeSize);
-        }
-        offsetExtraField += 4 + attributeSize;
-      }
-    } catch {
-    }
-    try {
-      if (tag1Data && tag1Data.length == 24) {
-        const tag1View = getDataView(tag1Data);
-        const rawLastModDate = tag1View.getBigUint64(0, true);
-        const rawLastAccessDate = tag1View.getBigUint64(8, true);
-        const rawCreationDate = tag1View.getBigUint64(16, true);
-        Object.assign(extraFieldNTFS, {
-          rawLastModDate,
-          rawLastAccessDate,
-          rawCreationDate
-        });
-        const lastModDate = getDateNTFS(rawLastModDate);
-        const lastAccessDate = getDateNTFS(rawLastAccessDate);
-        const creationDate = getDateNTFS(rawCreationDate);
-        const extraFieldData = { lastModDate, lastAccessDate, creationDate };
-        Object.assign(extraFieldNTFS, extraFieldData);
-        Object.assign(directory, extraFieldData);
-      }
-    } catch {
-    }
-  }
-  function readExtraFieldUnix(extraField, directory, isInfoZip) {
-    try {
-      const view = getDataView(new Uint8Array(extraField.data));
-      let uid, gid;
-      if (isInfoZip) {
-        let offset = 0;
-        const version = getUint8(view, offset++);
-        const uidSize = getUint8(view, offset++);
-        uid = unpackUnixId(extraField.data.subarray(offset, offset + uidSize));
-        offset += uidSize;
-        const gidSize = getUint8(view, offset++);
-        gid = unpackUnixId(extraField.data.subarray(offset, offset + gidSize));
-        Object.assign(extraField, { version, uid, gid });
-      } else if (extraField.data.length >= 4) {
-        uid = getUint16(view, 0);
-        gid = getUint16(view, 2);
-        Object.assign(extraField, { uid, gid });
-      }
-      if (uid !== UNDEFINED_VALUE) {
-        directory.uid = uid;
-      }
-      if (gid !== UNDEFINED_VALUE) {
-        directory.gid = gid;
-      }
-    } catch {
-    }
-  }
-  function unpackUnixId(bytes) {
-    const buffer = new Uint8Array(4);
-    buffer.set(bytes, 0);
-    const view = new DataView(buffer.buffer, buffer.byteOffset, 4);
-    return view.getUint32(0, true);
-  }
-  function readExtraFieldExtendedTimestamp(extraFieldExtendedTimestamp, directory, localDirectory) {
-    if (!extraFieldExtendedTimestamp.data.length) {
-      return;
-    }
-    const extraFieldView = getDataView(extraFieldExtendedTimestamp.data);
-    const flags = getUint8(extraFieldView, 0);
-    const timeProperties = [];
-    const timeRawProperties = [];
-    if (localDirectory) {
-      if ((flags & 1) == 1) {
-        timeProperties.push(PROPERTY_NAME_LAST_MODIFICATION_DATE);
-        timeRawProperties.push(PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE);
-      }
-      if ((flags & 2) == 2) {
-        timeProperties.push(PROPERTY_NAME_LAST_ACCESS_DATE);
-        timeRawProperties.push(PROPERTY_NAME_RAW_LAST_ACCESS_DATE);
-      }
-      if ((flags & 4) == 4) {
-        timeProperties.push(PROPERTY_NAME_CREATION_DATE);
-        timeRawProperties.push(PROPERTY_NAME_RAW_CREATION_DATE);
-      }
-    } else if (extraFieldExtendedTimestamp.data.length >= 5) {
-      timeProperties.push(PROPERTY_NAME_LAST_MODIFICATION_DATE);
-      timeRawProperties.push(PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE);
-    }
-    let offset = 1;
-    timeProperties.forEach((propertyName, indexProperty) => {
-      if (extraFieldExtendedTimestamp.data.length >= offset + 4) {
-        const time = getUint32(extraFieldView, offset);
-        directory[propertyName] = extraFieldExtendedTimestamp[propertyName] = new Date((time | 0) * 1e3);
-        const rawPropertyName = timeRawProperties[indexProperty];
-        extraFieldExtendedTimestamp[rawPropertyName] = time;
-      }
-      offset += 4;
-    });
-  }
-  async function detectOverlappingEntry({
-    reader,
-    fileEntry,
-    index,
-    offset,
-    diskNumberStart,
-    signature,
-    compressedSize,
-    uncompressedSize,
-    dataOffset,
-    dataDescriptor,
-    extraFieldZip64,
-    readRanges
-  }) {
-    let diskOffset = 0;
-    if (diskNumberStart && reader.readers) {
-      for (let indexReader = 0; indexReader < Math.min(diskNumberStart, reader.readers.length); indexReader++) {
-        diskOffset += reader.readers[indexReader].size;
-      }
-    }
-    let dataDescriptorLength = 0;
-    if (dataDescriptor) {
-      if (extraFieldZip64) {
-        dataDescriptorLength = DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH;
-      } else {
-        dataDescriptorLength = DATA_DESCRIPTOR_RECORD_LENGTH;
-      }
-    }
-    if (dataDescriptorLength) {
-      const dataDescriptorArray = await readUint8Array(reader, dataOffset + compressedSize, dataDescriptorLength + DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH, diskNumberStart);
-      const dataDescriptorSignature = dataDescriptorArray.length == dataDescriptorLength + DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH && getUint32(getDataView(dataDescriptorArray), 0) == DATA_DESCRIPTOR_RECORD_SIGNATURE;
-      if (dataDescriptorSignature) {
-        const readSignature2 = getUint32(getDataView(dataDescriptorArray), 4);
-        let readCompressedSize;
-        let readUncompressedSize;
-        if (extraFieldZip64) {
-          readCompressedSize = getBigUint64(getDataView(dataDescriptorArray), 8);
-          readUncompressedSize = getBigUint64(getDataView(dataDescriptorArray), 16);
-        } else {
-          readCompressedSize = getUint32(getDataView(dataDescriptorArray), 8);
-          readUncompressedSize = getUint32(getDataView(dataDescriptorArray), 12);
-        }
-        const matchSignature = fileEntry.encrypted && !fileEntry.zipCrypto || readSignature2 == signature;
-        if (matchSignature && readCompressedSize == compressedSize && readUncompressedSize == uncompressedSize) {
-          dataDescriptorLength += DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH;
-        }
-      }
-    }
-    const range = {
-      start: diskOffset + offset,
-      end: diskOffset + dataOffset + compressedSize + dataDescriptorLength,
-      fileEntry
-    };
-    for (const [otherIndex, otherRange] of readRanges) {
-      if (otherIndex != index && range.start < otherRange.end && otherRange.start < range.end) {
-        const error = new Error(ERR_OVERLAPPING_ENTRY);
-        error.overlappingEntry = otherRange.fileEntry;
-        throw error;
-      }
-    }
-    readRanges.set(index, range);
-  }
-  function getStrictness(strictness, checkAmbiguity) {
-    if (strictness === UNDEFINED_VALUE) {
-      return checkAmbiguity ? STRICTNESS_STRICT : STRICTNESS_BALANCED;
-    }
-    return strictness;
-  }
-  function getMaxAppendedDataSize(maxAppendedDataSize, strictness) {
-    if (maxAppendedDataSize !== UNDEFINED_VALUE) {
-      return maxAppendedDataSize;
-    }
-    if (strictness == STRICTNESS_STRICT) {
-      return 0;
-    }
-    if (strictness == STRICTNESS_TOLERANT) {
-      return Infinity;
-    }
-    return MAX_16_BITS;
-  }
-  var MAX_END_OF_CENTRAL_DIR_PROBES = 64;
-  var CENTRAL_DIRECTORY_UNREACHABLE = 0;
-  var CENTRAL_DIRECTORY_PLAUSIBLE = 1;
-  var CENTRAL_DIRECTORY_REACHABLE = 2;
-  async function findEndOfCentralDirectory(reader, rejectAmbiguous, maxAppendedDataSize) {
-    const { size } = reader;
-    const anchoredLength = Math.min(size, END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS);
-    const anchoredOffset = size - anchoredLength;
-    const anchoredArray = await readUint8Array(reader, anchoredOffset, anchoredLength);
-    const anchoredView = getDataView(anchoredArray);
-    const remoteProbeBudget = { count: MAX_END_OF_CENTRAL_DIR_PROBES };
-    let endOfDirectoryInfo;
-    let plausibleEndOfDirectoryInfo;
-    let endOfDirectoryReachingEndCount = 0;
-    for (let indexByte = anchoredArray.length - END_OF_CENTRAL_DIR_LENGTH; indexByte >= 0; indexByte--) {
-      if (getUint32(anchoredView, indexByte) == END_OF_CENTRAL_DIR_SIGNATURE) {
-        const offset = anchoredOffset + indexByte;
-        const commentLength = getUint16(anchoredView, indexByte + 20);
-        if (offset + END_OF_CENTRAL_DIR_LENGTH + commentLength == size) {
-          const reachability = await getCentralDirectoryReachability(reader, anchoredView, anchoredOffset, indexByte, offset, size, remoteProbeBudget);
-          if (reachability == CENTRAL_DIRECTORY_REACHABLE) {
-            if (!endOfDirectoryInfo) {
-              endOfDirectoryInfo = {
-                offset,
-                buffer: anchoredArray.slice(indexByte, indexByte + END_OF_CENTRAL_DIR_LENGTH).buffer
-              };
-            }
-            endOfDirectoryReachingEndCount++;
-            if (!rejectAmbiguous || endOfDirectoryReachingEndCount > 1) {
-              break;
-            }
-          } else if (reachability == CENTRAL_DIRECTORY_PLAUSIBLE && !plausibleEndOfDirectoryInfo) {
-            plausibleEndOfDirectoryInfo = {
-              offset,
-              buffer: anchoredArray.slice(indexByte, indexByte + END_OF_CENTRAL_DIR_LENGTH).buffer
-            };
+          if (cause.code !== UNDEFINED_VALUE && responseError.cause.code !== cause.code) {
+            responseError.cause.code = cause.code;
           }
         }
+        if (errorValue) {
+          if (responseError.name !== name) {
+            responseError.name = name;
+          }
+          if (responseError.code !== code) {
+            responseError.code = code;
+          }
+        }
+      } catch {
       }
     }
-    if (!endOfDirectoryInfo) {
-      endOfDirectoryInfo = plausibleEndOfDirectoryInfo;
-    }
-    if (!endOfDirectoryInfo) {
-      endOfDirectoryInfo = await seekEndOfCentralDirectory(reader, maxAppendedDataSize, remoteProbeBudget);
-    }
-    return { endOfDirectoryInfo, endOfDirectoryReachingEndCount };
+    return responseError;
   }
-  async function seekEndOfCentralDirectory(reader, maxAppendedDataSize, remoteProbeBudget) {
-    const { size } = reader;
-    const searchLength = Math.min(size, maxAppendedDataSize == Infinity ? size : END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS + maxAppendedDataSize);
-    const searchOffset = size - searchLength;
-    const searchArray = await readUint8Array(reader, searchOffset, searchLength);
-    const searchView = getDataView(searchArray);
-    let firstSignatureInfo, plausibleInfo;
-    for (let indexByte = searchArray.length - END_OF_CENTRAL_DIR_LENGTH; indexByte >= 0; indexByte--) {
-      if (getUint32(searchView, indexByte) == END_OF_CENTRAL_DIR_SIGNATURE) {
-        const offset = searchOffset + indexByte;
-        const record = { offset, buffer: searchArray.slice(indexByte, indexByte + END_OF_CENTRAL_DIR_LENGTH).buffer };
-        if (!firstSignatureInfo) {
-          firstSignatureInfo = record;
-        }
-        const reachability = await getCentralDirectoryReachability(reader, searchView, searchOffset, indexByte, offset, size, remoteProbeBudget);
-        if (reachability == CENTRAL_DIRECTORY_REACHABLE) {
-          return record;
-        }
-        if (reachability == CENTRAL_DIRECTORY_PLAUSIBLE && !plausibleInfo) {
-          plausibleInfo = record;
-        }
-      }
-    }
-    return plausibleInfo || firstSignatureInfo;
-  }
-  async function getCentralDirectoryReachability(reader, view, anchoredOffset, indexByte, offset, size, remoteProbeBudget) {
-    const filesLength = getUint16(view, indexByte + 10);
-    const directoryDataLength = getUint32(view, indexByte + 12);
-    const directoryDataOffset = getUint32(view, indexByte + 16);
-    if (filesLength == MAX_16_BITS || directoryDataLength == MAX_32_BITS || directoryDataOffset == MAX_32_BITS) {
-      const locatorSignature = await readSignature(reader, view, anchoredOffset, offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH, size, remoteProbeBudget);
-      return locatorSignature == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE ? CENTRAL_DIRECTORY_REACHABLE : CENTRAL_DIRECTORY_UNREACHABLE;
-    }
-    if (!filesLength && !directoryDataLength) {
-      return CENTRAL_DIRECTORY_PLAUSIBLE;
-    }
-    for (const centralDirectoryOffset of [offset - directoryDataLength, directoryDataOffset]) {
-      if (await readSignature(reader, view, anchoredOffset, centralDirectoryOffset, size, remoteProbeBudget) == CENTRAL_FILE_HEADER_SIGNATURE) {
-        return CENTRAL_DIRECTORY_REACHABLE;
-      }
-    }
-    return CENTRAL_DIRECTORY_UNREACHABLE;
-  }
-  async function readSignature(reader, view, anchoredOffset, signatureOffset, size, remoteProbeBudget) {
-    if (signatureOffset < 0 || signatureOffset + 4 > size) {
-      return UNDEFINED_VALUE;
-    }
-    if (signatureOffset >= anchoredOffset) {
-      return getUint32(view, signatureOffset - anchoredOffset);
-    }
-    if (remoteProbeBudget.count > 0) {
-      remoteProbeBudget.count--;
-      const signatureArray = await readUint8Array(reader, signatureOffset, 4);
-      return getUint32(getDataView(signatureArray), 0);
-    }
-    return UNDEFINED_VALUE;
-  }
-  function checkLocalDirectory(zipEntry, localDirectory, rawLocalFilename) {
-    const { rawFilename } = zipEntry;
-    if (rawLocalFilename.length != rawFilename.length || rawLocalFilename.some((byteValue, indexByte) => byteValue != rawFilename[indexByte])) {
-      throwAmbiguousArchive("mismatched local file header (filename)");
-    }
-    if ((localDirectory.rawBitFlag & BITFLAG_AMBIGUITY_MASK) != (zipEntry.rawBitFlag & BITFLAG_AMBIGUITY_MASK)) {
-      throwAmbiguousArchive("mismatched local file header (general purpose bit flag)");
-    }
-    if (localDirectory.compressionMethod != zipEntry.compressionMethod) {
-      throwAmbiguousArchive("mismatched local file header (compression method)");
-    }
-    if (!localDirectory.bitFlag.dataDescriptor && (localDirectory.signature || localDirectory.compressedSize || localDirectory.uncompressedSize) && (localDirectory.signature != zipEntry.signature || localDirectory.compressedSize != zipEntry.compressedSize || localDirectory.uncompressedSize != zipEntry.uncompressedSize)) {
-      throwAmbiguousArchive("mismatched local file header (signature or sizes)");
-    }
-  }
-  function throwAmbiguousArchive(reason) {
-    const error = new Error(ERR_AMBIGUOUS_ARCHIVE);
-    error.reason = reason;
-    throw error;
-  }
-  function getOptionValue(zipReader, options, name) {
-    return options[name] === UNDEFINED_VALUE ? zipReader.options[name] : options[name];
-  }
-  function getDate(timeRaw) {
-    const date = (timeRaw & 4294901760) >> 16, time = timeRaw & MAX_16_BITS;
-    try {
-      return new Date(1980 + ((date & 65024) >> 9), ((date & 480) >> 5) - 1, date & 31, (time & 63488) >> 11, (time & 2016) >> 5, (time & 31) * 2, 0);
-    } catch {
-    }
-  }
-  function getDateNTFS(timeRaw) {
-    return new Date(Number(timeRaw / BigInt(1e4) - BigInt(116444736e5)));
-  }
-  function getUint8(view, offset) {
-    return view.getUint8(offset);
-  }
-  function getUint16(view, offset) {
-    return view.getUint16(offset, true);
-  }
-  function getUint32(view, offset) {
-    return view.getUint32(offset, true);
-  }
-  function getBigUint64(view, offset) {
-    return Number(view.getBigUint64(offset, true));
-  }
-  function getDataView(array) {
-    return new DataView(array.buffer, array.byteOffset, array.byteLength);
-  }
+
+  // node_modules/@zip.js/zip.js/lib/zip-core-reader.js
+  init_zip_reader();
 
   // node_modules/@zip.js/zip.js/lib/core/zip-writer.js
+  init_constants();
+  init_configuration();
+  init_codec_registry();
+  init_codec_worker();
+  init_codec_pool();
+  init_io();
+  init_encode_text();
+  init_array();
+  init_warnings();
+  init_compatible_streams();
+  init_error();
+  init_zip_entry();
+  init_options();
   var ERR_DUPLICATED_NAME = "File already exists";
   var ERR_INVALID_COMMENT = "Zip file comment exceeds 64KB";
+  var ERR_INVALID_COMMENT_TYPE = "Invalid zip file comment (must be a Uint8Array)";
   var ERR_INVALID_ENTRY_COMMENT = "File entry comment exceeds 64KB";
+  var ERR_INVALID_ENTRY_COMMENT_TYPE = "Invalid file entry comment (must be a string)";
+  var ERR_INVALID_DATE = "Invalid date (must be a valid Date instance)";
   var ERR_INVALID_ENTRY_NAME = "File entry name exceeds 64KB";
   var ERR_INVALID_VERSION = "Version exceeds 65535";
   var ERR_INVALID_ENCRYPTION_STRENGTH = "The strength must equal 1, 2, or 3";
-  var ERR_INVALID_EXTRAFIELD_TYPE = "Extra field type exceeds 65535";
+  var ERR_UNSUPPORTED_ENCRYPTION_USDZ = "Encryption is not supported in USDZ files";
+  var ERR_UNSUPPORTED_SPLIT_USDZ = "Split zip files are not supported in USDZ files";
+  var ERR_UNSUPPORTED_ENCRYPTION_PASS_THROUGH = "Encryption is not supported when the 'passThrough' option is set to true (use 'compressed' instead)";
+  var ERR_INVALID_EXTRAFIELD = "Invalid extra field (must be a Map)";
+  var ERR_INVALID_EXTRAFIELD_TYPE = "Invalid extra field type (must be integer 0..65535)";
+  var ERR_INVALID_EXTRAFIELD_DATA_TYPE = "Invalid extra field data (must be a Uint8Array)";
   var ERR_INVALID_EXTRAFIELD_DATA = "Extra field data exceeds 64KB";
-  var ERR_UNSUPPORTED_COMPRESSION2 = "Compression method not supported";
   var MIN_UNIX_TIME = -2147483648;
   var MAX_UNIX_TIME = 2147483647;
+  var MIN_NTFS_TIME = BigInt(0);
+  var MAX_NTFS_TIME = BigInt("0x7fffffffffffffff");
   var ERR_UNSUPPORTED_FORMAT = "Zip64 is not supported (set the 'zip64' option to 'true')";
   var ERR_UNDEFINED_UNCOMPRESSED_SIZE = "Undefined uncompressed size";
+  var ERR_UNDEFINED_COMPRESSION_METHOD = "Undefined compression method";
+  var ERR_UNDEFINED_CRC32 = "Undefined CRC32";
   var ERR_UNDEFINED_READER = "Undefined reader";
+  var ERR_INVALID_READER = "Invalid reader (must be a Reader instance, a ReadableStream instance, or an object with a 'readable' property)";
   var ERR_ZIP_NOT_EMPTY = "Zip file not empty";
   var ERR_INVALID_UID = "Invalid uid (must be integer 0..2^32-1)";
   var ERR_INVALID_GID = "Invalid gid (must be integer 0..2^32-1)";
@@ -56562,86 +58337,239 @@ function gltText(key) {
   var ERR_INVALID_UNIX_ID_SIZE = "uid/gid must be 0..65535 for unixExtraFieldType 'unix' (use 'infozip' for larger ids)";
   var ERR_INVALID_MSDOS_ATTRIBUTES = "Invalid msdosAttributesRaw (must be integer 0..255)";
   var ERR_INVALID_MSDOS_DATA = "Invalid msdosAttributes (must be an object with boolean flags)";
+  var ERR_INVALID_LEVEL = "Invalid level (must be integer 0..9)";
+  var ERR_INVALID_UNCOMPRESSED_SIZE_OPTION = "Invalid uncompressedSize option (must be a non-negative integer)";
+  var ERR_INVALID_SIGNATURE_DATA = "Signature data exceeds 64KB";
+  var ERR_INVALID_ENTRY = "Invalid entry option (must be an entry returned by ZipReader#getEntries())";
+  var ERR_ZIP_CRYPTO_LAST_MOD_DATE = "The last modification date of an entry encrypted with ZipCrypto cannot be changed when passThrough is set";
+  var WARNING_COMPRESSION_UNAVAILABLE = "compression unavailable";
+  var WARNING_CLAMPED_LAST_MODIFICATION_DATE = "clamped last modification date";
   var EXTRAFIELD_DATA_AES = new Uint8Array([7, 0, 2, 0, 65, 69, 3, 0, 0]);
+  var EXTRAFIELD_OFFSET_AES_VENDOR_VERSION = 4;
+  var EXTRAFIELD_OFFSET_AES_COMPRESSION_METHOD = 9;
+  var EXTRAFIELD_USDZ_MAX_LENGTH = 67;
+  var MIN_PRINTABLE_ASCII_CHARACTER_CODE = 32;
+  var MAX_PRINTABLE_ASCII_CHARACTER_CODE = 126;
+  var VENDOR_VERSION_AE_12 = 1;
   var INFOZIP_EXTRA_FIELD_TYPE = "infozip";
   var UNIX_EXTRA_FIELD_TYPE = "unix";
+  var LEVEL_BY_BITFLAG_LEVEL = [8, 9, 5, 3];
+  var MAX_LEVEL = 9;
   var workers = 0;
   var pendingEntries = [];
   var ZipWriter = class {
     constructor(writer, options = {}) {
       writer = new GenericWriter(writer);
-      const addSplitZipSignature = writer.availableSize !== UNDEFINED_VALUE && writer.availableSize > 0 && writer.availableSize !== INFINITY_VALUE && writer.maxSize !== UNDEFINED_VALUE && writer.maxSize > 0 && writer.maxSize !== INFINITY_VALUE;
+      const { availableSize = INFINITY_VALUE, maxSize = INFINITY_VALUE } = writer;
+      const addSplitZipSignature = availableSize > 0 && availableSize !== INFINITY_VALUE && maxSize > 0 && maxSize !== INFINITY_VALUE;
+      if (addSplitZipSignature && options[OPTION_USDZ]) {
+        throw new Error(ERR_UNSUPPORTED_SPLIT_USDZ);
+      }
       Object.assign(this, {
         writer,
         addSplitZipSignature,
         options,
-        config: getConfiguration(),
-        files: /* @__PURE__ */ new Map(),
+        fileEntries: /* @__PURE__ */ new Map(),
         filenames: /* @__PURE__ */ new Set(),
         offset: options[OPTION_OFFSET] === UNDEFINED_VALUE ? writer.size || writer.writable.size || 0 : options[OPTION_OFFSET],
         initialOffset: options[OPTION_OFFSET] === UNDEFINED_VALUE ? 0 : options[OPTION_OFFSET] - (writer.size || writer.writable.size || 0),
         pendingAddFileCalls: /* @__PURE__ */ new Set(),
+        pendingErrors: [],
+        warnings: [],
         bufferedWrites: 0,
-        lastFileEntry: UNDEFINED_VALUE
+        directWrites: 0,
+        lastFileEntry: UNDEFINED_VALUE,
+        archiveClosed: false
       });
     }
-    async prependZip(reader) {
-      if (this.filenames.size) {
-        throw new Error(ERR_ZIP_NOT_EMPTY);
+    prependZip(reader) {
+      return watchPromiseError(this, prependZipEntries(this, reader));
+    }
+    appendZip(reader, options = {}) {
+      return watchPromiseError(this, appendZipEntries(this, reader, options));
+    }
+    add(name = "", reader, options = {}) {
+      const zipWriter = this;
+      const { pendingAddFileCalls } = zipWriter;
+      const promiseAddFile = addFileEntry(zipWriter, name, reader, options);
+      pendingAddFileCalls.add(promiseAddFile);
+      const deletePendingAddFileCall = () => pendingAddFileCalls.delete(promiseAddFile);
+      Promise.prototype.then.call(promiseAddFile, deletePendingAddFileCall, deletePendingAddFileCall);
+      return watchPromiseError(zipWriter, promiseAddFile);
+    }
+    remove(entry) {
+      const { filenames, fileEntries } = this;
+      if (typeof entry == STRING_TYPE) {
+        entry = fileEntries.get(entry);
       }
+      if (entry && entry.filename !== UNDEFINED_VALUE) {
+        const { filename } = entry;
+        if (filenames.has(filename) && fileEntries.has(filename)) {
+          filenames.delete(filename);
+          fileEntries.delete(filename);
+          return true;
+        }
+      }
+      return false;
+    }
+    close(comment = EMPTY_UINT8_ARRAY, options = {}) {
+      const zipWriter = this;
+      if (zipWriter.archiveClosed) {
+        return Promise.resolve(getWriterData(zipWriter.writer));
+      }
+      if (!zipWriter.pendingClose) {
+        zipWriter.pendingClose = closeArchive(zipWriter, comment, options).finally(() => zipWriter.pendingClose = UNDEFINED_VALUE);
+      }
+      return zipWriter.pendingClose;
+    }
+    [SYMBOL_ASYNC_DISPOSE]() {
+      return this.close();
+    }
+  };
+  async function closeArchive(zipWriter, comment, options) {
+    const { pendingAddFileCalls, writer } = zipWriter;
+    const { writable } = writer;
+    if (!(comment instanceof Uint8Array)) {
+      throw new Error(ERR_INVALID_COMMENT_TYPE);
+    }
+    if (getLength(comment) > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_COMMENT);
+    }
+    while (pendingAddFileCalls.size) {
+      await Promise.allSettled(Array.from(pendingAddFileCalls));
+    }
+    await Promise.allSettled(zipWriter.pendingErrors.map((watcher) => watcher.recorded));
+    const unobservedWatchers = zipWriter.pendingErrors.filter((watcher) => watcher.failed && !watcher.observed);
+    if (unobservedWatchers.length) {
+      const unobservedErrors = unobservedWatchers.map((watcher) => watcher.error);
+      unobservedWatchers.forEach((watcher) => watcher.observed = true);
+      const [error] = unobservedErrors;
+      try {
+        error.entryErrors = unobservedErrors;
+      } catch {
+      }
+      throw error;
+    }
+    await closeFile(zipWriter, comment, options);
+    zipWriter.archiveClosed = true;
+    const preventClose = !ownsWritable(writer) && getOptionValue2(zipWriter, options, OPTION_PREVENT_CLOSE);
+    if (!preventClose) {
+      await writable.getWriter().close();
+    }
+    return getWriterData(writer);
+  }
+  var WatchedPromise = class extends Promise {
+    then(onFulfilled, onRejected) {
+      const { watcher } = this;
+      if (watcher) {
+        watcher.observed = true;
+      }
+      return super.then(onFulfilled, onRejected);
+    }
+  };
+  function getWriterData(writer) {
+    return writer.getData ? writer.getData() : writer.writable;
+  }
+  function watchPromiseError(zipWriter, promise) {
+    const watchedPromise = new WatchedPromise((resolve, reject) => Promise.prototype.then.call(promise, resolve, reject));
+    const watcher = {};
+    watchedPromise.watcher = watcher;
+    watcher.recorded = Promise.prototype.then.call(
+      watchedPromise,
+      UNDEFINED_VALUE,
+      (error) => Object.assign(watcher, { failed: true, error })
+    );
+    zipWriter.pendingErrors.push(watcher);
+    return watchedPromise;
+  }
+  async function appendZipEntries(zipWriter, reader, options = {}) {
+    const { pendingAddFileCalls, filenames, fileEntries } = zipWriter;
+    const filter = checkFunctionOption(options.filter);
+    const readerOptions = checkReaderOptionsObject(options.readerOptions);
+    while (pendingAddFileCalls.size) {
+      await Promise.allSettled(Array.from(pendingAddFileCalls));
+    }
+    let resolveAppendZip;
+    const promiseAppendZip = new Promise((resolve) => resolveAppendZip = resolve);
+    pendingAddFileCalls.add(promiseAppendZip);
+    const appendedFilenames = [];
+    let releaseLockWriter;
+    try {
       reader = new GenericReader(reader);
       await initStream(reader);
-      const zipReader = new ZipReader(reader.readable);
-      const entries = await zipReader.getEntries();
-      await zipReader.close();
-      await initStream(this.writer);
-      await reader.readable.pipeTo(this.writer.writable, { preventClose: true, preventAbort: true });
-      this.writer.size = this.offset = reader.size;
-      this.filenames = new Set(entries.map((entry) => entry.filename));
-      this.files = new Map(entries.map((entry) => {
+      if (reader.size === UNDEFINED_VALUE || !reader.readUint8Array) {
+        reader = new BlobReader(await streamToBlob(reader.readable));
+        await initStream(reader);
+      }
+      const { ZipReader: ZipReader2, getEntryDataDescriptorLength: getEntryDataDescriptorLength2 } = await Promise.resolve().then(() => (init_zip_reader(), zip_reader_exports));
+      const zipReader = new ZipReader2(reader, readerOptions);
+      const keptEntries = [];
+      let entries;
+      try {
+        entries = await zipReader.getEntries();
+        for (const entry of entries) {
+          if (!filter || await filter(entry, getExistingEntry(fileEntries, entry.filename))) {
+            keptEntries.push(entry);
+          }
+        }
+      } finally {
+        await zipReader.close();
+      }
+      await initStream(zipWriter.writer);
+      const { directoryOffset, entriesMissingZip64ExtraField } = zipReader;
+      keptEntries.forEach((entry) => {
+        const { filename } = entry;
+        if (entriesMissingZip64ExtraField.has(entry)) {
+          throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
+        }
+        if (filenames.has(filename)) {
+          throw new Error(ERR_DUPLICATED_NAME);
+        }
+        filenames.add(filename);
+        appendedFilenames.push(filename);
+      });
+      zipWriter.writerLocked = true;
+      const { lockWriter } = zipWriter;
+      zipWriter.lockWriter = new Promise((resolve) => releaseLockWriter = () => {
+        zipWriter.writerLocked = false;
+        resolve();
+      });
+      await lockWriter;
+      if (zipWriter.addSplitZipSignature) {
+        delete zipWriter.addSplitZipSignature;
+        if (filter || !await startsWithSplitZipSignature2(reader)) {
+          await writeData(zipWriter.writer, getSplitZipSignatureArray());
+          zipWriter.offset += SPLIT_ZIP_FILE_SIGNATURE_LENGTH;
+        }
+      }
+      const entryPositions = await copyZipData(zipWriter, reader, entries, keptEntries, directoryOffset, Boolean(filter), getEntryDataDescriptorLength2);
+      keptEntries.forEach((entry) => {
         const {
           version,
           rawLastModDate,
-          lastAccessDate,
-          creationDate,
           rawFilename,
-          bitFlag,
-          encrypted,
+          rawBitFlag,
           uncompressedSize,
           compressedSize,
-          diskOffset,
-          diskNumber,
-          zip64
+          extraFieldZip64
         } = entry;
         let {
           compressionMethod,
-          rawExtraFieldZip64,
-          rawExtraFieldAES,
-          rawExtraFieldExtendedTimestamp,
-          rawExtraFieldNTFS,
-          rawExtraFieldUnix,
           rawExtraField
         } = entry;
-        const { level, languageEncodingFlag, dataDescriptor } = bitFlag;
-        rawExtraFieldZip64 = rawExtraFieldZip64 || new Uint8Array();
-        rawExtraFieldAES = rawExtraFieldAES || new Uint8Array();
-        rawExtraFieldExtendedTimestamp = rawExtraFieldExtendedTimestamp || new Uint8Array();
-        rawExtraFieldNTFS = rawExtraFieldNTFS || new Uint8Array();
-        rawExtraFieldUnix = rawExtraFieldUnix || new Uint8Array();
-        rawExtraField = rawExtraField || new Uint8Array();
+        rawExtraField = removeExtraFieldZip64(rawExtraField || EMPTY_UINT8_ARRAY);
         if (entry.extraFieldAES) {
           compressionMethod = COMPRESSION_METHOD_AES;
         }
-        const extraFieldLength = getLength(rawExtraFieldZip64, rawExtraFieldAES, rawExtraFieldExtendedTimestamp, rawExtraFieldNTFS, rawExtraFieldUnix, rawExtraField);
-        const zip64UncompressedSize = zip64 && uncompressedSize >= MAX_32_BITS;
-        const zip64CompressedSize = zip64 && compressedSize >= MAX_32_BITS;
-        const bitFlagValue = getBitFlag(level, languageEncodingFlag, dataDescriptor, encrypted, compressionMethod) & ~BITFLAG_LEVEL | level << 1;
+        const extraFieldLength = getLength(rawExtraField);
+        const zip64UncompressedSize = Boolean(extraFieldZip64) && extraFieldZip64.uncompressedSize !== UNDEFINED_VALUE;
+        const zip64CompressedSize = Boolean(extraFieldZip64) && extraFieldZip64.compressedSize !== UNDEFINED_VALUE;
         const {
           headerArray,
           headerView
         } = getHeaderArrayData({
           version,
-          bitFlag: bitFlagValue,
+          bitFlag: rawBitFlag,
           compressionMethod,
           uncompressedSize,
           compressedSize,
@@ -56651,155 +58579,260 @@ function gltText(key) {
           zip64UncompressedSize,
           extraFieldLength
         });
-        const { signature } = entry;
-        if (signature !== UNDEFINED_VALUE) {
-          setUint32(headerView, HEADER_OFFSET_SIGNATURE, signature);
+        const { crc32 } = entry;
+        if (crc32 !== UNDEFINED_VALUE) {
+          setUint32(headerView, HEADER_OFFSET_SIGNATURE, crc32);
         }
-        Object.assign(entry, {
+        const { offset, diskNumberStart } = entryPositions.get(entry);
+        fileEntries.set(entry.filename, Object.assign({}, entry, {
+          zip64Enabled: true,
           zip64UncompressedSize,
           zip64CompressedSize,
-          zip64Offset: zip64 && this.offset - diskOffset >= MAX_32_BITS,
-          zip64DiskNumberStart: zip64 && diskNumber >= MAX_16_BITS,
-          rawExtraFieldZip64,
-          rawExtraFieldAES,
-          rawExtraFieldExtendedTimestamp,
-          rawExtraFieldNTFS,
-          rawExtraFieldUnix,
+          offset,
+          diskNumberStart,
+          zip64DiskNumberStart: false,
+          rawExtraFieldZip64: EMPTY_UINT8_ARRAY,
+          rawExtraFieldAES: EMPTY_UINT8_ARRAY,
+          rawExtraFieldExtendedTimestamp: EMPTY_UINT8_ARRAY,
+          rawExtraFieldNTFS: EMPTY_UINT8_ARRAY,
+          rawExtraFieldUnix: EMPTY_UINT8_ARRAY,
+          rawCentralExtraFieldUnix: EMPTY_UINT8_ARRAY,
           rawExtraField,
-          extendedTimestamp: rawExtraFieldExtendedTimestamp.length > 0 || rawExtraFieldNTFS.length > 0,
-          extraFieldExtendedTimestampFlag: 1 + (lastAccessDate ? 2 : 0) + (creationDate ? 4 : 0),
+          rawCentralExtraField: EMPTY_UINT8_ARRAY,
           headerArray,
           headerView
-        });
-        return [entry.filename, entry];
-      }));
+        }));
+      });
+    } catch (error) {
+      appendedFilenames.forEach((filename) => filenames.delete(filename));
+      throw error;
+    } finally {
+      resolveAppendZip();
+      pendingAddFileCalls.delete(promiseAppendZip);
+      if (releaseLockWriter) {
+        releaseLockWriter();
+      }
     }
-    async add(name = "", reader, options = {}) {
-      const zipWriter = this;
-      options = Object.assign({}, options);
-      const {
-        pendingAddFileCalls,
-        config: config2
-      } = zipWriter;
-      if (workers < config2.maxWorkers) {
-        workers++;
+  }
+  function getExistingEntry(fileEntries, filename) {
+    const fileEntry = fileEntries.get(filename);
+    return fileEntry ? new Entry(fileEntry) : UNDEFINED_VALUE;
+  }
+  async function prependZipEntries(zipWriter, reader) {
+    if (zipWriter.filenames.size) {
+      throw new Error(ERR_ZIP_NOT_EMPTY);
+    }
+    await appendZipEntries(zipWriter, reader);
+  }
+  async function addFileEntry(zipWriter, name, reader, options) {
+    options = Object.assign({}, options);
+    const entry = options[OPTION_ENTRY];
+    if (entry !== UNDEFINED_VALUE) {
+      const { entryOptions, passThroughOptions } = getSourceEntryOptions(
+        entry,
+        checkPassThroughOption(getOptionValue2(zipWriter, options, OPTION_PASS_THROUGH)),
+        getOptionValue2(zipWriter, options, PROPERTY_NAME_LAST_MODIFICATION_DATE)
+      );
+      delete options[OPTION_ENTRY];
+      options = Object.assign(entryOptions, passThroughOptions, options);
+    }
+    if (getOptionValue2(zipWriter, options, PROPERTY_NAME_DIRECTORY) && !name.endsWith(DIRECTORY_SIGNATURE)) {
+      name += DIRECTORY_SIGNATURE;
+    }
+    if (zipWriter.filenames.has(name)) {
+      throw new Error(ERR_DUPLICATED_NAME);
+    }
+    zipWriter.filenames.add(name);
+    if (workers < getConfiguration().maxWorkers) {
+      workers++;
+    } else {
+      await new Promise((resolve) => pendingEntries.push(resolve));
+    }
+    try {
+      return await addFile(zipWriter, name, reader, options);
+    } catch (error) {
+      zipWriter.filenames.delete(name);
+      throw error;
+    } finally {
+      const pendingEntry = pendingEntries.shift();
+      if (pendingEntry) {
+        pendingEntry();
       } else {
-        await new Promise((resolve) => pendingEntries.push(resolve));
-      }
-      let promiseAddFile;
-      let nameAdded;
-      try {
-        name = name.trim();
-        if (getOptionValue2(zipWriter, options, PROPERTY_NAME_DIRECTORY) && !name.endsWith(DIRECTORY_SIGNATURE)) {
-          name += DIRECTORY_SIGNATURE;
-        }
-        if (zipWriter.filenames.has(name)) {
-          throw new Error(ERR_DUPLICATED_NAME);
-        }
-        zipWriter.filenames.add(name);
-        nameAdded = true;
-        promiseAddFile = addFile(zipWriter, name, reader, options);
-        pendingAddFileCalls.add(promiseAddFile);
-        return await promiseAddFile;
-      } catch (error) {
-        if (nameAdded) {
-          zipWriter.filenames.delete(name);
-        }
-        throw error;
-      } finally {
-        pendingAddFileCalls.delete(promiseAddFile);
-        const pendingEntry = pendingEntries.shift();
-        if (pendingEntry) {
-          pendingEntry();
-        } else {
-          workers--;
-        }
+        workers--;
       }
     }
-    remove(entry) {
-      const { filenames, files } = this;
-      if (typeof entry == "string") {
-        entry = files.get(entry);
-      }
-      if (entry && entry.filename !== UNDEFINED_VALUE) {
-        const { filename } = entry;
-        if (filenames.has(filename) && files.has(filename)) {
-          filenames.delete(filename);
-          files.delete(filename);
-          return true;
-        }
-      }
-      return false;
-    }
-    async close(comment = new Uint8Array(), options = {}) {
-      const zipWriter = this;
-      const { pendingAddFileCalls, writer } = this;
-      const { writable } = writer;
-      if (getLength(comment) > MAX_16_BITS) {
-        throw new Error(ERR_INVALID_COMMENT);
-      }
-      while (pendingAddFileCalls.size) {
-        await Promise.allSettled(Array.from(pendingAddFileCalls));
-      }
-      await closeFile(zipWriter, comment, options);
-      const preventClose = getOptionValue2(zipWriter, options, OPTION_PREVENT_CLOSE);
-      if (!preventClose) {
-        await writable.getWriter().close();
-      }
-      return writer.getData ? writer.getData() : writable;
-    }
-  };
+  }
   async function addFile(zipWriter, name, reader, options) {
     const attributesInfo = resolveAttributes(zipWriter, name, options);
     ({ name } = attributesInfo);
     const metadataInfo = resolveMetadata(zipWriter, name, options);
     const { comment } = metadataInfo;
     const extraField = options[PROPERTY_NAME_EXTRA_FIELD];
-    zipWriter.files.set(name, UNDEFINED_VALUE);
+    zipWriter.fileEntries.set(name, UNDEFINED_VALUE);
+    const previousFileEntry = zipWriter.lastFileEntry;
+    const pendingFileEntry = {};
+    let releaseLockFileEntry;
+    if (metadataInfo.resolvedOptions.keepOrder) {
+      pendingFileEntry.lockFileEntry = new Promise((resolve) => releaseLockFileEntry = resolve);
+    }
+    zipWriter.lastFileEntry = pendingFileEntry;
     let fileEntry;
     try {
+      const { resolvedOptions } = metadataInfo;
+      if (resolvedOptions.level != 0 && resolvedOptions.compressionMethod === UNDEFINED_VALUE && !resolvedOptions.passThroughCompression && !await supportsDeflate(getConfiguration())) {
+        resolvedOptions.level = 0;
+        addWarning(zipWriter.warnings, WARNING_COMPRESSION_UNAVAILABLE, name);
+      }
       const sizesInfo = await resolveSizes(zipWriter, reader, metadataInfo, options);
       ({ reader } = sizesInfo);
-      const { diskOffset, diskNumber } = zipWriter.writer;
+      const diskOffset = getDiskOffset2(zipWriter.writer);
+      const diskNumber = getDiskNumber(zipWriter.writer);
+      let crc32 = options.crc32 === UNDEFINED_VALUE ? options[PROPERTY_NAME_SIGNATURE] : options.crc32;
+      const storesAE2 = sizesInfo.resolvedOptions.encrypted && !resolvedOptions.zipCrypto;
+      if (resolvedOptions.passThroughCompression && !resolvedOptions.passThroughEncryption && storesAE2) {
+        crc32 = UNDEFINED_VALUE;
+      }
+      if (resolvedOptions.passThroughCompression && reader && !storesAE2 && crc32 === UNDEFINED_VALUE) {
+        throw new Error(ERR_UNDEFINED_CRC32);
+      }
       options = Object.assign({}, options, attributesInfo.resolvedOptions, metadataInfo.resolvedOptions, sizesInfo.resolvedOptions, {
-        internalFileAttribute: metadataInfo.resolvedOptions.internalFileAttributes,
-        externalFileAttribute: attributesInfo.resolvedOptions.externalFileAttributes,
         signature: options[PROPERTY_NAME_SIGNATURE],
+        crc32,
         offset: zipWriter.offset - diskOffset,
-        diskNumberStart: diskNumber
+        diskNumberStart: diskNumber,
+        [OPTION_USDZ]: zipWriter.options[OPTION_USDZ]
       });
       const headerInfo = getHeaderInfo(options);
+      if (headerInfo.lastModDateClamped) {
+        addWarning(zipWriter.warnings, WARNING_CLAMPED_LAST_MODIFICATION_DATE, name);
+      }
       const dataDescriptorInfo = getDataDescriptorInfo(options);
       const metadataSize = getLength(headerInfo.localHeaderArray, dataDescriptorInfo.dataDescriptorArray);
-      fileEntry = await getFileEntry(zipWriter, name, reader, { headerInfo, dataDescriptorInfo, metadataSize }, options);
+      fileEntry = await getFileEntry(zipWriter, name, reader, {
+        headerInfo,
+        dataDescriptorInfo,
+        metadataSize,
+        fileEntry: pendingFileEntry,
+        previousFileEntry,
+        releaseLockFileEntry
+      }, options);
     } catch (error) {
-      zipWriter.files.delete(name);
+      zipWriter.fileEntries.delete(name);
       throw error;
+    } finally {
+      if (releaseLockFileEntry) {
+        releaseLockFileEntry(previousFileEntry && previousFileEntry.lockFileEntry);
+      }
     }
-    Object.assign(fileEntry, { name, comment, extraField });
+    Object.assign(fileEntry, {
+      name,
+      comment,
+      extraField
+    });
     return new Entry(fileEntry);
   }
+  function getSourceEntryOptions(entry, passThrough, lastModDateOverride) {
+    if (entry === null || typeof entry != OBJECT_TYPE || Array.isArray(entry)) {
+      throw new Error(ERR_INVALID_ENTRY);
+    }
+    const {
+      externalFileAttributes,
+      versionMadeBy,
+      comment,
+      lastModDate,
+      rawLastModDate,
+      creationDate,
+      lastAccessDate,
+      uncompressedSize,
+      encrypted,
+      zipCrypto,
+      crc32,
+      compressionMethod,
+      extraFieldAES,
+      extraFieldUnix,
+      internalFileAttributes,
+      extraField,
+      bitFlag,
+      directory,
+      uid,
+      gid
+    } = entry;
+    const entryOptions = {
+      externalFileAttributes,
+      versionMadeBy,
+      comment,
+      lastModDate,
+      creationDate,
+      lastAccessDate,
+      internalFileAttributes,
+      directory
+    };
+    if (bitFlag && bitFlag.languageEncodingFlag) {
+      entryOptions[OPTION_USE_UNICODE_FILE_NAMES] = true;
+    }
+    const userExtraField = getUserExtraField(extraField);
+    if (userExtraField) {
+      entryOptions[PROPERTY_NAME_EXTRA_FIELD] = userExtraField;
+    }
+    if (uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE) {
+      Object.assign(entryOptions, {
+        uid,
+        gid,
+        unixExtraFieldType: extraFieldUnix ? UNIX_EXTRA_FIELD_TYPE : INFOZIP_EXTRA_FIELD_TYPE
+      });
+    }
+    const passThroughOptions = {};
+    if (passThrough && !directory) {
+      Object.assign(passThroughOptions, {
+        uncompressedSize,
+        crc32,
+        compressionMethod
+      });
+      if (passThrough !== PASS_THROUGH_COMPRESSED) {
+        if (encrypted && entry.rawBitFlag & BITFLAG_STRONG_ENCRYPTION) {
+          throw new Error(ERR_UNSUPPORTED_ENCRYPTION);
+        }
+        Object.assign(passThroughOptions, {
+          encrypted,
+          zipCrypto,
+          encryptionStrength: extraFieldAES ? extraFieldAES.strength : UNDEFINED_VALUE
+        });
+      }
+      if (bitFlag) {
+        passThroughOptions.dataDescriptor = bitFlag.dataDescriptor;
+        passThroughOptions[OPTION_LEVEL] = LEVEL_BY_BITFLAG_LEVEL[bitFlag.level];
+      }
+      if (lastModDateOverride === UNDEFINED_VALUE) {
+        passThroughOptions.rawLastModDate = rawLastModDate;
+      } else if (passThrough !== PASS_THROUGH_COMPRESSED && zipCrypto && (!bitFlag || bitFlag.dataDescriptor) && lastModDateOverride instanceof Date && getDosTimeHighByte(lastModDateOverride) != (rawLastModDate >>> 8 & MAX_8_BITS)) {
+        throw new Error(ERR_ZIP_CRYPTO_LAST_MOD_DATE);
+      }
+    }
+    return { entryOptions, passThroughOptions };
+  }
+  function getDosTimeHighByte(lastModDate) {
+    let dosLastModDate = new Date(Math.ceil(Math.floor(lastModDate.getTime() / 1e3) / 2) * 2e3);
+    if (dosLastModDate < MIN_DATE) {
+      dosLastModDate = MIN_DATE;
+    } else if (dosLastModDate > MAX_DATE) {
+      dosLastModDate = MAX_DATE;
+    }
+    return (dosLastModDate.getHours() << 3 | dosLastModDate.getMinutes() >> 3) & MAX_8_BITS;
+  }
   function resolveAttributes(zipWriter, name, options) {
-    name = name.trim();
     let msDosCompatible = getOptionValue2(zipWriter, options, PROPERTY_NAME_MS_DOS_COMPATIBLE);
-    let versionMadeBy = getOptionValue2(zipWriter, options, PROPERTY_NAME_VERSION_MADE_BY, msDosCompatible ? 20 : 768);
+    let versionMadeBy = getOptionValue2(zipWriter, options, PROPERTY_NAME_VERSION_MADE_BY, msDosCompatible ? VERSION_MADE_BY_MSDOS : VERSION_MADE_BY_UNIX);
     const executable = getOptionValue2(zipWriter, options, PROPERTY_NAME_EXECUTABLE);
-    const uid = getOptionValue2(zipWriter, options, PROPERTY_NAME_UID);
-    const gid = getOptionValue2(zipWriter, options, PROPERTY_NAME_GID);
-    let unixMode = getOptionValue2(zipWriter, options, PROPERTY_NAME_UNIX_MODE);
+    const uid = getNumberOptionValue(zipWriter, options, PROPERTY_NAME_UID);
+    const gid = getNumberOptionValue(zipWriter, options, PROPERTY_NAME_GID);
+    let unixMode = getNumberOptionValue(zipWriter, options, PROPERTY_NAME_UNIX_MODE);
     let unixExtraFieldType = getOptionValue2(zipWriter, options, OPTION_UNIX_EXTRA_FIELD_TYPE);
     let setuid = getOptionValue2(zipWriter, options, PROPERTY_NAME_SETUID);
     let setgid = getOptionValue2(zipWriter, options, PROPERTY_NAME_SETGID);
     let sticky = getOptionValue2(zipWriter, options, PROPERTY_NAME_STICKY);
-    if (uid !== UNDEFINED_VALUE && (uid < 0 || uid > MAX_32_BITS)) {
-      throw new Error(ERR_INVALID_UID);
-    }
-    if (gid !== UNDEFINED_VALUE && (gid < 0 || gid > MAX_32_BITS)) {
-      throw new Error(ERR_INVALID_GID);
-    }
-    if (unixMode !== UNDEFINED_VALUE && (unixMode < 0 || unixMode > MAX_16_BITS)) {
-      throw new Error(ERR_INVALID_UNIX_MODE);
-    }
+    checkIntegerOption(uid, MAX_32_BITS, ERR_INVALID_UID);
+    checkIntegerOption(gid, MAX_32_BITS, ERR_INVALID_GID);
+    checkIntegerOption(unixMode, MAX_16_BITS, ERR_INVALID_UNIX_MODE);
     if (unixExtraFieldType !== UNDEFINED_VALUE && unixExtraFieldType !== INFOZIP_EXTRA_FIELD_TYPE && unixExtraFieldType !== UNIX_EXTRA_FIELD_TYPE) {
       throw new Error(ERR_INVALID_UNIX_EXTRA_FIELD_TYPE);
     }
@@ -56809,27 +58842,29 @@ function gltText(key) {
     if (unixExtraFieldType === UNDEFINED_VALUE && (uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE)) {
       unixExtraFieldType = INFOZIP_EXTRA_FIELD_TYPE;
     }
-    let msdosAttributesRaw = getOptionValue2(zipWriter, options, PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW);
+    let msdosAttributesRaw = getNumberOptionValue(zipWriter, options, PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW);
     let msdosAttributes = getOptionValue2(zipWriter, options, PROPERTY_NAME_MSDOS_ATTRIBUTES);
-    const hasUnixMetadata = uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE || unixMode !== UNDEFINED_VALUE || unixExtraFieldType;
+    const hasUnixMetadata = uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE || unixMode !== UNDEFINED_VALUE || unixExtraFieldType || executable;
     const hasMsDosProvided = msdosAttributesRaw !== UNDEFINED_VALUE || msdosAttributes !== UNDEFINED_VALUE;
     if (hasUnixMetadata) {
       msDosCompatible = false;
-      versionMadeBy = versionMadeBy & MAX_16_BITS | 3 << 8;
+      versionMadeBy = versionMadeBy & MAX_8_BITS | VERSION_MADE_BY_UNIX;
     } else if (hasMsDosProvided) {
       msDosCompatible = true;
       versionMadeBy = versionMadeBy & MAX_8_BITS;
     }
-    if (msdosAttributesRaw !== UNDEFINED_VALUE && (msdosAttributesRaw < 0 || msdosAttributesRaw > MAX_8_BITS)) {
-      throw new Error(ERR_INVALID_MSDOS_ATTRIBUTES);
-    }
-    if (msdosAttributes && typeof msdosAttributes !== OBJECT_TYPE) {
+    checkIntegerOption(msdosAttributesRaw, MAX_8_BITS, ERR_INVALID_MSDOS_ATTRIBUTES);
+    if (msdosAttributes && (typeof msdosAttributes !== OBJECT_TYPE || Array.isArray(msdosAttributes))) {
       throw new Error(ERR_INVALID_MSDOS_DATA);
     }
     if (versionMadeBy > MAX_16_BITS) {
       throw new Error(ERR_INVALID_VERSION);
     }
-    let externalFileAttributes = getOptionValue2(zipWriter, options, PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES, 0);
+    let externalFileAttributes = getOptionValue2(zipWriter, options, PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES);
+    const externalFileAttributesProvided = externalFileAttributes !== UNDEFINED_VALUE;
+    if (!externalFileAttributesProvided) {
+      externalFileAttributes = 0;
+    }
     if (!options[PROPERTY_NAME_DIRECTORY] && name.endsWith(DIRECTORY_SIGNATURE)) {
       options[PROPERTY_NAME_DIRECTORY] = true;
     }
@@ -56838,23 +58873,23 @@ function gltText(key) {
       if (!name.endsWith(DIRECTORY_SIGNATURE)) {
         name += DIRECTORY_SIGNATURE;
       }
-      if (externalFileAttributes === 0) {
+      if (!externalFileAttributesProvided) {
         externalFileAttributes = FILE_ATTR_MSDOS_DIR_MASK;
         if (!msDosCompatible) {
           externalFileAttributes |= (FILE_ATTR_UNIX_TYPE_DIR | FILE_ATTR_UNIX_EXECUTABLE_MASK | FILE_ATTR_UNIX_DEFAULT_MASK) << 16;
         }
       }
-    } else if (!msDosCompatible && externalFileAttributes === 0) {
+    } else if (!msDosCompatible && !externalFileAttributesProvided) {
       if (executable) {
         externalFileAttributes = (FILE_ATTR_UNIX_EXECUTABLE_MASK | FILE_ATTR_UNIX_DEFAULT_MASK) << 16;
       } else {
         externalFileAttributes = FILE_ATTR_UNIX_DEFAULT_MASK << 16;
       }
     }
-    let unixExternalUpper;
     if (!msDosCompatible) {
-      unixExternalUpper = externalFileAttributes >> 16 & MAX_16_BITS;
-      unixMode = unixMode === UNDEFINED_VALUE ? unixExternalUpper : unixMode & MAX_16_BITS;
+      const unixModeProvided = unixMode !== UNDEFINED_VALUE || Boolean(setuid || setgid || sticky);
+      const defaultUnixMode = externalFileAttributes >> 16 & MAX_16_BITS;
+      unixMode = unixMode === UNDEFINED_VALUE ? defaultUnixMode : unixMode & MAX_16_BITS;
       if (setuid) {
         unixMode |= FILE_ATTR_UNIX_SETUID_MASK;
       } else {
@@ -56870,26 +58905,33 @@ function gltText(key) {
       } else {
         sticky = Boolean(unixMode & FILE_ATTR_UNIX_STICKY_MASK);
       }
-      if (directory) {
-        unixMode |= FILE_ATTR_UNIX_TYPE_DIR;
+      if (!externalFileAttributesProvided || unixModeProvided) {
+        if (directory) {
+          unixMode = unixMode & ~FILE_ATTR_UNIX_TYPE_MASK | FILE_ATTR_UNIX_TYPE_DIR;
+        } else if (!(unixMode & FILE_ATTR_UNIX_TYPE_MASK)) {
+          unixMode |= FILE_ATTR_UNIX_TYPE_FILE;
+        }
+        externalFileAttributes = (unixMode & MAX_16_BITS) << 16 | externalFileAttributes & MAX_16_BITS;
       }
-      externalFileAttributes = (unixMode & MAX_16_BITS) << 16 | externalFileAttributes & MAX_8_BITS;
     }
     ({ msdosAttributesRaw, msdosAttributes } = normalizeMsdosAttributes(msdosAttributesRaw, msdosAttributes));
     if (hasMsDosProvided) {
       externalFileAttributes = externalFileAttributes & MAX_32_BITS | msdosAttributesRaw & MAX_8_BITS;
     }
+    const unixExternalUpper = externalFileAttributes >> 16 & MAX_16_BITS;
+    const symlink = unixMode !== UNDEFINED_VALUE && (unixMode & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_SYMLINK;
     return {
       name,
       resolvedOptions: {
         versionMadeBy,
-        msDosCompatible,
+        msDosCompatible: Boolean(msDosCompatible),
         externalFileAttributes,
         unixExternalUpper,
         uid,
         gid,
         unixMode,
         unixExtraFieldType,
+        symlink,
         setuid,
         setgid,
         sticky,
@@ -56899,8 +58941,8 @@ function gltText(key) {
     };
   }
   function resolveMetadata(zipWriter, name, options) {
-    const encode = getOptionValue2(zipWriter, options, OPTION_ENCODE_TEXT, encodeText);
-    let rawFilename = encode(name);
+    const encode = getFunctionOptionValue2(zipWriter, options, OPTION_ENCODE_TEXT) || encodeText;
+    let rawFilename = encode(name, TEXT_TYPE_FILENAME);
     if (rawFilename === UNDEFINED_VALUE) {
       rawFilename = encodeText(name);
     }
@@ -56908,82 +58950,86 @@ function gltText(key) {
       throw new Error(ERR_INVALID_ENTRY_NAME);
     }
     const comment = options[PROPERTY_NAME_COMMENT] || "";
-    let rawComment = encode(comment);
+    if (typeof comment != STRING_TYPE) {
+      throw new Error(ERR_INVALID_ENTRY_COMMENT_TYPE);
+    }
+    let rawComment = encode(comment, TEXT_TYPE_COMMENT);
     if (rawComment === UNDEFINED_VALUE) {
       rawComment = encodeText(comment);
     }
     if (getLength(rawComment) > MAX_16_BITS) {
       throw new Error(ERR_INVALID_ENTRY_COMMENT);
     }
-    const version = getOptionValue2(zipWriter, options, PROPERTY_NAME_VERSION, VERSION_DEFLATE);
-    if (version > MAX_16_BITS) {
+    const version = getOptionValue2(zipWriter, options, PROPERTY_NAME_VERSION);
+    if (version !== UNDEFINED_VALUE && version > MAX_16_BITS) {
       throw new Error(ERR_INVALID_VERSION);
     }
-    const lastModDate = getOptionValue2(zipWriter, options, PROPERTY_NAME_LAST_MODIFICATION_DATE, /* @__PURE__ */ new Date());
-    const lastAccessDate = getOptionValue2(zipWriter, options, PROPERTY_NAME_LAST_ACCESS_DATE);
-    const creationDate = getOptionValue2(zipWriter, options, PROPERTY_NAME_CREATION_DATE);
+    const lastModDate = getDateOptionValue(zipWriter, options, PROPERTY_NAME_LAST_MODIFICATION_DATE, /* @__PURE__ */ new Date());
+    const rawLastModDate = getOptionValue2(zipWriter, options, PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE);
+    const lastAccessDate = getDateOptionValue(zipWriter, options, PROPERTY_NAME_LAST_ACCESS_DATE);
+    const creationDate = getDateOptionValue(zipWriter, options, PROPERTY_NAME_CREATION_DATE);
     const internalFileAttributes = getOptionValue2(zipWriter, options, PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES, 0);
-    const passThrough = getOptionValue2(zipWriter, options, OPTION_PASS_THROUGH);
-    let password, rawPassword;
-    if (!passThrough) {
-      password = getOptionValue2(zipWriter, options, OPTION_PASSWORD);
-      rawPassword = getOptionValue2(zipWriter, options, OPTION_RAW_PASSWORD);
-    }
-    const encryptionStrength = getOptionValue2(zipWriter, options, OPTION_ENCRYPTION_STRENGTH, 3);
+    const passThrough = checkPassThroughOption(getOptionValue2(zipWriter, options, OPTION_PASS_THROUGH));
+    const passThroughCompression = Boolean(passThrough);
+    const passThroughEncryption = passThrough === true;
+    let password = getOptionValue2(zipWriter, options, OPTION_PASSWORD);
+    let rawPassword = getOptionValue2(zipWriter, options, OPTION_RAW_PASSWORD);
+    checkPasswordOption(password, rawPassword);
+    password = password && password.length ? password : UNDEFINED_VALUE;
+    rawPassword = rawPassword && rawPassword.length ? rawPassword : UNDEFINED_VALUE;
+    const encryptionStrength = getNumberOptionValue(zipWriter, options, OPTION_ENCRYPTION_STRENGTH, 3);
     const zipCrypto = getOptionValue2(zipWriter, options, PROPERTY_NAME_ZIPCRYPTO);
     const extendedTimestamp = getOptionValue2(zipWriter, options, OPTION_EXTENDED_TIMESTAMP, true);
+    const ntfsTimestamp = getOptionValue2(zipWriter, options, OPTION_NTFS_TIMESTAMP);
     const keepOrder = getOptionValue2(zipWriter, options, OPTION_KEEP_ORDER, true);
     const useWebWorkers = getOptionValue2(zipWriter, options, OPTION_USE_WEB_WORKERS);
-    const transferStreams = getOptionValue2(zipWriter, options, OPTION_TRANSFER_STREAMS, true);
     const bufferedWrite = getOptionValue2(zipWriter, options, OPTION_BUFFERED_WRITE);
-    const createTempStream = getOptionValue2(zipWriter, options, OPTION_CREATE_TEMP_STREAM);
+    const createTempStream = getFunctionOptionValue2(zipWriter, options, OPTION_CREATE_TEMP_STREAM);
     const dataDescriptorSignature = getOptionValue2(zipWriter, options, OPTION_DATA_DESCRIPTOR_SIGNATURE, true);
-    const signal = getOptionValue2(zipWriter, options, OPTION_SIGNAL);
-    const useUnicodeFileNames = getOptionValue2(zipWriter, options, OPTION_USE_UNICODE_FILE_NAMES, true);
+    const signal = checkSignalOption(getOptionValue2(zipWriter, options, OPTION_SIGNAL));
+    throwIfAborted(signal);
+    const useUnicodeFileNames = getOptionValue2(
+      zipWriter,
+      options,
+      OPTION_USE_UNICODE_FILE_NAMES,
+      !isPrintableASCIIText(rawFilename) || !isPrintableASCIIText(rawComment)
+    );
     const compressionMethod = getOptionValue2(zipWriter, options, PROPERTY_NAME_COMPRESSION_METHOD);
-    if (!passThrough && compressionMethod !== UNDEFINED_VALUE && compressionMethod !== COMPRESSION_METHOD_STORE && compressionMethod !== COMPRESSION_METHOD_DEFLATE) {
-      throw new Error(ERR_UNSUPPORTED_COMPRESSION2);
+    const registeredCodec = passThroughCompression || compressionMethod === UNDEFINED_VALUE ? UNDEFINED_VALUE : getRegisteredCodec(compressionMethod);
+    if (!passThroughCompression && compressionMethod !== UNDEFINED_VALUE && compressionMethod !== COMPRESSION_METHOD_STORE && compressionMethod !== COMPRESSION_METHOD_DEFLATE && !registeredCodec) {
+      throw new Error(ERR_UNSUPPORTED_COMPRESSION);
     }
-    let level = getOptionValue2(zipWriter, options, OPTION_LEVEL);
+    let level = getNumberOptionValue(zipWriter, options, OPTION_LEVEL);
+    checkIntegerOption(level, MAX_LEVEL, ERR_INVALID_LEVEL);
+    if (zipWriter.options[OPTION_USDZ]) {
+      if (password !== UNDEFINED_VALUE || rawPassword !== UNDEFINED_VALUE) {
+        throw new Error(ERR_UNSUPPORTED_ENCRYPTION_USDZ);
+      }
+      if (level === UNDEFINED_VALUE && compressionMethod === UNDEFINED_VALUE) {
+        level = 0;
+      }
+    }
+    if (passThroughCompression) {
+      level = toNumber(options[OPTION_LEVEL]);
+    }
     let useCompressionStream = getOptionValue2(zipWriter, options, OPTION_USE_COMPRESSION_STREAM);
     let dataDescriptor = getOptionValue2(zipWriter, options, OPTION_DATA_DESCRIPTOR);
     if (bufferedWrite && dataDescriptor === UNDEFINED_VALUE) {
       dataDescriptor = false;
     }
-    if (dataDescriptor === UNDEFINED_VALUE || zipCrypto) {
+    if (dataDescriptor === UNDEFINED_VALUE || zipCrypto && !passThroughEncryption) {
       dataDescriptor = true;
     }
     if (level !== UNDEFINED_VALUE && level != 6) {
       useCompressionStream = false;
     }
-    if (!useCompressionStream && (zipWriter.config.CompressionStream === UNDEFINED_VALUE && zipWriter.config.CompressionStreamZlib === UNDEFINED_VALUE)) {
-      level = 0;
-    }
     const zip64 = getOptionValue2(zipWriter, options, PROPERTY_NAME_ZIP64);
-    if (!zipCrypto && (password !== UNDEFINED_VALUE || rawPassword !== UNDEFINED_VALUE) && !(encryptionStrength >= 1 && encryptionStrength <= 3)) {
+    if (!zipCrypto && (password !== UNDEFINED_VALUE || rawPassword !== UNDEFINED_VALUE) && !(Number.isInteger(encryptionStrength) && encryptionStrength >= 1 && encryptionStrength <= 3)) {
       throw new Error(ERR_INVALID_ENCRYPTION_STRENGTH);
     }
-    let rawExtraField = new Uint8Array();
-    const extraField = options[PROPERTY_NAME_EXTRA_FIELD];
-    if (extraField) {
-      let extraFieldSize = 0;
-      let offset = 0;
-      extraField.forEach((data) => extraFieldSize += 4 + getLength(data));
-      rawExtraField = new Uint8Array(extraFieldSize);
-      const rawExtraFieldView = getDataView2(rawExtraField);
-      extraField.forEach((data, type) => {
-        if (type > MAX_16_BITS) {
-          throw new Error(ERR_INVALID_EXTRAFIELD_TYPE);
-        }
-        if (getLength(data) > MAX_16_BITS) {
-          throw new Error(ERR_INVALID_EXTRAFIELD_DATA);
-        }
-        setUint16(rawExtraFieldView, offset, type);
-        setUint16(rawExtraFieldView, offset + 2, getLength(data));
-        arraySet(rawExtraField, data, offset + 4);
-        offset += 4 + getLength(data);
-      });
-    }
+    const rawExtraField = serializeExtraField(options[PROPERTY_NAME_EXTRA_FIELD]);
+    const rawLocalExtraField = serializeExtraField(options[OPTION_LOCAL_EXTRA_FIELD]);
+    const rawCentralExtraField = serializeExtraField(options[OPTION_CENTRAL_EXTRA_FIELD]);
     return {
       comment,
       resolvedOptions: {
@@ -56991,74 +59037,135 @@ function gltText(key) {
         rawComment,
         version,
         lastModDate,
+        rawLastModDate,
         lastAccessDate,
         creationDate,
         internalFileAttributes,
-        passThrough,
+        passThroughCompression,
+        passThroughEncryption,
         password,
         rawPassword,
         encryptionStrength,
         zipCrypto,
         extendedTimestamp,
+        ntfsTimestamp,
         keepOrder,
         useWebWorkers,
-        transferStreams,
         bufferedWrite,
         createTempStream,
         dataDescriptorSignature,
         signal,
         useUnicodeFileNames,
         compressionMethod,
+        format: registeredCodec ? registeredCodec.format : UNDEFINED_VALUE,
+        codecURI: registeredCodec ? registeredCodec.codecURI : UNDEFINED_VALUE,
+        codecVersionNeeded: registeredCodec ? registeredCodec.versionNeeded : UNDEFINED_VALUE,
         level,
         useCompressionStream,
         dataDescriptor,
         zip64,
-        rawExtraField
+        rawExtraField,
+        rawLocalExtraField,
+        rawCentralExtraField
       }
     };
   }
+  function serializeExtraField(extraField) {
+    if (!extraField) {
+      return EMPTY_UINT8_ARRAY;
+    }
+    if (!(extraField instanceof Map)) {
+      throw new Error(ERR_INVALID_EXTRAFIELD);
+    }
+    let extraFieldSize = 0;
+    let offset = 0;
+    extraField.forEach((data, type) => {
+      checkInteger(type, MAX_16_BITS, ERR_INVALID_EXTRAFIELD_TYPE);
+      if (!(data instanceof Uint8Array)) {
+        throw new Error(ERR_INVALID_EXTRAFIELD_DATA_TYPE);
+      }
+      if (getLength(data) > MAX_16_BITS) {
+        throw new Error(ERR_INVALID_EXTRAFIELD_DATA);
+      }
+      extraFieldSize += 4 + getLength(data);
+    });
+    const rawExtraField = new Uint8Array(extraFieldSize);
+    const rawExtraFieldView = getDataView(rawExtraField);
+    extraField.forEach((data, type) => {
+      setUint16(rawExtraFieldView, offset, type);
+      setUint16(rawExtraFieldView, offset + 2, getLength(data));
+      arraySet(rawExtraField, data, offset + 4);
+      offset += 4 + getLength(data);
+    });
+    return rawExtraField;
+  }
   async function resolveSizes(zipWriter, reader, { resolvedOptions: metadata }, options) {
-    const { passThrough, zipCrypto, password, rawPassword, encryptionStrength } = metadata;
+    if (metadata.passThroughCompression && !reader && !getOptionValue2(zipWriter, options, PROPERTY_NAME_DIRECTORY)) {
+      throw new Error(ERR_UNDEFINED_READER);
+    }
+    let contentSize;
+    if (reader) {
+      reader = new GenericReader(reader);
+      await initStream(reader);
+      if (!reader.readUint8Array && !reader.readable) {
+        throw new Error(ERR_INVALID_READER);
+      }
+      ({ size: contentSize } = reader);
+    }
+    return Object.assign({ reader }, resolveEntrySizes(zipWriter, Boolean(reader), contentSize, metadata, options));
+  }
+  function resolveEntrySizes(zipWriter, hasContent, contentSize, metadata, options) {
+    const { passThroughCompression, passThroughEncryption, zipCrypto, password, rawPassword, encryptionStrength } = metadata;
     let { dataDescriptor, zip64, level, compressionMethod } = metadata;
     let maximumCompressedSize = 0;
     let uncompressedSize = 0;
-    if (passThrough) {
-      if (!reader) {
-        throw new Error(ERR_UNDEFINED_READER);
-      }
-      uncompressedSize = options[PROPERTY_NAME_UNCOMPRESSED_SIZE];
+    let unknownSize = false;
+    const uncompressedSizeOption = toNumber(options[PROPERTY_NAME_UNCOMPRESSED_SIZE]);
+    checkIntegerOption(uncompressedSizeOption, Number.MAX_SAFE_INTEGER, ERR_INVALID_UNCOMPRESSED_SIZE_OPTION);
+    if (passThroughCompression && hasContent) {
+      uncompressedSize = uncompressedSizeOption;
       if (uncompressedSize === UNDEFINED_VALUE) {
         throw new Error(ERR_UNDEFINED_UNCOMPRESSED_SIZE);
+      }
+      if (compressionMethod === UNDEFINED_VALUE) {
+        throw new Error(ERR_UNDEFINED_COMPRESSION_METHOD);
       }
     }
     const zip64Enabled = zip64 === true;
     const encrypted = getOptionValue2(zipWriter, options, PROPERTY_NAME_ENCRYPTED);
-    const encryptedEntry = Boolean(reader) && (Boolean(password && getLength(password) || rawPassword && getLength(rawPassword)) || passThrough && encrypted);
-    if (!reader) {
+    if (hasContent && passThroughEncryption && !encrypted && getLength(password, rawPassword)) {
+      throw new Error(ERR_UNSUPPORTED_ENCRYPTION_PASS_THROUGH);
+    }
+    const encryptedEntry = hasContent && (Boolean(password && getLength(password) || rawPassword && getLength(rawPassword)) || passThroughEncryption && encrypted);
+    if (!hasContent) {
       level = 0;
       compressionMethod = COMPRESSION_METHOD_STORE;
     }
-    const encryptionOverhead = encryptedEntry ? zipCrypto ? 12 : 16 + encryptionStrength * 4 : 0;
-    if (reader) {
-      reader = new GenericReader(reader);
-      await initStream(reader);
-      if (!passThrough) {
-        if (reader.size === UNDEFINED_VALUE) {
-          dataDescriptor = true;
+    const encryptionOverhead = getEncryptionOverhead(encryptedEntry, zipCrypto, encryptionStrength);
+    if (hasContent) {
+      if (!passThroughCompression) {
+        const expectedSize = contentSize === UNDEFINED_VALUE ? uncompressedSizeOption : contentSize;
+        if (expectedSize === UNDEFINED_VALUE) {
           if (zip64 || zip64 === UNDEFINED_VALUE) {
-            zip64 = true;
-            uncompressedSize = maximumCompressedSize = MAX_32_BITS + 1;
+            zip64 = unknownSize = true;
+            maximumCompressedSize = MAX_32_BITS + 1;
           }
         } else {
-          options.uncompressedSize = uncompressedSize = reader.size;
-          maximumCompressedSize = getMaximumCompressedSize(uncompressedSize) + encryptionOverhead;
+          options.uncompressedSize = uncompressedSize = expectedSize;
+          maximumCompressedSize = (isCompressed(compressionMethod, level) ? getMaximumCompressedSize(uncompressedSize) : uncompressedSize) + encryptionOverhead;
         }
       } else {
         options.uncompressedSize = uncompressedSize;
-        maximumCompressedSize = getMaximumCompressedSize(uncompressedSize) + encryptionOverhead;
+        maximumCompressedSize = contentSize === UNDEFINED_VALUE ? getMaximumCompressedSize(uncompressedSize) + encryptionOverhead : contentSize + (passThroughEncryption ? 0 : encryptionOverhead);
       }
     }
-    const zip64UncompressedSize = zip64Enabled || uncompressedSize >= MAX_32_BITS;
+    const emptyEntry = !encryptedEntry && (!hasContent || contentSize === 0 && !passThroughCompression) && !isCompressed(compressionMethod, level);
+    const crc32Provided = options.crc32 !== UNDEFINED_VALUE || options[PROPERTY_NAME_SIGNATURE] !== UNDEFINED_VALUE;
+    const completeHeader = passThroughCompression && hasContent && contentSize !== UNDEFINED_VALUE && !(encryptedEntry && zipCrypto) && (crc32Provided || encryptedEntry && !zipCrypto);
+    if ((emptyEntry || completeHeader) && getOptionValue2(zipWriter, options, OPTION_DATA_DESCRIPTOR) === UNDEFINED_VALUE) {
+      dataDescriptor = false;
+    }
+    const zip64UncompressedSize = zip64Enabled || unknownSize || uncompressedSize >= MAX_32_BITS;
     const zip64CompressedSize = zip64Enabled || maximumCompressedSize >= MAX_32_BITS;
     if (zip64UncompressedSize || zip64CompressedSize) {
       if (zip64 === false) {
@@ -57069,10 +59176,15 @@ function gltText(key) {
     }
     zip64 = zip64 || false;
     return {
-      reader,
+      maximumCompressedSize,
       resolvedOptions: {
         dataDescriptor,
+        emptyEntry,
+        completeHeader,
+        knownCompressedSize: completeHeader ? maximumCompressedSize : UNDEFINED_VALUE,
         zip64,
+        zip64Enabled,
+        unknownSize,
         zip64UncompressedSize,
         zip64CompressedSize,
         uncompressedSize,
@@ -57084,37 +59196,36 @@ function gltText(key) {
   }
   async function getFileEntry(zipWriter, name, reader, entryInfo, options) {
     const {
-      files,
+      fileEntries,
       writer
     } = zipWriter;
     const {
       keepOrder,
       dataDescriptor,
+      emptyEntry,
+      completeHeader,
       signal
     } = options;
     const {
-      headerInfo
+      headerInfo,
+      fileEntry: pendingFileEntry,
+      previousFileEntry,
+      releaseLockFileEntry
     } = entryInfo;
     const usdz = zipWriter.options[OPTION_USDZ];
-    const previousFileEntry = zipWriter.lastFileEntry;
-    let fileEntry = {};
+    let fileEntry = pendingFileEntry;
     let bufferedWrite;
+    let directWrite;
     let releaseLockWriter;
-    let releaseLockCurrentFileEntry;
     let writingBufferedEntryData;
     let writingEntryData;
     let writerSizeBeforeEntry;
     let flushedBufferedSize = 0;
     let fileWriter;
-    files.set(name, fileEntry);
-    zipWriter.lastFileEntry = fileEntry;
+    const lockPreviousFileEntry = keepOrder && previousFileEntry ? previousFileEntry.lockFileEntry : UNDEFINED_VALUE;
+    fileEntries.set(name, fileEntry);
     try {
-      let lockPreviousFileEntry;
-      if (keepOrder) {
-        lockPreviousFileEntry = previousFileEntry && previousFileEntry.lock;
-        requestLockCurrentFileEntry();
-      }
-      if (options.bufferedWrite || !keepOrder || zipWriter.writerLocked || zipWriter.bufferedWrites || !dataDescriptor) {
+      if (options.bufferedWrite || !keepOrder || zipWriter.writerLocked || zipWriter.bufferedWrites || zipWriter.directWrites || !dataDescriptor && !emptyEntry && !completeHeader) {
         bufferedWrite = true;
         zipWriter.bufferedWrites++;
         if (options.createTempStream) {
@@ -57125,28 +59236,25 @@ function gltText(key) {
         fileWriter.size = 0;
         await initStream(writer);
       } else {
+        directWrite = true;
+        zipWriter.directWrites++;
         fileWriter = writer;
+        await lockPreviousFileEntry;
         await requestLockWriter();
       }
       await initStream(fileWriter);
-      const { diskOffset } = writer;
-      if (zipWriter.addSplitZipSignature) {
-        delete zipWriter.addSplitZipSignature;
-        const signatureArray = new Uint8Array(4);
-        const signatureArrayView = getDataView2(signatureArray);
-        setUint32(signatureArrayView, 0, SPLIT_ZIP_FILE_SIGNATURE);
-        await writeData(writer, signatureArray);
-        zipWriter.offset += 4;
+      const diskOffset = getDiskOffset2(writer);
+      if (zipWriter.addSplitZipSignature && !bufferedWrite) {
+        await writeSplitZipSignature(zipWriter, writer);
       }
       if (usdz && !bufferedWrite) {
         appendExtraFieldUSDZ(entryInfo, zipWriter.offset - diskOffset);
       }
       const { localHeaderArray } = headerInfo;
       if (!bufferedWrite) {
-        await lockPreviousFileEntry;
         await skipDiskIfNeeded();
       }
-      const diskNumberStart = writer.diskNumber;
+      const diskNumberStart = getDiskNumber(writer);
       const entryOffset = getSegmentOffset(zipWriter, writer);
       fileEntry.diskNumberStart = diskNumberStart;
       if (!bufferedWrite) {
@@ -57154,23 +59262,26 @@ function gltText(key) {
         writerSizeBeforeEntry = writer.size;
         await writeData(fileWriter, localHeaderArray);
       }
-      fileEntry = await createFileEntry(reader, fileWriter, fileEntry, entryInfo, zipWriter.config, options);
+      fileEntry = await createFileEntry(reader, fileWriter, fileEntry, entryInfo, getConfiguration(), options);
       if (!bufferedWrite) {
         writingEntryData = false;
       }
-      files.set(name, fileEntry);
+      fileEntries.set(name, fileEntry);
       fileEntry.filename = name;
       if (bufferedWrite) {
         await Promise.all([fileWriter.writable.getWriter().close(), lockPreviousFileEntry]);
         await requestLockWriter();
+        if (zipWriter.addSplitZipSignature) {
+          await writeSplitZipSignature(zipWriter, writer);
+        }
         writingBufferedEntryData = true;
         writerSizeBeforeEntry = writer.size;
         await skipDiskIfNeeded();
-        fileEntry.diskNumberStart = writer.diskNumber;
+        fileEntry.diskNumberStart = getDiskNumber(writer);
         fileEntry.offset = getSegmentOffset(zipWriter, writer);
         if (usdz) {
           const previousMetadataSize = entryInfo.metadataSize;
-          appendExtraFieldUSDZ(entryInfo, zipWriter.offset - writer.diskOffset);
+          appendExtraFieldUSDZ(entryInfo, zipWriter.offset - getDiskOffset2(writer));
           fileEntry.size += entryInfo.metadataSize - previousMetadataSize;
         }
         updateLocalHeader(fileEntry, headerInfo.localHeaderView, options);
@@ -57198,14 +59309,17 @@ function gltText(key) {
           zipWriter.offset += flushedBufferedSize;
         }
       }
-      files.delete(name);
+      fileEntries.delete(name);
       throw error;
     } finally {
       if (bufferedWrite) {
         zipWriter.bufferedWrites--;
       }
-      if (releaseLockCurrentFileEntry) {
-        releaseLockCurrentFileEntry();
+      if (directWrite) {
+        zipWriter.directWrites--;
+      }
+      if (releaseLockFileEntry) {
+        releaseLockFileEntry(lockPreviousFileEntry);
       }
       if (releaseLockWriter) {
         releaseLockWriter();
@@ -57217,9 +59331,6 @@ function gltText(key) {
         }
       }
     }
-    function requestLockCurrentFileEntry() {
-      fileEntry.lock = new Promise((resolve) => releaseLockCurrentFileEntry = resolve);
-    }
     async function requestLockWriter() {
       zipWriter.writerLocked = true;
       const { lockWriter } = zipWriter;
@@ -57230,13 +59341,12 @@ function gltText(key) {
       await lockWriter;
     }
     async function skipDiskIfNeeded() {
-      if (getLength(headerInfo.localHeaderArray) > writer.availableSize) {
-        writer.availableSize = 0;
-        await writeData(writer, new Uint8Array());
+      if (exceedsAvailableSize(writer, getLength(headerInfo.localHeaderArray))) {
+        await writer.closeDisk();
       }
     }
   }
-  async function createFileEntry(reader, writer, { diskNumberStart, lock }, entryInfo, config2, options) {
+  async function createFileEntry(reader, writer, { diskNumberStart, lockFileEntry }, entryInfo, config2, options) {
     const {
       headerInfo,
       dataDescriptorInfo,
@@ -57255,8 +59365,10 @@ function gltText(key) {
       localExtraFieldZip64Length,
       rawExtraFieldExtendedTimestamp,
       extraFieldExtendedTimestampFlag,
+      extraFieldExtendedTimestampTime,
       rawExtraFieldNTFS,
       rawExtraFieldUnix,
+      rawCentralExtraFieldUnix,
       rawExtraFieldAES
     } = headerInfo;
     const { dataDescriptorArray } = dataDescriptorInfo;
@@ -57267,7 +59379,9 @@ function gltText(key) {
       password,
       rawPassword,
       level,
+      useUnicodeFileNames,
       zip64,
+      zip64Enabled,
       zip64UncompressedSize,
       zip64CompressedSize,
       zipCrypto,
@@ -57277,8 +59391,8 @@ function gltText(key) {
       versionMadeBy,
       rawComment,
       rawExtraField,
+      rawCentralExtraField,
       useWebWorkers,
-      transferStreams,
       onstart,
       onprogress,
       onend,
@@ -57291,6 +59405,7 @@ function gltText(key) {
       uid,
       gid,
       unixMode,
+      symlink,
       setuid,
       setgid,
       sticky,
@@ -57298,25 +59413,31 @@ function gltText(key) {
       msdosAttributesRaw,
       msdosAttributes,
       useCompressionStream,
-      passThrough
+      passThroughCompression,
+      passThroughEncryption,
+      format,
+      codecURI
     } = options;
     const fileEntry = {
-      lock,
+      lockFileEntry,
       versionMadeBy,
       zip64,
+      zip64Enabled,
       directory: Boolean(directory),
       executable: Boolean(executable),
-      filenameUTF8: true,
+      filenameUTF8: Boolean(useUnicodeFileNames),
       rawFilename,
-      commentUTF8: true,
+      commentUTF8: Boolean(useUnicodeFileNames),
       rawComment,
       rawExtraFieldZip64,
       localExtraFieldZip64Length,
       rawExtraFieldExtendedTimestamp,
       rawExtraFieldNTFS,
       rawExtraFieldUnix,
+      rawCentralExtraFieldUnix,
       rawExtraFieldAES,
       rawExtraField,
+      rawCentralExtraField,
       extendedTimestamp,
       msDosCompatible,
       internalFileAttributes,
@@ -57325,6 +59446,7 @@ function gltText(key) {
       uid,
       gid,
       unixMode,
+      symlink: Boolean(symlink),
       setuid,
       setgid,
       sticky,
@@ -57333,33 +59455,35 @@ function gltText(key) {
       msdosAttributes
     };
     let {
-      signature,
+      crc32,
       uncompressedSize
     } = options;
     let compressedSize = 0;
-    if (!passThrough) {
+    if (!passThroughCompression) {
       uncompressedSize = 0;
     }
     const { writable } = writer;
     if (reader) {
-      reader.chunkSize = getChunkSize(config2);
-      const readable = reader.readable;
       const size = reader.size;
+      const readable = toCompatibleReadable(createReadable(reader, { size }));
       const workerOptions = {
         options: {
           codecType: CODEC_DEFLATE,
+          inputSize: size,
           level,
           rawPassword,
           password,
           encryptionStrength,
           zipCrypto: encrypted && zipCrypto,
           passwordVerification: encrypted && zipCrypto && rawLastModDate >> 8 & MAX_8_BITS,
-          signed: !passThrough,
-          compressed: compressed && !passThrough,
-          encrypted: encrypted && !passThrough,
+          computeCrc32: !passThroughCompression,
+          compressed: compressed && !passThroughCompression,
+          encrypted: encrypted && !passThroughEncryption,
           useWebWorkers,
           useCompressionStream,
-          transferStreams
+          format,
+          codecURI,
+          compressionMethod
         },
         config: config2,
         streamOptions: { signal, size, onstart, onprogress, onend }
@@ -57368,22 +59492,28 @@ function gltText(key) {
         const result2 = await runWorker2({ readable, writable }, workerOptions);
         compressedSize = result2.outputSize;
         writer.size += compressedSize;
-        if (!passThrough) {
+        throwIfAborted(signal);
+        if (!passThroughCompression) {
           uncompressedSize = result2.inputSize;
-          signature = result2.signature;
+          if (!encrypted || zipCrypto) {
+            crc32 = result2.crc32;
+          }
         }
         if (!zip64CompressedSize && compressedSize >= MAX_32_BITS || !zip64UncompressedSize && uncompressedSize >= MAX_32_BITS) {
           throw new Error(ERR_UNSUPPORTED_FORMAT);
         }
       } catch (error) {
-        if (error.outputSize !== UNDEFINED_VALUE) {
+        const { outputSize: failedOutputSize } = workerOptions;
+        if (failedOutputSize !== UNDEFINED_VALUE) {
+          writer.size += failedOutputSize;
+        } else if (isErrorObject(error) && error.outputSize !== UNDEFINED_VALUE) {
           writer.size += error.outputSize;
         }
         throw error;
       }
     }
     setEntryInfo({
-      signature,
+      crc32,
       compressedSize,
       uncompressedSize,
       headerInfo,
@@ -57399,15 +59529,17 @@ function gltText(key) {
       rawLastModDate,
       creationDate,
       lastAccessDate,
-      encrypted,
-      zipCrypto,
+      encrypted: Boolean(encrypted),
+      zipCrypto: Boolean(zipCrypto),
       size: metadataSize + compressedSize,
       compressionMethod,
       version,
       headerArray,
       headerView,
-      signature,
+      signature: crc32,
+      crc32: encrypted && !zipCrypto && !passThroughCompression ? UNDEFINED_VALUE : crc32,
       extraFieldExtendedTimestampFlag,
+      extraFieldExtendedTimestampTime,
       zip64UncompressedSize,
       zip64CompressedSize
     });
@@ -57417,6 +59549,7 @@ function gltText(key) {
     const {
       rawFilename,
       lastModDate,
+      rawLastModDate: rawLastModDateOption,
       lastAccessDate,
       creationDate,
       level,
@@ -57426,132 +59559,165 @@ function gltText(key) {
       dataDescriptor,
       directory,
       rawExtraField,
+      rawLocalExtraField,
       encryptionStrength,
       extendedTimestamp,
-      passThrough,
+      ntfsTimestamp,
+      passThroughCompression,
       encrypted,
       zip64UncompressedSize,
       zip64CompressedSize,
-      uncompressedSize
+      uncompressedSize,
+      knownCompressedSize,
+      unknownSize,
+      crc32
     } = options;
     let { version, compressionMethod } = options;
-    const compressed = !directory && (compressionMethod === UNDEFINED_VALUE ? level === UNDEFINED_VALUE || level > 0 : compressionMethod !== COMPRESSION_METHOD_STORE);
+    const compressedSize = dataDescriptor ? UNDEFINED_VALUE : knownCompressedSize;
+    const compressed = !directory && isCompressed(compressionMethod, level);
     let rawLocalExtraFieldZip64;
-    const uncompressedFile = passThrough || !compressed;
-    const zip64ExtraFieldComplete = zip64 && (options.bufferedWrite || !dataDescriptor || (!zip64UncompressedSize && !zip64CompressedSize || uncompressedFile));
+    const uncompressedFile = passThroughCompression || !compressed;
+    const zip64ExtraFieldComplete = zip64 && (options.bufferedWrite || !dataDescriptor || (!zip64UncompressedSize && !zip64CompressedSize || uncompressedFile && !unknownSize));
     const writeLocalExtraFieldZip64 = zip64ExtraFieldComplete || zip64 && dataDescriptor && (zip64UncompressedSize || zip64CompressedSize);
     if (zip64 && (zip64UncompressedSize || zip64CompressedSize)) {
       const length = 4 + 16;
       const extraFieldZip64 = createRecordWriter(length);
-      extraFieldZip64.uint16(EXTRAFIELD_TYPE_ZIP64);
-      extraFieldZip64.uint16(length - 4);
+      extraFieldZip64.writeUint16(EXTRAFIELD_TYPE_ZIP64);
+      extraFieldZip64.writeUint16(length - 4);
       rawLocalExtraFieldZip64 = extraFieldZip64.array;
       if (zip64ExtraFieldComplete) {
-        extraFieldZip64.uint64(uncompressedSize);
+        extraFieldZip64.writeUint64(uncompressedSize);
         if (uncompressedFile) {
-          const encryptionOverhead = encrypted ? zipCrypto ? 12 : 16 + encryptionStrength * 4 : 0;
-          extraFieldZip64.uint64(passThrough ? 0 : uncompressedSize + encryptionOverhead);
+          const encryptionOverhead = getEncryptionOverhead(encrypted, zipCrypto, encryptionStrength);
+          extraFieldZip64.writeUint64(passThroughCompression ? compressedSize === UNDEFINED_VALUE ? 0 : compressedSize : uncompressedSize + encryptionOverhead);
         }
       }
     } else {
-      rawLocalExtraFieldZip64 = new Uint8Array();
+      rawLocalExtraFieldZip64 = EMPTY_UINT8_ARRAY;
     }
     let rawExtraFieldAES;
     if (encrypted && !zipCrypto) {
       const extraFieldAES = createRecordWriter(getLength(EXTRAFIELD_DATA_AES) + 2);
-      extraFieldAES.uint16(EXTRAFIELD_TYPE_AES);
-      extraFieldAES.bytes(EXTRAFIELD_DATA_AES);
+      extraFieldAES.writeUint16(EXTRAFIELD_TYPE_AES);
+      extraFieldAES.writeBytes(EXTRAFIELD_DATA_AES);
       rawExtraFieldAES = extraFieldAES.array;
       rawExtraFieldAES[8] = encryptionStrength;
     } else {
-      rawExtraFieldAES = new Uint8Array();
+      rawExtraFieldAES = EMPTY_UINT8_ARRAY;
     }
     let rawExtraFieldNTFS;
     let rawExtraFieldExtendedTimestamp;
     let extraFieldExtendedTimestampFlag;
+    let extraFieldExtendedTimestampTime;
     if (extendedTimestamp) {
       const lastModTimeUnix = getTimeUnix(lastModDate);
-      if (inUnixTimeRange(lastModTimeUnix)) {
+      const lastModTimeUnixInRange = inUnixTimeRange(lastModTimeUnix);
+      if (lastModTimeUnixInRange) {
         const extraFieldTimestampLength = 9 + (lastAccessDate ? 4 : 0) + (creationDate ? 4 : 0);
         const extraFieldTimestamp = createRecordWriter(extraFieldTimestampLength);
         extraFieldExtendedTimestampFlag = 1 + (lastAccessDate ? 2 : 0) + (creationDate ? 4 : 0);
-        extraFieldTimestamp.uint16(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
-        extraFieldTimestamp.uint16(extraFieldTimestampLength - 4);
-        extraFieldTimestamp.uint8(extraFieldExtendedTimestampFlag);
-        extraFieldTimestamp.uint32(lastModTimeUnix);
+        extraFieldExtendedTimestampTime = lastModTimeUnix;
+        extraFieldTimestamp.writeUint16(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
+        extraFieldTimestamp.writeUint16(extraFieldTimestampLength - 4);
+        extraFieldTimestamp.writeUint8(extraFieldExtendedTimestampFlag);
+        extraFieldTimestamp.writeUint32(lastModTimeUnix);
         if (lastAccessDate) {
-          extraFieldTimestamp.uint32(clampUnixTime(getTimeUnix(lastAccessDate)));
+          extraFieldTimestamp.writeUint32(clampUnixTime(getTimeUnix(lastAccessDate)));
         }
         if (creationDate) {
-          extraFieldTimestamp.uint32(clampUnixTime(getTimeUnix(creationDate)));
+          extraFieldTimestamp.writeUint32(clampUnixTime(getTimeUnix(creationDate)));
         }
         rawExtraFieldExtendedTimestamp = extraFieldTimestamp.array;
       } else {
-        rawExtraFieldExtendedTimestamp = new Uint8Array();
+        rawExtraFieldExtendedTimestamp = EMPTY_UINT8_ARRAY;
       }
-      try {
-        const lastModTimeNTFS = getTimeNTFS(lastModDate);
-        const extraFieldNTFS = createRecordWriter(36);
-        extraFieldNTFS.uint16(EXTRAFIELD_TYPE_NTFS);
-        extraFieldNTFS.uint16(32);
-        extraFieldNTFS.skip(4);
-        extraFieldNTFS.uint16(EXTRAFIELD_TYPE_NTFS_TAG1);
-        extraFieldNTFS.uint16(24);
-        extraFieldNTFS.uint64(lastModTimeNTFS);
-        extraFieldNTFS.uint64(getTimeNTFS(lastAccessDate) || lastModTimeNTFS);
-        extraFieldNTFS.uint64(getTimeNTFS(creationDate) || lastModTimeNTFS);
-        rawExtraFieldNTFS = extraFieldNTFS.array;
-      } catch {
-        rawExtraFieldNTFS = new Uint8Array();
+      const writeExtraFieldNTFS = ntfsTimestamp === UNDEFINED_VALUE ? !lastModTimeUnixInRange || Boolean(lastAccessDate || creationDate) : ntfsTimestamp;
+      if (writeExtraFieldNTFS) {
+        try {
+          const lastModTimeNTFS = getTimeNTFS(lastModDate);
+          const extraFieldNTFS = createRecordWriter(36);
+          extraFieldNTFS.writeUint16(EXTRAFIELD_TYPE_NTFS);
+          extraFieldNTFS.writeUint16(32);
+          extraFieldNTFS.skip(4);
+          extraFieldNTFS.writeUint16(EXTRAFIELD_TYPE_NTFS_TAG1);
+          extraFieldNTFS.writeUint16(24);
+          extraFieldNTFS.writeUint64(lastModTimeNTFS);
+          extraFieldNTFS.writeUint64(lastAccessDate ? getTimeNTFS(lastAccessDate) : lastModTimeNTFS);
+          extraFieldNTFS.writeUint64(creationDate ? getTimeNTFS(creationDate) : lastModTimeNTFS);
+          rawExtraFieldNTFS = extraFieldNTFS.array;
+        } catch {
+          rawExtraFieldNTFS = EMPTY_UINT8_ARRAY;
+        }
+      } else {
+        rawExtraFieldNTFS = EMPTY_UINT8_ARRAY;
       }
     } else {
-      rawExtraFieldNTFS = rawExtraFieldExtendedTimestamp = new Uint8Array();
+      rawExtraFieldNTFS = rawExtraFieldExtendedTimestamp = EMPTY_UINT8_ARRAY;
     }
     let rawExtraFieldUnix;
+    let rawCentralExtraFieldUnix;
     try {
       const { uid, gid, unixExtraFieldType } = options;
       if (unixExtraFieldType == INFOZIP_EXTRA_FIELD_TYPE && (uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE)) {
-        const uidBytes = packUnixId(uid);
-        const gidBytes = packUnixId(gid);
+        const uidBytes = packUnixId(uid === UNDEFINED_VALUE ? 0 : uid);
+        const gidBytes = packUnixId(gid === UNDEFINED_VALUE ? 0 : gid);
         const payloadLength = 3 + uidBytes.length + gidBytes.length;
         const extraFieldUnix = createRecordWriter(4 + payloadLength);
-        extraFieldUnix.uint16(EXTRAFIELD_TYPE_INFOZIP);
-        extraFieldUnix.uint16(payloadLength);
-        extraFieldUnix.uint8(1);
-        extraFieldUnix.uint8(uidBytes.length);
-        extraFieldUnix.bytes(uidBytes);
-        extraFieldUnix.uint8(gidBytes.length);
-        extraFieldUnix.bytes(gidBytes);
-        rawExtraFieldUnix = extraFieldUnix.array;
+        extraFieldUnix.writeUint16(EXTRAFIELD_TYPE_INFOZIP);
+        extraFieldUnix.writeUint16(payloadLength);
+        extraFieldUnix.writeUint8(1);
+        extraFieldUnix.writeUint8(uidBytes.length);
+        extraFieldUnix.writeBytes(uidBytes);
+        extraFieldUnix.writeUint8(gidBytes.length);
+        extraFieldUnix.writeBytes(gidBytes);
+        rawExtraFieldUnix = rawCentralExtraFieldUnix = extraFieldUnix.array;
       } else if (unixExtraFieldType == UNIX_EXTRA_FIELD_TYPE && (uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE)) {
         const extraFieldUnix = createRecordWriter(8);
-        extraFieldUnix.uint16(EXTRAFIELD_TYPE_UNIX);
-        extraFieldUnix.uint16(4);
-        extraFieldUnix.uint16((uid === UNDEFINED_VALUE ? 0 : uid) & MAX_16_BITS);
-        extraFieldUnix.uint16((gid === UNDEFINED_VALUE ? 0 : gid) & MAX_16_BITS);
+        extraFieldUnix.writeUint16(EXTRAFIELD_TYPE_UNIX);
+        extraFieldUnix.writeUint16(4);
+        extraFieldUnix.writeUint16((uid === UNDEFINED_VALUE ? 0 : uid) & MAX_16_BITS);
+        extraFieldUnix.writeUint16((gid === UNDEFINED_VALUE ? 0 : gid) & MAX_16_BITS);
         rawExtraFieldUnix = extraFieldUnix.array;
+        const centralExtraFieldUnix = createRecordWriter(4);
+        centralExtraFieldUnix.writeUint16(EXTRAFIELD_TYPE_UNIX);
+        centralExtraFieldUnix.writeUint16(0);
+        rawCentralExtraFieldUnix = centralExtraFieldUnix.array;
       } else {
-        rawExtraFieldUnix = new Uint8Array();
+        rawExtraFieldUnix = rawCentralExtraFieldUnix = EMPTY_UINT8_ARRAY;
       }
     } catch {
-      rawExtraFieldUnix = new Uint8Array();
+      rawExtraFieldUnix = rawCentralExtraFieldUnix = EMPTY_UINT8_ARRAY;
     }
     if (compressionMethod === UNDEFINED_VALUE) {
       compressionMethod = compressed ? COMPRESSION_METHOD_DEFLATE : COMPRESSION_METHOD_STORE;
+    }
+    if (version === UNDEFINED_VALUE) {
+      version = compressionMethod == COMPRESSION_METHOD_STORE && !directory && !encrypted ? VERSION_STORE : VERSION_DEFLATE;
+    }
+    const { codecVersionNeeded } = options;
+    if (compressed && codecVersionNeeded !== UNDEFINED_VALUE) {
+      version = version > codecVersionNeeded ? version : codecVersionNeeded;
     }
     if (zip64) {
       version = version > VERSION_ZIP64 ? version : VERSION_ZIP64;
     }
     if (encrypted && !zipCrypto) {
       version = version > VERSION_AES ? version : VERSION_AES;
-      rawExtraFieldAES[9] = compressionMethod;
+      if (passThroughCompression && crc32 !== UNDEFINED_VALUE) {
+        rawExtraFieldAES[EXTRAFIELD_OFFSET_AES_VENDOR_VERSION] = VENDOR_VERSION_AE_12;
+      }
+      setUint16(getDataView(rawExtraFieldAES), EXTRAFIELD_OFFSET_AES_COMPRESSION_METHOD, compressionMethod);
       compressionMethod = COMPRESSION_METHOD_AES;
     }
     const localExtraFieldZip64Length = writeLocalExtraFieldZip64 ? getLength(rawLocalExtraFieldZip64) : 0;
-    const extraFieldLength = localExtraFieldZip64Length + getLength(rawExtraFieldAES, rawExtraFieldExtendedTimestamp, rawExtraFieldNTFS, rawExtraFieldUnix, rawExtraField);
-    if (extraFieldLength > MAX_16_BITS) {
+    const extraFieldLength = localExtraFieldZip64Length + getLength(rawExtraFieldAES, rawExtraFieldExtendedTimestamp, rawExtraFieldNTFS, rawExtraFieldUnix, rawExtraField, rawLocalExtraField);
+    const maximumUsdzExtraFieldLength = options[OPTION_USDZ] ? EXTRAFIELD_USDZ_MAX_LENGTH : 0;
+    if (extraFieldLength + maximumUsdzExtraFieldLength > MAX_16_BITS) {
       throw new Error(ERR_INVALID_EXTRAFIELD_DATA);
     }
+    const dosLastModDate = new Date(Math.ceil(Math.floor(lastModDate.getTime() / 1e3) / 2) * 2e3);
+    const clampedLastModDate = dosLastModDate < MIN_DATE ? MIN_DATE : dosLastModDate > MAX_DATE ? MAX_DATE : dosLastModDate;
+    const storedLastModDate = getLength(rawExtraFieldExtendedTimestamp) ? new Date(getTimeUnix(lastModDate) * 1e3) : getLength(rawExtraFieldNTFS) ? lastModDate : clampedLastModDate;
     const {
       headerArray,
       headerView,
@@ -57561,26 +59727,32 @@ function gltText(key) {
       bitFlag: getBitFlag(level, useUnicodeFileNames, dataDescriptor, encrypted, compressionMethod),
       compressionMethod,
       uncompressedSize,
-      lastModDate: lastModDate < MIN_DATE ? MIN_DATE : lastModDate > MAX_DATE ? MAX_DATE : lastModDate,
+      compressedSize,
+      lastModDate: clampedLastModDate,
+      rawLastModDate: rawLastModDateOption,
       rawFilename,
       zip64CompressedSize,
       zip64UncompressedSize,
       extraFieldLength
     });
+    if (compressedSize !== UNDEFINED_VALUE && passThroughCompression && crc32 !== UNDEFINED_VALUE) {
+      setUint32(headerView, HEADER_OFFSET_SIGNATURE, crc32);
+    }
     const localHeader = createRecordWriter(HEADER_SIZE + getLength(rawFilename) + extraFieldLength);
     const localHeaderArray = localHeader.array;
-    const localHeaderView = getDataView2(localHeaderArray);
-    localHeader.uint32(LOCAL_FILE_HEADER_SIGNATURE);
-    localHeader.bytes(headerArray);
-    localHeader.bytes(rawFilename);
+    const localHeaderView = getDataView(localHeaderArray);
+    localHeader.writeUint32(LOCAL_FILE_HEADER_SIGNATURE);
+    localHeader.writeBytes(headerArray);
+    localHeader.writeBytes(rawFilename);
     if (writeLocalExtraFieldZip64) {
-      localHeader.bytes(rawLocalExtraFieldZip64);
+      localHeader.writeBytes(rawLocalExtraFieldZip64);
     }
-    localHeader.bytes(rawExtraFieldAES);
-    localHeader.bytes(rawExtraFieldExtendedTimestamp);
-    localHeader.bytes(rawExtraFieldNTFS);
-    localHeader.bytes(rawExtraFieldUnix);
-    localHeader.bytes(rawExtraField);
+    localHeader.writeBytes(rawExtraFieldAES);
+    localHeader.writeBytes(rawExtraFieldExtendedTimestamp);
+    localHeader.writeBytes(rawExtraFieldNTFS);
+    localHeader.writeBytes(rawExtraFieldUnix);
+    localHeader.writeBytes(rawExtraField);
+    localHeader.writeBytes(rawLocalExtraField);
     if (dataDescriptor) {
       if (!zip64CompressedSize) {
         setUint32(localHeaderView, HEADER_OFFSET_COMPRESSED_SIZE + LOCAL_HEADER_COMMON_OFFSET, 0);
@@ -57594,18 +59766,21 @@ function gltText(key) {
       localHeaderView,
       headerArray,
       headerView,
-      lastModDate,
+      lastModDate: storedLastModDate,
+      lastModDateClamped: storedLastModDate === clampedLastModDate && dosLastModDate.getTime() != clampedLastModDate.getTime(),
       rawLastModDate,
       encrypted,
       compressed,
       version,
       compressionMethod,
       extraFieldExtendedTimestampFlag,
-      rawExtraFieldZip64: new Uint8Array(),
+      extraFieldExtendedTimestampTime,
+      rawExtraFieldZip64: EMPTY_UINT8_ARRAY,
       localExtraFieldZip64Length,
       rawExtraFieldExtendedTimestamp,
       rawExtraFieldNTFS,
       rawExtraFieldUnix,
+      rawCentralExtraFieldUnix,
       rawExtraFieldAES,
       extraFieldLength
     };
@@ -57613,37 +59788,32 @@ function gltText(key) {
   function appendExtraFieldUSDZ(entryInfo, zipWriterOffset) {
     const { headerInfo } = entryInfo;
     let { localHeaderArray, extraFieldLength } = headerInfo;
-    let localHeaderArrayView;
     let extraBytesLength = 64 - (zipWriterOffset + getLength(localHeaderArray)) % 64;
     if (extraBytesLength < 4) {
       extraBytesLength += 64;
     }
     const rawExtraFieldUSDZ = new Uint8Array(extraBytesLength);
-    const extraFieldUSDZView = getDataView2(rawExtraFieldUSDZ);
+    const extraFieldUSDZView = getDataView(rawExtraFieldUSDZ);
     setUint16(extraFieldUSDZView, 0, EXTRAFIELD_TYPE_USDZ);
     setUint16(extraFieldUSDZView, 2, extraBytesLength - 4);
     const previousLocalHeaderArray = localHeaderArray;
     headerInfo.localHeaderArray = localHeaderArray = new Uint8Array(getLength(previousLocalHeaderArray) + extraBytesLength);
     arraySet(localHeaderArray, previousLocalHeaderArray);
     arraySet(localHeaderArray, rawExtraFieldUSDZ, getLength(previousLocalHeaderArray));
-    localHeaderArrayView = getDataView2(localHeaderArray);
+    const localHeaderArrayView = getDataView(localHeaderArray);
     setUint16(localHeaderArrayView, 28, extraFieldLength + extraBytesLength);
     headerInfo.localHeaderView = localHeaderArrayView;
     entryInfo.metadataSize += extraBytesLength;
   }
   function packUnixId(id) {
-    if (id === UNDEFINED_VALUE) {
-      return new Uint8Array();
-    } else {
-      const dataArray = new Uint8Array(4);
-      const dataView = getDataView2(dataArray);
-      dataView.setUint32(0, id, true);
-      let length = 4;
-      while (length > 1 && dataArray[length - 1] === 0) {
-        length--;
-      }
-      return dataArray.subarray(0, length);
+    const dataArray = new Uint8Array(4);
+    const dataView = getDataView(dataArray);
+    dataView.setUint32(0, id, true);
+    let length = 4;
+    while (length > 1 && dataArray[length - 1] === 0) {
+      length--;
     }
+    return dataArray.subarray(0, length);
   }
   function normalizeMsdosAttributes(msdosAttributesRaw, msdosAttributes) {
     if (msdosAttributesRaw !== UNDEFINED_VALUE) {
@@ -57674,7 +59844,7 @@ function gltText(key) {
     dataDescriptor,
     dataDescriptorSignature
   }) {
-    let dataDescriptorArray = new Uint8Array();
+    let dataDescriptorArray = EMPTY_UINT8_ARRAY;
     let dataDescriptorView, dataDescriptorOffset = 0;
     let dataDescriptorLength = zip64 ? DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH : DATA_DESCRIPTOR_RECORD_LENGTH;
     if (dataDescriptorSignature) {
@@ -57682,7 +59852,7 @@ function gltText(key) {
     }
     if (dataDescriptor) {
       dataDescriptorArray = new Uint8Array(dataDescriptorLength);
-      dataDescriptorView = getDataView2(dataDescriptorArray);
+      dataDescriptorView = getDataView(dataDescriptorArray);
       if (dataDescriptorSignature) {
         dataDescriptorOffset = DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH;
         setUint32(dataDescriptorView, 0, DATA_DESCRIPTOR_RECORD_SIGNATURE);
@@ -57695,7 +59865,7 @@ function gltText(key) {
     };
   }
   function setEntryInfo({
-    signature,
+    crc32,
     compressedSize,
     uncompressedSize,
     headerInfo,
@@ -57703,6 +59873,7 @@ function gltText(key) {
   }, {
     zip64,
     zipCrypto,
+    passThroughCompression,
     dataDescriptor
   }) {
     const {
@@ -57713,10 +59884,10 @@ function gltText(key) {
       dataDescriptorView,
       dataDescriptorOffset
     } = dataDescriptorInfo;
-    if ((!encrypted || zipCrypto) && signature !== UNDEFINED_VALUE) {
-      setUint32(headerView, HEADER_OFFSET_SIGNATURE, signature);
+    if ((!encrypted || zipCrypto || passThroughCompression) && crc32 !== UNDEFINED_VALUE) {
+      setUint32(headerView, HEADER_OFFSET_SIGNATURE, crc32);
       if (dataDescriptor) {
-        setUint32(dataDescriptorView, dataDescriptorOffset, signature);
+        setUint32(dataDescriptorView, dataDescriptorOffset, crc32);
       }
     }
     if (zip64) {
@@ -57738,15 +59909,15 @@ function gltText(key) {
     encrypted,
     zip64,
     localExtraFieldZip64Length,
-    signature,
+    crc32,
     compressedSize,
     uncompressedSize,
     zip64UncompressedSize,
     zip64CompressedSize
-  }, localHeaderView, { dataDescriptor }) {
+  }, localHeaderView, { dataDescriptor, passThroughCompression }) {
     if (!dataDescriptor) {
-      if (!encrypted) {
-        setUint32(localHeaderView, HEADER_OFFSET_SIGNATURE + LOCAL_HEADER_COMMON_OFFSET, signature);
+      if (!encrypted || passThroughCompression && crc32 !== UNDEFINED_VALUE) {
+        setUint32(localHeaderView, HEADER_OFFSET_SIGNATURE + LOCAL_HEADER_COMMON_OFFSET, crc32);
       }
       if (!zip64CompressedSize) {
         setUint32(localHeaderView, HEADER_OFFSET_COMPRESSED_SIZE + LOCAL_HEADER_COMMON_OFFSET, compressedSize);
@@ -57762,92 +59933,104 @@ function gltText(key) {
     }
   }
   async function closeFile(zipWriter, comment, options) {
-    const directoryDataLength = createDirectoryRecords(zipWriter.files);
-    const { cdStartDiskNumber, cdStartDiskOffset } = await writeDirectoryRecords(zipWriter, directoryDataLength, options);
-    await writeEndOfDirectoryRecord(zipWriter, comment, options, { cdStartDiskNumber, cdStartDiskOffset, directoryDataLength });
+    const { directoryDataLength, zip64Entries } = createDirectoryRecords(zipWriter.fileEntries);
+    const { directoryStart, directoryEnd, directoryArray } = await writeDirectoryRecords(zipWriter, directoryDataLength, options);
+    const signatureLength = await writeDigitalSignatureRecord(zipWriter, directoryArray, options);
+    await writeEndOfDirectoryRecord(zipWriter, comment, options, { directoryStart, directoryEnd, directoryDataLength, signatureLength, zip64Entries });
   }
   function createDirectoryRecords(files) {
     let directoryDataLength = 0;
+    let zip64Entries = false;
     for (const [, fileEntry] of files) {
       const {
         rawFilename,
         rawExtraFieldAES,
         rawComment,
         rawExtraFieldNTFS,
-        rawExtraFieldUnix,
+        rawCentralExtraFieldUnix,
         rawExtraField,
-        extendedTimestamp,
+        rawCentralExtraField,
         extraFieldExtendedTimestampFlag,
-        lastModDate,
-        zip64UncompressedSize,
-        zip64CompressedSize,
+        extraFieldExtendedTimestampTime,
+        zip64Enabled,
         uncompressedSize,
         compressedSize
       } = fileEntry;
+      let { zip64UncompressedSize, zip64CompressedSize } = fileEntry;
+      if (!zip64Enabled) {
+        if (zip64UncompressedSize && uncompressedSize < MAX_32_BITS) {
+          zip64UncompressedSize = fileEntry.zip64UncompressedSize = false;
+        }
+        if (zip64CompressedSize && compressedSize < MAX_32_BITS) {
+          zip64CompressedSize = fileEntry.zip64CompressedSize = false;
+        }
+      }
+      zip64Entries = zip64Entries || zip64UncompressedSize || zip64CompressedSize;
       const zip64Offset = fileEntry.offset >= MAX_32_BITS;
       const zip64DiskNumberStart = fileEntry.diskNumberStart >= MAX_16_BITS;
       let rawExtraFieldZip64;
       if (zip64Offset || zip64DiskNumberStart || zip64UncompressedSize || zip64CompressedSize) {
         const length = 4 + (zip64UncompressedSize ? 8 : 0) + (zip64CompressedSize ? 8 : 0) + (zip64Offset ? 8 : 0) + (zip64DiskNumberStart ? 4 : 0);
         const extraFieldZip64 = createRecordWriter(length);
-        extraFieldZip64.uint16(EXTRAFIELD_TYPE_ZIP64);
-        extraFieldZip64.uint16(length - 4);
+        extraFieldZip64.writeUint16(EXTRAFIELD_TYPE_ZIP64);
+        extraFieldZip64.writeUint16(length - 4);
         if (zip64UncompressedSize) {
-          extraFieldZip64.uint64(uncompressedSize);
+          extraFieldZip64.writeUint64(uncompressedSize);
         }
         if (zip64CompressedSize) {
-          extraFieldZip64.uint64(compressedSize);
+          extraFieldZip64.writeUint64(compressedSize);
         }
         if (zip64Offset) {
-          extraFieldZip64.uint64(fileEntry.offset);
+          extraFieldZip64.writeUint64(fileEntry.offset);
         }
         if (zip64DiskNumberStart) {
-          extraFieldZip64.uint32(fileEntry.diskNumberStart);
+          extraFieldZip64.writeUint32(fileEntry.diskNumberStart);
         }
         rawExtraFieldZip64 = extraFieldZip64.array;
       } else {
-        rawExtraFieldZip64 = new Uint8Array();
+        rawExtraFieldZip64 = EMPTY_UINT8_ARRAY;
       }
       fileEntry.rawExtraFieldZip64 = rawExtraFieldZip64;
       fileEntry.zip64Offset = zip64Offset;
       fileEntry.zip64DiskNumberStart = zip64DiskNumberStart;
       let rawExtraFieldTimestamp;
-      const lastModTimeUnix = getTimeUnix(lastModDate);
-      if (extendedTimestamp && inUnixTimeRange(lastModTimeUnix)) {
-        const extraFieldTimestamp = createRecordWriter(9);
-        extraFieldTimestamp.uint16(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
-        extraFieldTimestamp.uint16(5);
-        extraFieldTimestamp.uint8(extraFieldExtendedTimestampFlag);
-        extraFieldTimestamp.uint32(lastModTimeUnix);
-        rawExtraFieldTimestamp = extraFieldTimestamp.array;
+      if (extraFieldExtendedTimestampTime === UNDEFINED_VALUE) {
+        rawExtraFieldTimestamp = EMPTY_UINT8_ARRAY;
       } else {
-        rawExtraFieldTimestamp = new Uint8Array();
+        const extraFieldTimestamp = createRecordWriter(9);
+        extraFieldTimestamp.writeUint16(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
+        extraFieldTimestamp.writeUint16(5);
+        extraFieldTimestamp.writeUint8(extraFieldExtendedTimestampFlag);
+        extraFieldTimestamp.writeUint32(extraFieldExtendedTimestampTime);
+        rawExtraFieldTimestamp = extraFieldTimestamp.array;
       }
       fileEntry.rawExtraFieldExtendedTimestamp = rawExtraFieldTimestamp;
       const extraFieldLength = getLength(
         rawExtraFieldZip64,
         rawExtraFieldAES,
         rawExtraFieldNTFS,
-        rawExtraFieldUnix,
+        rawCentralExtraFieldUnix,
         rawExtraFieldTimestamp,
-        rawExtraField
+        rawExtraField,
+        rawCentralExtraField
       );
       if (extraFieldLength > MAX_16_BITS) {
         throw new Error(ERR_INVALID_EXTRAFIELD_DATA);
       }
       directoryDataLength += CENTRAL_FILE_HEADER_LENGTH + getLength(rawFilename, rawComment) + extraFieldLength;
     }
-    return directoryDataLength;
+    return { directoryDataLength, zip64Entries };
   }
   async function writeDirectoryRecords(zipWriter, directoryDataLength, options) {
-    const { files, writer } = zipWriter;
+    const { fileEntries, writer } = zipWriter;
     const directoryArray = new Uint8Array(directoryDataLength);
     await initStream(writer);
     let offset = 0;
     let directoryDiskOffset = 0;
-    let cdStartDiskNumber = writer.diskNumber;
-    let cdStartDiskOffset = writer.diskOffset;
-    for (const [indexFileEntry, fileEntry] of Array.from(files.values()).entries()) {
+    let directoryStartDiskNumber = getDiskNumber(writer);
+    let directoryStartDiskOffset = getDiskOffset2(writer);
+    let directoryEndDiskEntriesLength = 0;
+    for (const [indexFileEntry, fileEntry] of Array.from(fileEntries.values()).entries()) {
       const {
         offset: fileEntryOffset,
         rawFilename,
@@ -57855,8 +60038,9 @@ function gltText(key) {
         rawExtraFieldAES,
         rawExtraFieldExtendedTimestamp,
         rawExtraFieldNTFS,
-        rawExtraFieldUnix,
+        rawCentralExtraFieldUnix,
         rawExtraField,
+        rawCentralExtraField,
         rawComment,
         versionMadeBy,
         headerArray,
@@ -57871,17 +60055,17 @@ function gltText(key) {
         uncompressedSize,
         compressedSize
       } = fileEntry;
-      const extraFieldLength = getLength(rawExtraFieldZip64, rawExtraFieldAES, rawExtraFieldExtendedTimestamp, rawExtraFieldNTFS, rawExtraFieldUnix, rawExtraField);
+      const extraFieldLength = getLength(rawExtraFieldZip64, rawExtraFieldAES, rawExtraFieldExtendedTimestamp, rawExtraFieldNTFS, rawCentralExtraFieldUnix, rawExtraField, rawCentralExtraField);
       const directoryRecordLength = CENTRAL_FILE_HEADER_LENGTH + getLength(rawFilename, rawComment) + extraFieldLength;
-      if (offset + directoryRecordLength - directoryDiskOffset > writer.availableSize) {
+      if (exceedsAvailableSize(writer, offset + directoryRecordLength - directoryDiskOffset)) {
         await writeData(writer, directoryArray.slice(directoryDiskOffset, offset));
         directoryDiskOffset = offset;
-        writer.availableSize = 0;
-        await writeData(writer, new Uint8Array());
+        directoryEndDiskEntriesLength = 0;
+        await writer.closeDisk();
       }
       if (indexFileEntry == 0) {
-        cdStartDiskNumber = writer.diskNumber;
-        cdStartDiskOffset = writer.diskOffset;
+        directoryStartDiskNumber = getDiskNumber(writer);
+        directoryStartDiskOffset = getDiskOffset2(writer);
       }
       if (!zip64UncompressedSize) {
         setUint32(headerView, HEADER_OFFSET_UNCOMPRESSED_SIZE, uncompressedSize);
@@ -57893,96 +60077,126 @@ function gltText(key) {
         setUint16(headerView, HEADER_OFFSET_VERSION, VERSION_ZIP64);
       }
       const directoryRecord = createRecordWriter(directoryRecordLength);
-      directoryRecord.uint32(CENTRAL_FILE_HEADER_SIGNATURE);
-      directoryRecord.uint16(versionMadeBy);
-      directoryRecord.bytes(headerArray.subarray(0, HEADER_SIZE - 4 - 2));
-      directoryRecord.uint16(extraFieldLength);
-      directoryRecord.uint16(getLength(rawComment));
-      directoryRecord.uint16(zip64DiskNumberStart ? MAX_16_BITS : diskNumberStart);
-      directoryRecord.uint16(internalFileAttributes);
-      directoryRecord.uint32(externalFileAttributes);
-      directoryRecord.uint32(zip64Offset ? MAX_32_BITS : fileEntryOffset);
-      directoryRecord.bytes(rawFilename);
-      directoryRecord.bytes(rawExtraFieldZip64);
-      directoryRecord.bytes(rawExtraFieldAES);
-      directoryRecord.bytes(rawExtraFieldExtendedTimestamp);
-      directoryRecord.bytes(rawExtraFieldNTFS);
-      directoryRecord.bytes(rawExtraFieldUnix);
-      directoryRecord.bytes(rawExtraField);
-      directoryRecord.bytes(rawComment);
+      directoryRecord.writeUint32(CENTRAL_FILE_HEADER_SIGNATURE);
+      directoryRecord.writeUint16(versionMadeBy);
+      directoryRecord.writeBytes(headerArray.subarray(0, HEADER_SIZE - 4 - 2));
+      directoryRecord.writeUint16(extraFieldLength);
+      directoryRecord.writeUint16(getLength(rawComment));
+      directoryRecord.writeUint16(zip64DiskNumberStart ? MAX_16_BITS : diskNumberStart);
+      directoryRecord.writeUint16(internalFileAttributes);
+      directoryRecord.writeUint32(externalFileAttributes);
+      directoryRecord.writeUint32(zip64Offset ? MAX_32_BITS : fileEntryOffset);
+      directoryRecord.writeBytes(rawFilename);
+      directoryRecord.writeBytes(rawExtraFieldZip64);
+      directoryRecord.writeBytes(rawExtraFieldAES);
+      directoryRecord.writeBytes(rawExtraFieldExtendedTimestamp);
+      directoryRecord.writeBytes(rawExtraFieldNTFS);
+      directoryRecord.writeBytes(rawCentralExtraFieldUnix);
+      directoryRecord.writeBytes(rawExtraField);
+      directoryRecord.writeBytes(rawCentralExtraField);
+      directoryRecord.writeBytes(rawComment);
       arraySet(directoryArray, directoryRecord.array, offset);
       offset += directoryRecordLength;
+      directoryEndDiskEntriesLength++;
       if (options.onprogress) {
         try {
-          await options.onprogress(indexFileEntry + 1, files.size, new Entry(fileEntry));
+          await options.onprogress(indexFileEntry + 1, fileEntries.size, new Entry(fileEntry));
         } catch {
         }
       }
     }
     await writeData(writer, directoryDiskOffset ? directoryArray.slice(directoryDiskOffset) : directoryArray);
-    return { cdStartDiskNumber, cdStartDiskOffset };
+    return {
+      directoryStart: { diskNumber: directoryStartDiskNumber, diskOffset: directoryStartDiskOffset },
+      directoryEnd: { diskNumber: getDiskNumber(writer), entriesLength: directoryEndDiskEntriesLength },
+      directoryArray
+    };
+  }
+  async function writeDigitalSignatureRecord(zipWriter, directoryArray, options) {
+    const signCentralDirectory = getFunctionOptionValue2(zipWriter, options, OPTION_SIGN_CENTRAL_DIRECTORY);
+    if (signCentralDirectory) {
+      const signatureData = await signCentralDirectory(directoryArray);
+      const signatureDataLength = getLength(signatureData);
+      if (signatureDataLength > MAX_16_BITS) {
+        throw new Error(ERR_INVALID_SIGNATURE_DATA);
+      }
+      const signatureRecord = createRecordWriter(6 + signatureDataLength);
+      signatureRecord.writeUint32(DIGITAL_SIGNATURE_RECORD_SIGNATURE);
+      signatureRecord.writeUint16(signatureDataLength);
+      signatureRecord.writeBytes(signatureData);
+      const { writer } = zipWriter;
+      if (exceedsAvailableSize(writer, getLength(signatureRecord.array))) {
+        await writer.closeDisk();
+      }
+      await writeData(writer, signatureRecord.array);
+      return 6 + signatureDataLength;
+    }
+    return 0;
   }
   async function writeEndOfDirectoryRecord(zipWriter, comment, options, cdInfo) {
     const { writer } = zipWriter;
-    const { cdStartDiskNumber, cdStartDiskOffset } = cdInfo;
+    const { directoryStart, directoryEnd, signatureLength, zip64Entries } = cdInfo;
     let { directoryDataLength } = cdInfo;
-    let filesLength = zipWriter.files.size;
-    let diskNumber = cdStartDiskNumber;
-    let directoryOffset = zipWriter.offset - cdStartDiskOffset - (cdStartDiskNumber ? zipWriter.initialOffset : 0);
-    let lastDiskNumber = writer.diskNumber;
-    if (writer.availableSize < END_OF_CENTRAL_DIR_LENGTH) {
-      lastDiskNumber++;
+    let fileEntriesLength = zipWriter.fileEntries.size;
+    let diskNumber = directoryStart.diskNumber;
+    let directoryOffset = getSegmentOffset(zipWriter, directoryStart);
+    const commentLength = getLength(comment);
+    if (commentLength > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_COMMENT);
     }
     let zip64 = getOptionValue2(zipWriter, options, PROPERTY_NAME_ZIP64);
-    if (directoryOffset >= MAX_32_BITS || directoryDataLength >= MAX_32_BITS || filesLength >= MAX_16_BITS || lastDiskNumber >= MAX_16_BITS) {
+    let lastDiskNumber = getDiskNumber(writer);
+    if (exceedsAvailableSize(writer, (zip64 ? ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH : END_OF_CENTRAL_DIR_LENGTH) + commentLength)) {
+      lastDiskNumber++;
+    }
+    if (directoryOffset >= MAX_32_BITS || directoryDataLength >= MAX_32_BITS || fileEntriesLength >= MAX_16_BITS || lastDiskNumber >= MAX_16_BITS) {
       if (zip64 === false) {
         throw new Error(ERR_UNSUPPORTED_FORMAT);
       } else {
         zip64 = true;
       }
-    }
-    const commentLength = getLength(comment);
-    if (commentLength > MAX_16_BITS) {
-      throw new Error(ERR_INVALID_COMMENT);
+    } else if (zip64 === UNDEFINED_VALUE && zip64Entries) {
+      zip64 = true;
     }
     const endOfdirectoryRecord = createRecordWriter(zip64 ? ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH : END_OF_CENTRAL_DIR_LENGTH);
-    if (getLength(endOfdirectoryRecord.array) + commentLength > writer.availableSize) {
-      writer.availableSize = 0;
-      await writeData(writer, new Uint8Array());
+    if (exceedsAvailableSize(writer, getLength(endOfdirectoryRecord.array) + commentLength)) {
+      await writer.closeDisk();
     }
-    lastDiskNumber = writer.diskNumber;
+    lastDiskNumber = getDiskNumber(writer);
+    let diskFileEntriesLength = lastDiskNumber == directoryEnd.diskNumber ? directoryEnd.entriesLength : 0;
     if (zip64) {
-      endOfdirectoryRecord.uint32(ZIP64_END_OF_CENTRAL_DIR_SIGNATURE);
-      endOfdirectoryRecord.uint64(44);
-      endOfdirectoryRecord.uint16(45);
-      endOfdirectoryRecord.uint16(45);
-      endOfdirectoryRecord.uint32(lastDiskNumber);
-      endOfdirectoryRecord.uint32(diskNumber);
-      endOfdirectoryRecord.uint64(filesLength);
-      endOfdirectoryRecord.uint64(filesLength);
-      endOfdirectoryRecord.uint64(directoryDataLength);
-      endOfdirectoryRecord.uint64(directoryOffset);
-      endOfdirectoryRecord.uint32(ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE);
-      endOfdirectoryRecord.uint32(lastDiskNumber);
-      endOfdirectoryRecord.uint64(BigInt(zipWriter.offset) + BigInt(directoryDataLength) - BigInt(writer.diskOffset) - BigInt(writer.diskNumber ? zipWriter.initialOffset : 0));
-      endOfdirectoryRecord.uint32(lastDiskNumber + 1);
+      endOfdirectoryRecord.writeUint32(ZIP64_END_OF_CENTRAL_DIR_SIGNATURE);
+      endOfdirectoryRecord.writeUint64(44);
+      endOfdirectoryRecord.writeUint16(45);
+      endOfdirectoryRecord.writeUint16(45);
+      endOfdirectoryRecord.writeUint32(lastDiskNumber);
+      endOfdirectoryRecord.writeUint32(diskNumber);
+      endOfdirectoryRecord.writeUint64(diskFileEntriesLength);
+      endOfdirectoryRecord.writeUint64(fileEntriesLength);
+      endOfdirectoryRecord.writeUint64(directoryDataLength);
+      endOfdirectoryRecord.writeUint64(directoryOffset);
+      endOfdirectoryRecord.writeUint32(ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE);
+      endOfdirectoryRecord.writeUint32(lastDiskNumber);
+      endOfdirectoryRecord.writeUint64(BigInt(getSegmentOffset(zipWriter, writer)) + BigInt(directoryDataLength) + BigInt(signatureLength));
+      endOfdirectoryRecord.writeUint32(lastDiskNumber + 1);
       const supportZip64SplitFile = getOptionValue2(zipWriter, options, OPTION_SUPPORT_ZIP64_SPLIT_FILE, true);
       if (supportZip64SplitFile) {
         lastDiskNumber = MAX_16_BITS;
         diskNumber = MAX_16_BITS;
       }
-      filesLength = MAX_16_BITS;
+      diskFileEntriesLength = MAX_16_BITS;
+      fileEntriesLength = MAX_16_BITS;
       directoryOffset = MAX_32_BITS;
       directoryDataLength = MAX_32_BITS;
     }
-    endOfdirectoryRecord.uint32(END_OF_CENTRAL_DIR_SIGNATURE);
-    endOfdirectoryRecord.uint16(lastDiskNumber);
-    endOfdirectoryRecord.uint16(diskNumber);
-    endOfdirectoryRecord.uint16(filesLength);
-    endOfdirectoryRecord.uint16(filesLength);
-    endOfdirectoryRecord.uint32(directoryDataLength);
-    endOfdirectoryRecord.uint32(directoryOffset);
-    endOfdirectoryRecord.uint16(commentLength);
+    endOfdirectoryRecord.writeUint32(END_OF_CENTRAL_DIR_SIGNATURE);
+    endOfdirectoryRecord.writeUint16(lastDiskNumber);
+    endOfdirectoryRecord.writeUint16(diskNumber);
+    endOfdirectoryRecord.writeUint16(diskFileEntriesLength);
+    endOfdirectoryRecord.writeUint16(fileEntriesLength);
+    endOfdirectoryRecord.writeUint32(directoryDataLength);
+    endOfdirectoryRecord.writeUint32(directoryOffset);
+    endOfdirectoryRecord.writeUint16(commentLength);
     await writeData(writer, endOfdirectoryRecord.array);
     if (commentLength) {
       await writeData(writer, comment);
@@ -57990,35 +60204,190 @@ function gltText(key) {
   }
   function createRecordWriter(length) {
     const array = new Uint8Array(length);
-    const view = getDataView2(array);
+    const view = getDataView(array);
     let offset = 0;
     return {
       array,
-      uint8: (value) => {
+      writeUint8: (value) => {
         setUint8(view, offset, value);
         offset += 1;
       },
-      uint16: (value) => {
+      writeUint16: (value) => {
         setUint16(view, offset, value);
         offset += 2;
       },
-      uint32: (value) => {
+      writeUint32: (value) => {
         setUint32(view, offset, value);
         offset += 4;
       },
-      uint64: (value) => {
+      writeUint64: (value) => {
         setBigUint64(view, offset, BigInt(value));
         offset += 8;
       },
-      bytes: (value) => {
+      writeBytes: (value) => {
         arraySet(array, value, offset);
         offset += getLength(value);
       },
       skip: (count) => offset += count
     };
   }
-  function getSegmentOffset(zipWriter, writer) {
-    return zipWriter.offset - writer.diskOffset - (writer.diskNumber ? zipWriter.initialOffset : 0);
+  function getDiskNumber(writer) {
+    const { diskNumber = 0 } = writer;
+    return diskNumber;
+  }
+  function getDiskOffset2(writer) {
+    const { diskOffset = 0 } = writer;
+    return diskOffset;
+  }
+  function exceedsAvailableSize(writer, length) {
+    const { availableSize = INFINITY_VALUE } = writer;
+    return length > availableSize;
+  }
+  function getSegmentOffset(zipWriter, { diskNumber = 0, diskOffset = 0 }) {
+    return zipWriter.offset - diskOffset - (diskNumber ? zipWriter.initialOffset : 0);
+  }
+  async function startsWithSplitZipSignature2(reader) {
+    const signatureArray = await readUint8Array(reader, 0, SPLIT_ZIP_FILE_SIGNATURE_LENGTH);
+    return getUint322(getDataView(signatureArray), 0) == SPLIT_ZIP_FILE_SIGNATURE;
+  }
+  function removeExtraFieldZip64(rawExtraField) {
+    const rawExtraFieldView = getDataView(rawExtraField);
+    let offsetExtraField = 0;
+    while (offsetExtraField + 4 <= getLength(rawExtraField)) {
+      const size = 4 + getUint162(rawExtraFieldView, offsetExtraField + 2);
+      if (getUint162(rawExtraFieldView, offsetExtraField) == EXTRAFIELD_TYPE_ZIP64) {
+        return removeExtraFieldZip64(concat(
+          rawExtraField.subarray(0, offsetExtraField),
+          rawExtraField.subarray(Math.min(offsetExtraField + size, getLength(rawExtraField)))
+        ));
+      }
+      offsetExtraField += size;
+    }
+    return rawExtraField;
+  }
+  async function copyZipData(zipWriter, reader, entries, keptEntries, directoryOffset, compact, getEntryDataDescriptorLength2) {
+    const { writer } = zipWriter;
+    const entryPositions = /* @__PURE__ */ new Map();
+    if (writer.closeDisk || compact) {
+      const sortedEntries = Array.from(entries).sort((firstEntry, secondEntry) => getSourceOffset(reader, firstEntry) - getSourceOffset(reader, secondEntry));
+      const regionEnds = getRegionEnds(reader, sortedEntries, directoryOffset);
+      const keptEntrySet = new Set(keptEntries);
+      const localHeaderLengths = /* @__PURE__ */ new Map();
+      for (let indexEntry = 0; indexEntry < sortedEntries.length; indexEntry++) {
+        const entry = sortedEntries[indexEntry];
+        if (keptEntrySet.has(entry)) {
+          const sourceOffset = getSourceOffset(reader, entry);
+          const localHeaderLength = await getLocalHeaderLength(reader, sourceOffset);
+          if (localHeaderLength === UNDEFINED_VALUE) {
+            throw new Error(ERR_LOCAL_FILE_HEADER_NOT_FOUND);
+          }
+          let entryEnd = sourceOffset + localHeaderLength + entry.compressedSize;
+          if (entry.bitFlag.dataDescriptor) {
+            const dataDescriptorLength = await getEntryDataDescriptorLength2(reader, entryEnd, entry);
+            entryEnd = dataDescriptorLength === UNDEFINED_VALUE ? Math.max(entryEnd, regionEnds[indexEntry]) : entryEnd + dataDescriptorLength;
+          }
+          if (entryEnd > regionEnds[indexEntry]) {
+            throw new Error(ERR_OVERLAPPING_ENTRY);
+          }
+          regionEnds[indexEntry] = entryEnd;
+          localHeaderLengths.set(entry, localHeaderLength);
+        }
+      }
+      let copiedOffset = 0;
+      let lastPosition;
+      for (let indexEntry = 0; indexEntry < sortedEntries.length; indexEntry++) {
+        const entry = sortedEntries[indexEntry];
+        if (keptEntrySet.has(entry)) {
+          const sourceOffset = getSourceOffset(reader, entry);
+          if (sourceOffset < copiedOffset) {
+            entryPositions.set(entry, lastPosition);
+          } else {
+            if (!compact) {
+              await copyData(zipWriter, reader, copiedOffset, sourceOffset - copiedOffset);
+            }
+            if (writer.closeDisk && exceedsAvailableSize(writer, localHeaderLengths.get(entry))) {
+              await writer.closeDisk();
+            }
+            lastPosition = {
+              offset: getSegmentOffset(zipWriter, writer),
+              diskNumberStart: getDiskNumber(writer)
+            };
+            entryPositions.set(entry, lastPosition);
+            await copyData(zipWriter, reader, sourceOffset, regionEnds[indexEntry] - sourceOffset);
+            copiedOffset = regionEnds[indexEntry];
+          }
+        }
+      }
+      if (!compact) {
+        await copyData(zipWriter, reader, copiedOffset, directoryOffset - copiedOffset);
+      }
+    } else {
+      const baseOffset = zipWriter.offset;
+      await copyData(zipWriter, reader, 0, directoryOffset);
+      entries.forEach((entry) => entryPositions.set(entry, {
+        offset: baseOffset + getSourceOffset(reader, entry),
+        diskNumberStart: 0
+      }));
+    }
+    return entryPositions;
+  }
+  function getRegionEnds(reader, sortedEntries, directoryOffset) {
+    const regionEnds = new Array(sortedEntries.length);
+    let regionEnd = directoryOffset;
+    for (let indexEntry = sortedEntries.length - 1; indexEntry >= 0; indexEntry--) {
+      const sourceOffset = getSourceOffset(reader, sortedEntries[indexEntry]);
+      const nextEntry = sortedEntries[indexEntry + 1];
+      if (nextEntry && getSourceOffset(reader, nextEntry) > sourceOffset) {
+        regionEnd = Math.min(getSourceOffset(reader, nextEntry), directoryOffset);
+      }
+      regionEnds[indexEntry] = regionEnd;
+    }
+    return regionEnds;
+  }
+  async function copyData(zipWriter, reader, offset, size) {
+    if (size > 0) {
+      const { writer } = zipWriter;
+      let copiedLength = 0;
+      try {
+        await flushBufferedData(createReadable(reader, { offset, size }), writer, UNDEFINED_VALUE, (chunkLength) => copiedLength += chunkLength);
+      } catch (error) {
+        if (copiedLength) {
+          zipWriter.hasCorruptedEntries = true;
+          try {
+            error.corruptedEntry = true;
+          } catch {
+          }
+        }
+        throw error;
+      } finally {
+        writer.size += copiedLength;
+        zipWriter.offset += copiedLength;
+      }
+    }
+  }
+  async function getLocalHeaderLength(reader, offset) {
+    const headerArray = offset >= 0 && offset + HEADER_SIZE <= reader.size ? await readUint8Array(reader, offset, HEADER_SIZE) : EMPTY_UINT8_ARRAY;
+    if (getLength(headerArray) < HEADER_SIZE) {
+      return UNDEFINED_VALUE;
+    }
+    const headerView = getDataView(headerArray);
+    if (getUint322(headerView, 0) != LOCAL_FILE_HEADER_SIGNATURE) {
+      return UNDEFINED_VALUE;
+    }
+    return HEADER_SIZE + getUint162(headerView, HEADER_OFFSET_FILENAME_LENGTH + LOCAL_HEADER_COMMON_OFFSET) + getUint162(headerView, HEADER_OFFSET_EXTRAFIELD_LENGTH + LOCAL_HEADER_COMMON_OFFSET);
+  }
+  function getSourceOffset(reader, { offset, diskNumberStart }) {
+    return offset + (reader.getDiskOffset ? reader.getDiskOffset(diskNumberStart) : 0);
+  }
+  function getSplitZipSignatureArray() {
+    const signatureArray = new Uint8Array(SPLIT_ZIP_FILE_SIGNATURE_LENGTH);
+    setUint32(getDataView(signatureArray), 0, SPLIT_ZIP_FILE_SIGNATURE);
+    return signatureArray;
+  }
+  async function writeSplitZipSignature(zipWriter, writer) {
+    delete zipWriter.addSplitZipSignature;
+    await writeData(writer, getSplitZipSignatureArray());
+    zipWriter.offset += SPLIT_ZIP_FILE_SIGNATURE_LENGTH;
   }
   async function writeData(writer, array) {
     const { writable } = writer;
@@ -58047,7 +60416,8 @@ function gltText(key) {
   }
   function getTimeNTFS(date) {
     if (date) {
-      return (BigInt(date.getTime()) + BigInt(116444736e5)) * BigInt(1e4);
+      const timeNTFS = (BigInt(date.getTime()) + BigInt(116444736e5)) * BigInt(1e4);
+      return timeNTFS < MIN_NTFS_TIME ? MIN_NTFS_TIME : timeNTFS > MAX_NTFS_TIME ? MAX_NTFS_TIME : timeNTFS;
     }
   }
   function getTimeUnix(date) {
@@ -58063,8 +60433,33 @@ function gltText(key) {
     const result2 = options[name] === UNDEFINED_VALUE ? zipWriter.options[name] : options[name];
     return result2 === UNDEFINED_VALUE ? defaultValue : result2;
   }
+  function getDateOptionValue(zipWriter, options, name, defaultValue) {
+    const date = getOptionValue2(zipWriter, options, name, defaultValue);
+    if (date === null) {
+      return defaultValue;
+    }
+    if (date !== UNDEFINED_VALUE && (typeof date.getTime != FUNCTION_TYPE || Number.isNaN(date.getTime()))) {
+      throw new Error(ERR_INVALID_DATE);
+    }
+    return date;
+  }
+  function getFunctionOptionValue2(zipWriter, options, name) {
+    return checkFunctionOption(getOptionValue2(zipWriter, options, name));
+  }
+  function getNumberOptionValue(zipWriter, options, name, defaultValue) {
+    return toNumber(getOptionValue2(zipWriter, options, name, defaultValue));
+  }
   function getMaximumCompressedSize(uncompressedSize) {
     return uncompressedSize + 5 * (Math.floor(uncompressedSize / 16383) + 1);
+  }
+  function isCompressed(compressionMethod, level) {
+    return compressionMethod === UNDEFINED_VALUE ? level === UNDEFINED_VALUE || level > 0 : compressionMethod !== COMPRESSION_METHOD_STORE;
+  }
+  function getUint162(view, offset) {
+    return view.getUint16(offset, true);
+  }
+  function getUint322(view, offset) {
+    return view.getUint32(offset, true);
   }
   function setUint8(view, offset, value) {
     view.setUint8(offset, value);
@@ -58080,9 +60475,6 @@ function gltText(key) {
   }
   function arraySet(array, typedArray, offset) {
     array.set(typedArray, offset);
-  }
-  function getDataView2(array) {
-    return new DataView(array.buffer, array.byteOffset, array.byteLength);
   }
   function getLength(...arrayLikes) {
     let result2 = 0;
@@ -58104,36 +60496,39 @@ function gltText(key) {
   }) {
     const headerRecord = createRecordWriter(HEADER_SIZE - 4);
     const headerArray = headerRecord.array;
-    const headerView = getDataView2(headerArray);
-    headerRecord.uint16(version);
-    headerRecord.uint16(bitFlag);
-    headerRecord.uint16(compressionMethod);
+    const headerView = getDataView(headerArray);
+    headerRecord.writeUint16(version);
+    headerRecord.writeUint16(bitFlag);
+    headerRecord.writeUint16(compressionMethod);
     if (rawLastModDate === UNDEFINED_VALUE) {
       const dateArray = new Uint32Array(1);
-      const dateView = getDataView2(dateArray);
+      const dateView = getDataView(dateArray);
       setUint16(dateView, 0, (lastModDate.getHours() << 6 | lastModDate.getMinutes()) << 5 | lastModDate.getSeconds() / 2);
       setUint16(dateView, 2, (lastModDate.getFullYear() - 1980 << 4 | lastModDate.getMonth() + 1) << 5 | lastModDate.getDate());
       rawLastModDate = dateArray[0];
     }
-    headerRecord.uint32(rawLastModDate);
+    headerRecord.writeUint32(rawLastModDate);
     headerRecord.skip(4);
     if (zip64CompressedSize || compressedSize !== UNDEFINED_VALUE) {
-      headerRecord.uint32(zip64CompressedSize ? MAX_32_BITS : compressedSize);
+      headerRecord.writeUint32(zip64CompressedSize ? MAX_32_BITS : compressedSize);
     } else {
       headerRecord.skip(4);
     }
     if (zip64UncompressedSize || uncompressedSize !== UNDEFINED_VALUE) {
-      headerRecord.uint32(zip64UncompressedSize ? MAX_32_BITS : uncompressedSize);
+      headerRecord.writeUint32(zip64UncompressedSize ? MAX_32_BITS : uncompressedSize);
     } else {
       headerRecord.skip(4);
     }
-    headerRecord.uint16(getLength(rawFilename));
-    headerRecord.uint16(extraFieldLength);
+    headerRecord.writeUint16(getLength(rawFilename));
+    headerRecord.writeUint16(extraFieldLength);
     return {
       headerArray,
       headerView,
       rawLastModDate
     };
+  }
+  function isPrintableASCIIText(rawText) {
+    return rawText.every((characterCode) => characterCode >= MIN_PRINTABLE_ASCII_CHARACTER_CODE && characterCode <= MAX_PRINTABLE_ASCII_CHARACTER_CODE);
   }
   function getBitFlag(level, useUnicodeFileNames, dataDescriptor, encrypted, compressionMethod) {
     let bitFlag = 0;
@@ -58160,3028 +60555,1488 @@ function gltText(key) {
     return bitFlag;
   }
 
+  // node_modules/@zip.js/zip.js/lib/zip-core-base.js
+  init_io();
+  init_options();
+  init_configuration();
+  init_codec_registry();
+
+  // node_modules/@zip.js/zip.js/lib/core/compression-methods.js
+  init_constants();
+  init_configuration();
+  init_codec_registry();
+  init_zip_entry_stream();
+
   // node_modules/@zip.js/zip.js/lib/core/util/opfs-temp-stream.js
   var DEFAULT_THRESHOLD = 1024 * 1024;
+
+  // node_modules/@zip.js/zip.js/lib/core/util/blob-temp-stream.js
+  init_compatible_streams();
+  var DEFAULT_THRESHOLD2 = 1024 * 1024;
+
+  // node_modules/@zip.js/zip.js/lib/core/util/sync-access-handle-temp-stream.js
+  var DEFAULT_THRESHOLD3 = 1024 * 1024;
+  var READ_CHUNK_SIZE = 512 * 1024;
 
   // node_modules/@zip.js/zip.js/lib/zip-core-base.js
   var import_meta = {};
   try {
-    configure({ baseURI: import_meta.url });
+    setDefaultConfiguration({ baseURI: import_meta.url });
   } catch {
   }
 
+  // node_modules/@zip.js/zip.js/lib/zip-module-native.js
+  init_configuration();
+
   // node_modules/@zip.js/zip.js/lib/core/streams/zlib-js/zlib-streams.min.js
-  var { Uint8Array: x, Uint16Array: E, Int32Array: H, TransformStream: U, Math: N, Error: z, Array: v } = globalThis;
-  var Se = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15];
-  var Z = new x(0);
-  var Ve = new E(0);
+  var { Uint8Array: p, Uint16Array: g2, Int32Array: R, TransformStream: H, Math: O, Error: z, Array: k } = globalThis;
+  var pe = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15];
+  var Z = new p(0);
+  var qe = new g2(0);
   var de = [];
-  for (let e = 0; e < 6; e++) de.push(e, 0 == e ? 8 : 4);
+  for (let e2 = 0; e2 < 6; e2++) de.push(e2, 0 == e2 ? 8 : 4);
   de.push(0, 1);
-  var Ee = [];
-  for (let e = 0; e < 14; e++) Ee.push(e, 0 == e ? 4 : 2);
-  var ge = new E([0, 1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192, 256, 384, 512, 768, 1024, 1536, 2048, 3072, 4096, 6144, 8192, 12288, 16384, 24576]);
-  var Te = new E([0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 20, 24, 28, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 0]);
-  function M(e, t, n, r, i) {
+  var Se = [];
+  for (let e2 = 0; e2 < 14; e2++) Se.push(e2, 0 == e2 ? 4 : 2);
+  var Ee = new g2([0, 1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192, 256, 384, 512, 768, 1024, 1536, 2048, 3072, 4096, 6144, 8192, 12288, 16384, 24576]);
+  var ge = new g2([0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 20, 24, 28, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 0]);
+  function M(e2, t2, n2, r2, i) {
     if (0 == i) return;
-    let f = e instanceof x ? e : new x(e.buffer, e.byteOffset, e.byteLength), _ = n instanceof x ? n.subarray(r, r + i) : new x(n.buffer, n.byteOffset + r, i);
-    f.set(_, t);
+    let f2 = e2 instanceof p ? e2 : new p(e2.buffer, e2.byteOffset, e2.byteLength), l2 = n2 instanceof p ? n2.subarray(r2, r2 + i) : new p(n2.buffer, n2.byteOffset + r2, i);
+    f2.set(l2, t2);
   }
-  function je(e, t, n) {
-    0 != n && (e instanceof x ? e : new x(e.buffer, e.byteOffset, e.byteLength)).fill(0, t, t + n);
+  function Ve(e2, t2, n2) {
+    0 != n2 && (e2 instanceof p ? e2 : new p(e2.buffer, e2.byteOffset, e2.byteLength)).fill(0, t2, t2 + n2);
   }
-  function Je() {
-    return { next_in: Z, next_in_index: 0, avail_in: 0, total_in: 0, next_out: Z, next_out_index: 0, avail_out: 0, total_out: 0, msg: "", t: 0, i: 0, _: 0, l: void 0 };
+  function je() {
+    return { next_in: Z, next_in_index: 0, avail_in: 0, total_in: 0, next_out: Z, next_out_index: 0, avail_out: 0, total_out: 0, msg: "", t: 0, i: 0, l: 0, _: void 0 };
   }
-  function Qe(e, t) {
-    let n = 1 << t;
-    return { o: e, u: new x(n), h: n, k: t, v: 0, m: 0, p: 0, L: 0 };
+  function $e(e2, t2) {
+    let n2 = 1 << t2;
+    return { o: e2, u: new p(n2), h: n2, k: t2, m: 0, v: 0, p: 0, T: 0 };
   }
-  function te(e) {
-    let t = [];
-    for (let n = 0; n < e.length; n += 2) {
-      let r = e[n], i = e[n + 1];
-      for (let e2 = 0; e2 < i; e2++) t.push(r);
+  function te(e2) {
+    let t2 = [];
+    for (let n2 = 0; n2 < e2.length; n2 += 2) {
+      let r2 = e2[n2], i = e2[n2 + 1];
+      for (let e3 = 0; e3 < i; e3++) t2.push(r2);
     }
-    return new E(t);
+    return new g2(t2);
   }
   var ne = class {
-    constructor(e, t) {
-      this.M = e, this.Z = t, this.N = 0;
+    constructor(e2, t2) {
+      this.I = e2, this.M = t2, this.C = 0;
     }
   };
   var re = class {
-    constructor(e, t, n, r, i) {
-      this.W = e, this.j = t, this.D = n, this.S = r, this.$ = i;
+    constructor(e2, t2, n2, r2, i) {
+      this.Z = e2, this.W = t2, this.q = n2, this.O = r2, this.S = i;
     }
   };
-  function T_(e) {
-    return J_[e < -6 || e > 2 ? 9 : 2 - e] || "";
+  function D_(e2) {
+    return J_[e2 < -6 || e2 > 2 ? 9 : 2 - e2] || "";
   }
-  function Ae(e, t) {
+  function we(e2, t2) {
     try {
-      e.msg = T_(t);
-    } catch (n) {
-      e.msg = "zlib error " + String(t) + " (" + n + ")";
+      e2.msg = D_(t2);
+    } catch (n2) {
+      e2.msg = "zlib error " + String(t2) + " (" + n2 + ")";
     }
-    return t;
+    return t2;
   }
-  function e_(e, t) {
-    let n = e >>> 0, r = 0;
-    for (let e2 = 0; e2 < t; e2++) r = r << 1 | 1 & n, n >>>= 1;
-    return r;
+  function Qe(e2, t2) {
+    let n2 = e2 >>> 0, r2 = 0;
+    for (let e3 = 0; e3 < t2; e3++) r2 = r2 << 1 | 1 & n2, n2 >>>= 1;
+    return r2;
   }
-  function g2(e, t) {
-    e.q[e.T++] = t;
+  function T8(e2, t2) {
+    e2.D[e2.j++] = t2;
   }
-  function De(e, t) {
-    g2(e, 255 & t), g2(e, t >>> 8 & 255);
+  function Ae(e2, t2) {
+    T8(e2, 255 & t2), T8(e2, t2 >>> 8 & 255);
   }
-  function __(e, t, n) {
-    let r = 255 & n, i = 65535 & t, f = e.A + e.I;
-    return e.q[f] = 255 & i, e.q[f + 1] = i >>> 8 & 255, e.q[f + 2] = r, e.I += 3, i = i - 1 & 65535, e.B[t_[r] + ie + 1].U++, e.C[w_(i)].U++, e.I == e.X;
+  function e_(e2, t2, n2) {
+    let r2 = 255 & n2, i = 65535 & t2, f2 = e2.A + e2.N;
+    return e2.D[f2] = 255 & i, e2.D[f2 + 1] = i >>> 8 & 255, e2.D[f2 + 2] = r2, e2.N += 3, i = i - 1 & 65535, e2.H[__[r2] + ie + 1].R++, e2.J[y_(i)].R++, e2.N == e2.U;
   }
-  function ye(e, t) {
-    let n = 255 & t, r = e.A + e.I;
-    return e.q[r] = 0, e.q[r + 1] = 0, e.q[r + 2] = n, e.I += 3, e.B[n].U++, e.I == e.X;
+  function De(e2, t2) {
+    let n2 = 255 & t2, r2 = e2.A + e2.N;
+    return e2.D[r2] = 0, e2.D[r2 + 1] = 0, e2.D[r2 + 2] = n2, e2.N += 3, e2.H[n2].R++, e2.N == e2.U;
   }
-  function ve(e) {
-    return e.h - ae;
+  function ye(e2) {
+    return e2.h - ae;
   }
-  function w_(e) {
-    return e < 256 ? g_[e] : g_[256 + (e >> 7)];
+  function y_(e2) {
+    return e2 < 256 ? A_[e2] : A_[256 + (e2 >> 7)];
   }
-  function A_(e) {
-    let t = He + 7, n = 1 << t, r = (1 << t) - 1, i = N.floor((t + k - 1) / k), f = 1 << 8 + He;
-    return { ...Qe(e, 15), o: e, F: 42, H: 0, Y: void 0, O: 32767, P: t, R: n, J: r, K: i, V: new E(32768), G: new E(n), ee: f, q: new x(32768), te: 0, ne: 32768, T: 0, re: 0, ie: 0, fe: 0, _e: 0, le: 0, oe: -2, ue: 0, ae: 0, ce: 0, se: 0, de: 0, he: 0, we: 0, ke: 0, be: 0, ge: 0, ve: 0, me: 0, xe: 0, ye: 0, pe: new H(2 * we + 1), Le: new x(2 * we + 1), Me: new E(be + 1), I: 0, X: 0, Ee: Z, A: 0, ze: 0, Ze: 0, Ne: 8, We: 32768, je: 0, Qe: 0, De: 0, B: new v(le).fill(0).map(() => Q()), C: new v(2 * me + 1).fill(0).map(() => Q()), Se: new v(2 * oe + 1).fill(0).map(() => Q()), $e: E_(), qe: E_(), Te: E_() };
+  function v_(e2) {
+    let t2 = Ce + 7, n2 = 1 << t2, r2 = (1 << t2) - 1, i = O.floor((t2 + I - 1) / I), f2 = 1 << 8 + Ce;
+    return { ...$e(e2, 15), o: e2, Y: 42, P: 0, B: void 0, F: 32767, G: t2, V: n2, L: r2, X: i, $: new g2(32768), K: new g2(n2), ee: f2, D: new p(32768), te: 0, ne: 32768, j: 0, re: 0, ie: 0, fe: 0, le: 0, _e: 0, oe: -2, ae: 0, ue: 0, ce: 0, se: 0, he: 0, de: 0, we: 0, be: 0, ke: 0, ge: 0, me: 0, ve: 0, pe: 0, xe: 0, Te: new R(2 * Te + 1), ye: new p(2 * Te + 1), Ie: new g2(be + 1), N: 0, U: 0, Me: Z, A: 0, ze: 0, Ce: 0, Ze: 8, We: 32768, qe: 0, Oe: 0, Se: 0, H: new k(fe).fill(0).map(() => J()), J: new k(2 * me + 1).fill(0).map(() => J()), De: new k(2 * oe + 1).fill(0).map(() => J()), je: w_(), Ae: w_(), Qe: w_() };
   }
-  function D_(e) {
-    let t = [];
-    for (let n = 0; n < e.length; n += 2) {
-      let r = e[n], i = e[n + 1], f = Q();
-      f.Ae = r, f.Ie = i, t.push(f);
+  function I_(e2) {
+    let t2 = [];
+    for (let n2 = 0; n2 < e2.length; n2 += 2) {
+      let r2 = e2[n2], i = e2[n2 + 1], f2 = J();
+      f2.Ne = r2, f2.Re = i, t2.push(f2);
     }
-    return t;
+    return t2;
   }
-  function Q() {
-    return { U: 0, Ae: 0, Ue: 0, Ie: 0 };
+  function J() {
+    return { R: 0, Ne: 0, He: 0, Re: 0 };
   }
-  function E_() {
-    return new ne([], un(null, Z, 0, 0, 0));
+  function w_() {
+    return new ne([], bn(null, Z, 0, 0, 0));
   }
-  function un(e, t, n, r, i) {
-    return new re(e, t, n, r, i);
+  function bn(e2, t2, n2, r2, i) {
+    return new re(e2, t2, n2, r2, i);
   }
   function Q_() {
-    let e = new v(288).fill(0);
-    for (let t = 0; t <= 143; t++) e[t] = 8;
-    for (let t = 144; t <= 255; t++) e[t] = 9;
-    for (let t = 256; t <= 279; t++) e[t] = 7;
-    for (let t = 280; t <= 287; t++) e[t] = 8;
-    return e;
+    let e2 = new k(288).fill(0);
+    for (let t2 = 0; t2 <= 143; t2++) e2[t2] = 8;
+    for (let t2 = 144; t2 <= 255; t2++) e2[t2] = 9;
+    for (let t2 = 256; t2 <= 279; t2++) e2[t2] = 7;
+    for (let t2 = 280; t2 <= 287; t2++) e2[t2] = 8;
+    return e2;
   }
-  function y_(e) {
-    let { code: t, length: n } = cn(e), r = new E(2 * e.length), i = 0;
-    for (let f = 0; f < e.length; f++) {
-      let e2 = n[f] || 0, _ = t[f] || 0;
-      r[i++] = e2 ? e_(_, e2) : 0, r[i++] = e2;
+  function k_(e2) {
+    let { code: t2, length: n2 } = sn(e2), r2 = new g2(2 * e2.length), i = 0;
+    for (let f2 = 0; f2 < e2.length; f2++) {
+      let e3 = n2[f2] || 0, l2 = t2[f2] || 0;
+      r2[i++] = e3 ? Qe(l2, e3) : 0, r2[i++] = e3;
     }
-    return new E(r);
+    return new g2(r2);
   }
-  function $_(e, t, n) {
-    let r = 0;
-    for (let n2 = 0; n2 < e.length; n2++) {
-      let i2 = t[n2] ? 1 << t[n2] : 1, f = e[n2] + i2 - 1;
-      f > r && (r = f);
+  function et(e2, t2, n2) {
+    let r2 = 0;
+    for (let n3 = 0; n3 < e2.length; n3++) {
+      let i2 = t2[n3] ? 1 << t2[n3] : 1, f3 = e2[n3] + i2 - 1;
+      f3 > r2 && (r2 = f3);
     }
-    r < n && (r = n);
-    let i = new x(r + 1);
-    for (let n2 = 0; n2 <= r; n2++) for (let r2 = 0; r2 < e.length; r2++) {
-      let f = t[r2] ? 1 << t[r2] : 1, _ = e[r2];
-      if (n2 >= _ && n2 <= _ + f - 1) {
-        i[n2] = r2;
+    r2 < n2 && (r2 = n2);
+    let i = new p(r2 + 1);
+    for (let n3 = 0; n3 <= r2; n3++) for (let r3 = 0; r3 < e2.length; r3++) {
+      let f3 = t2[r3] ? 1 << t2[r3] : 1, l2 = e2[r3];
+      if (n3 >= l2 && n3 <= l2 + f3 - 1) {
+        i[n3] = r3;
         break;
       }
     }
-    return i;
-  }
-  function et(e, t) {
-    let n = 0;
-    for (let r2 = 0; r2 < e.length; r2++) {
-      let i = t[r2] ? 1 << t[r2] : 1, f = e[r2] + i - 1;
-      f > n && (n = f);
+    let f2 = 0;
+    for (let n3 = 0; n3 < e2.length - 1; n3++) {
+      let r3 = t2[n3] ? 1 << t2[n3] : 1, i2 = e2[n3] + r3 - 1;
+      i2 > f2 && (f2 = i2);
     }
-    let r = new x(n + 1);
-    for (let i = 0; i <= n; i++) for (let n2 = 0; n2 < e.length; n2++) {
-      let f = t[n2] ? 1 << t[n2] : 1, _ = e[n2];
-      if (i >= _ && i <= _ + f - 1) {
-        r[i] = n2;
+    return i[f2] = e2.length - 1, i;
+  }
+  function _t(e2, t2) {
+    let n2 = 0;
+    for (let r3 = 0; r3 < e2.length; r3++) {
+      let i = t2[r3] ? 1 << t2[r3] : 1, f2 = e2[r3] + i - 1;
+      f2 > n2 && (n2 = f2);
+    }
+    let r2 = new p(n2 + 1);
+    for (let i = 0; i <= n2; i++) for (let n3 = 0; n3 < e2.length; n3++) {
+      let f2 = t2[n3] ? 1 << t2[n3] : 1, l2 = e2[n3];
+      if (i >= l2 && i <= l2 + f2 - 1) {
+        r2[i] = n3;
         break;
       }
     }
-    return r;
+    return r2;
   }
-  function _t(e) {
-    let t = new x(512), n = e.length - 1;
-    for (let r = 0; r < 256; r++) t[r] = r <= n ? e[r] : e[n];
-    for (let r = 256; r <= n; r++) {
-      let n2 = r >> 7;
-      t[256 + (n2 > 255 ? 255 : n2)] = e[r];
+  function tt(e2) {
+    let t2 = new p(512), n2 = e2.length - 1;
+    for (let r2 = 0; r2 < 256; r2++) t2[r2] = r2 <= n2 ? e2[r2] : e2[n2];
+    for (let r2 = 256; r2 <= n2; r2++) {
+      let n3 = r2 >> 7;
+      t2[256 + (n3 > 255 ? 255 : n3)] = e2[r2];
     }
-    for (let e2 = 257; e2 < 512; e2++) 0 == t[e2] && (t[e2] = t[e2 - 1]);
-    return t;
+    for (let e3 = 257; e3 < 512; e3++) 0 == t2[e3] && (t2[e3] = t2[e3 - 1]);
+    return t2;
   }
-  function cn(e) {
-    let t = N.max(...e), n = new v(t + 1).fill(0);
-    for (let t2 of e) t2 > 0 && n[t2]++;
-    let r = new v(e.length).fill(0), i = new v(t + 1).fill(0), f = 0;
-    for (let e2 = 1; e2 <= t; e2++) f = f + n[e2 - 1] << 1, i[e2] = f;
-    for (let t2 = 0; t2 < e.length; t2++) {
-      let n2 = e[t2];
-      0 != n2 && (r[t2] = i[n2]++);
+  function sn(e2) {
+    let t2 = O.max(...e2), n2 = new k(t2 + 1).fill(0);
+    for (let t3 of e2) t3 > 0 && n2[t3]++;
+    let r2 = new k(e2.length).fill(0), i = new k(t2 + 1).fill(0), f2 = 0;
+    for (let e3 = 1; e3 <= t2; e3++) f2 = f2 + n2[e3 - 1] << 1, i[e3] = f2;
+    for (let t3 = 0; t3 < e2.length; t3++) {
+      let n3 = e2[t3];
+      0 != n3 && (r2[t3] = i[n3]++);
     }
-    return { code: r, length: e };
+    return { code: r2, length: e2 };
   }
-  var He = 8;
-  var k = 3;
-  var _e = 258;
-  var ae = _e + k + 1;
+  var Ce = 8;
+  var I = 3;
+  var ee = 258;
+  var ae = ee + I + 1;
+  var nt = 4096;
   var Ue = 16;
-  var Be = _e;
-  var dn = 29;
+  var He = ee;
+  var hn = 29;
   var ie = 256;
-  var we = ie + 1 + dn;
+  var Te = ie + 1 + hn;
   var me = 30;
   var oe = 19;
-  var le = 2 * we + 1;
+  var fe = 2 * Te + 1;
   var be = 15;
-  var tt = 9;
-  var nt = 255;
-  var rt = 32;
-  var at = 4;
-  var Ie = 256;
-  var n_ = 16;
-  var r_ = 17;
-  var a_ = 18;
-  var it = 0;
-  var v_ = 1;
-  var ot = 2;
-  var $ = -1;
+  var rt = 9;
+  var at = 255;
+  var it = 32;
+  var ot = 4;
+  var ve = 256;
+  var t_ = 16;
+  var n_ = 17;
+  var r_ = 18;
+  var ft = 0;
+  var N_ = 1;
+  var lt = 2;
+  var Q = -1;
   var J_ = ["need dictionary", "stream end", "", "file error", "stream error", "data error", "insufficient memory", "buffer error", ""];
-  var i_ = te(de);
-  var o_ = te(Ee);
-  var Fe = new E(19);
-  Fe[16] = 2, Fe[17] = 3, Fe[18] = 7;
-  var mn = y_(Q_());
-  var bn = y_(new v(30).fill(5));
-  var Ze = D_(mn);
-  var I_ = D_(bn);
-  var t_ = $_(Te, i_, _e);
-  var g_ = _t(et(ge, o_));
-  function Pe(e) {
-    return e % 65521 >>> 0;
-  }
-  function se(e, t, n) {
-    if (void 0 === t || void 0 === n) return 1;
-    let r = e >>> 16 & 65535;
-    if (e &= 65535, 1 == n) return (e += t[0]) >= 65521 && (e -= 65521), r += e, r >= 65521 && (r -= 65521), (r << 16 | e) >>> 0;
-    if (n < 16) {
-      for (let i = 0; i < n; i++) r += e += t[i];
-      return e >= 65521 && (e -= 65521), r = Pe(r), (r << 16 | e) >>> 0;
-    }
-    for (; n >= 5552; ) {
-      n -= 5552;
-      let i = N.floor(347);
+  var a_ = te(de);
+  var i_ = te(Se);
+  var Be = new g2(19);
+  Be[16] = 2, Be[17] = 3, Be[18] = 7;
+  var xn = k_(Q_());
+  var pn = k_(new k(30).fill(5));
+  var Fe = I_(xn);
+  var R_ = I_(pn);
+  var __ = et(ge, a_, ee);
+  var A_ = tt(_t(Ee, i_));
+  function se(e2, t2, n2) {
+    if (void 0 === t2 || void 0 === n2) return 1;
+    let r2 = 65535 & e2, i = e2 >>> 16 & 65535, f2 = 0;
+    for (; n2 > 0; ) {
+      let e3 = n2 > 2e3 ? 2e3 : n2;
+      n2 -= e3;
       do {
-        for (let n2 = 0; n2 < 16; n2++) r += e += t[n2];
-        t = t.subarray(16);
-      } while (--i);
-      e = Pe(e), r = Pe(r);
+        r2 = r2 + t2[f2++] | 0, i = i + r2 | 0;
+      } while (--e3);
+      r2 %= 65521, i %= 65521;
     }
-    if (n) {
-      for (; n >= 16; ) {
-        n -= 16;
-        for (let n2 = 0; n2 < 16; n2++) r += e += t[n2];
-        t = t.subarray(16);
-      }
-      for (let i = 0; i < n; i++) r += e += t[i];
-      e = Pe(e), r = Pe(r);
-    }
-    return (r << 16 | e) >>> 0;
+    return (i << 16 | r2) >>> 0;
   }
-  var Me = [[], [], [], [], [], [], [], []];
-  for (let e = 0; e < 256; e++) {
-    let t = e;
-    for (let e2 = 0; e2 < 8; e2++) t = 1 & t ? 3988292384 ^ t >>> 1 : t >>> 1;
-    Me[0][e] = t;
+  var Ze = [[], [], [], [], [], [], [], []];
+  for (let e2 = 0; e2 < 256; e2++) {
+    let t2 = e2;
+    for (let e3 = 0; e3 < 8; e3++) t2 = 1 & t2 ? 3988292384 ^ t2 >>> 1 : t2 >>> 1;
+    Ze[0][e2] = t2;
   }
-  for (let e = 0; e < 256; e++) for (let t = 1; t < 8; t++) {
-    let n = Me[t - 1][e];
-    Me[t][e] = n >>> 8 ^ Me[0][255 & n];
+  for (let e2 = 0; e2 < 256; e2++) for (let t2 = 1; t2 < 8; t2++) {
+    let n2 = Ze[t2 - 1][e2];
+    Ze[t2][e2] = n2 >>> 8 ^ Ze[0][255 & n2];
   }
-  var [lt, sn, hn, xn, pn, Sn, En, gn] = Me;
-  function W(e = 0, t, n) {
-    if (!t) return 0;
-    void 0 === n && (n = t.length);
-    let r = 0 | ~e, i = 0;
-    if ((n = N.min(n, t.length)) >= 8) {
-      let e2 = new DataView(t.buffer, t.byteOffset, n), f = n - 8;
-      for (; i <= f; i += 8) {
-        let t2 = r ^ e2.getInt32(i, true), n2 = e2.getInt32(i + 4, true);
-        r = gn[255 & t2] ^ En[t2 >>> 8 & 255] ^ Sn[t2 >>> 16 & 255] ^ pn[t2 >>> 24 & 255] ^ xn[255 & n2] ^ hn[n2 >>> 8 & 255] ^ sn[n2 >>> 16 & 255] ^ lt[n2 >>> 24 & 255];
+  var [ut, Sn, En, gn, Tn, wn, An, Dn] = Ze;
+  function W(e2 = 0, t2, n2) {
+    if (!t2) return 0;
+    void 0 === n2 && (n2 = t2.length);
+    let r2 = 0 | ~e2, i = 0;
+    if ((n2 = O.min(n2, t2.length)) >= 8) {
+      let e3 = new DataView(t2.buffer, t2.byteOffset, n2), f2 = n2 - 8;
+      for (; i <= f2; i += 8) {
+        let t3 = r2 ^ e3.getInt32(i, true), n3 = e3.getInt32(i + 4, true);
+        r2 = Dn[255 & t3] ^ An[t3 >>> 8 & 255] ^ wn[t3 >>> 16 & 255] ^ Tn[t3 >>> 24 & 255] ^ gn[255 & n3] ^ En[n3 >>> 8 & 255] ^ Sn[n3 >>> 16 & 255] ^ ut[n3 >>> 24 & 255];
       }
     }
-    for (; i < n; i++) r = r >>> 8 ^ lt[255 & (r ^ t[i])];
-    return (4294967295 ^ r) >>> 0;
+    for (; i < n2; i++) r2 = r2 >>> 8 ^ ut[255 & (r2 ^ t2[i])];
+    return (4294967295 ^ r2) >>> 0;
   }
-  function st(e) {
-    16 == e.L ? (De(e, e.p), e.p = 0, e.L = 0) : e.L >= 8 && (g2(e, e.p), e.p >>= 8, e.L -= 8);
+  function xt(e2) {
+    16 == e2.T ? (Ae(e2, e2.p), e2.p = 0, e2.T = 0) : e2.T >= 8 && (T8(e2, e2.p), e2.p >>= 8, e2.T -= 8);
   }
-  function ht(e) {
-    e.L > 8 ? De(e, e.p) : e.L > 0 && g2(e, e.p), e.ze = 1 + (e.L - 1 & 7), e.p = 0, e.L = 0;
+  function pt(e2) {
+    e2.T > 8 ? Ae(e2, e2.p) : e2.T > 0 && T8(e2, e2.p), e2.ze = 1 + (e2.T - 1 & 7), e2.p = 0, e2.T = 0;
   }
-  function Tn(e, t, n) {
-    let r, i, f = [], _ = 0;
-    for (r = 1; r <= be; r++) _ = _ + n[r - 1] << 1, f[r] = _;
-    for (i = 0; i <= t; i++) {
-      let t2 = e[i].Ie;
-      0 != t2 && (e[i].Ae = e_(f[t2]++, t2));
+  function yn(e2, t2, n2) {
+    let r2, i, f2 = [], l2 = 0;
+    for (r2 = 1; r2 <= be; r2++) l2 = l2 + n2[r2 - 1] << 1, f2[r2] = l2;
+    for (i = 0; i <= t2; i++) {
+      let t3 = e2[i].Re;
+      0 != t3 && (e2[i].Ne = Qe(f2[t3]++, t3));
     }
   }
-  function L(e, t, n) {
-    e.L > Ue - n ? (e.p = 65535 & (e.p | t << e.L), De(e, e.p), e.p = t >> Ue - e.L & 65535, e.L += n - Ue) : (e.p = 65535 & (e.p | t << e.L), e.L += n);
+  function C(e2, t2, n2) {
+    e2.T > Ue - n2 ? (e2.p = 65535 & (e2.p | t2 << e2.T), Ae(e2, e2.p), e2.p = t2 >> Ue - e2.T & 65535, e2.T += n2 - Ue) : (e2.p = 65535 & (e2.p | t2 << e2.T), e2.T += n2);
   }
-  function xt(e) {
-    for (let t = 0; t < e.B.length; t++) e.B[t].U = 0;
-    for (let t = 0; t < e.C.length; t++) e.C[t].U = 0;
-    for (let t = 0; t < e.Se.length; t++) e.Se[t].U = 0;
-    e.B[Ie].U = 1, e.ie = e.fe = 0, e.I = e._e = 0;
+  function St(e2) {
+    for (let t2 = 0; t2 < e2.H.length; t2++) e2.H[t2].R = 0;
+    for (let t2 = 0; t2 < e2.J.length; t2++) e2.J[t2].R = 0;
+    for (let t2 = 0; t2 < e2.De.length; t2++) e2.De[t2].R = 0;
+    e2.H[ve].R = 1, e2.ie = e2.fe = 0, e2.N = e2.le = 0;
   }
-  function pt(e) {
-    if (e.B && e.B.length >= le) for (let t = 0; t < le; t++) e.B[t] = Q();
+  function Et(e2) {
+    if (e2.H && e2.H.length >= fe) for (let t2 = 0; t2 < fe; t2++) e2.H[t2] = J();
     else {
-      e.B = [];
-      for (let t = 0; t < le; t++) e.B.push(Q());
+      e2.H = [];
+      for (let t2 = 0; t2 < fe; t2++) e2.H.push(J());
     }
-    if (e.C && e.C.length >= 2 * me + 1) for (let t = 0; t < 2 * me + 1; t++) e.C[t] = Q();
+    if (e2.J && e2.J.length >= 2 * me + 1) for (let t2 = 0; t2 < 2 * me + 1; t2++) e2.J[t2] = J();
     else {
-      e.C = [];
-      for (let t = 0; t < 2 * me + 1; t++) e.C.push(Q());
+      e2.J = [];
+      for (let t2 = 0; t2 < 2 * me + 1; t2++) e2.J.push(J());
     }
-    if (e.Se && e.Se.length >= 2 * oe + 1) for (let t = 0; t < 2 * oe + 1; t++) e.Se[t] = Q();
+    if (e2.De && e2.De.length >= 2 * oe + 1) for (let t2 = 0; t2 < 2 * oe + 1; t2++) e2.De[t2] = J();
     else {
-      e.Se = [];
-      for (let t = 0; t < 2 * oe + 1; t++) e.Se.push(Q());
+      e2.De = [];
+      for (let t2 = 0; t2 < 2 * oe + 1; t2++) e2.De.push(J());
     }
-    e.$e = new ne(e.B, new re(Ze, i_, ie + 1, we, be)), e.qe = new ne(e.C, new re(I_, o_, 0, me, be)), e.Te = new ne(e.Se, new re(null, Fe, 0, oe, 7)), e.p = 0, e.L = 0, e.ze = 0, xt(e);
+    e2.je = new ne(e2.H, new re(Fe, a_, ie + 1, Te, be)), e2.Ae = new ne(e2.J, new re(R_, i_, 0, me, be)), e2.Qe = new ne(e2.De, new re(null, Be, 0, oe, 7)), e2.p = 0, e2.T = 0, e2.ze = 0, St(e2);
   }
   var he = 1;
-  function wn(e, t, n) {
-    return n = e.pe[he], e.pe[he] = e.pe[e.Qe--], k_(e, t, he), n;
+  function vn(e2, t2, n2) {
+    return n2 = e2.Te[he], e2.Te[he] = e2.Te[e2.Oe--], z_(e2, t2, he), n2;
   }
-  function ct(e, t, n, r) {
-    return e[t].U < e[n].U || e[t].U == e[n].U && r[t] <= r[n];
+  function mt(e2, t2, n2, r2) {
+    return e2[t2].R < e2[n2].R || e2[t2].R == e2[n2].R && r2[t2] <= r2[n2];
   }
-  function k_(e, t, n) {
-    let r = e.pe[n], i = n << 1;
-    for (; i <= e.Qe && (i < e.Qe && ct(t, e.pe[i + 1], e.pe[i], e.Le) && i++, !ct(t, r, e.pe[i], e.Le)); ) e.pe[n] = e.pe[i], n = i, i <<= 1;
-    e.pe[n] = r;
+  function z_(e2, t2, n2) {
+    let r2 = e2.Te[n2], i = n2 << 1;
+    for (; i <= e2.Oe && (i < e2.Oe && mt(t2, e2.Te[i + 1], e2.Te[i], e2.ye) && i++, !mt(t2, r2, e2.Te[i], e2.ye)); ) e2.Te[n2] = e2.Te[i], n2 = i, i <<= 1;
+    e2.Te[n2] = r2;
   }
-  function An(e, t) {
-    let n, r, i, f, _, l, o = t.M, u = t.N, a = t.Z.W, c = t.Z.j, s = t.Z.D, d = t.Z.$, h = 0;
-    for (f = 0; f <= be; f++) e.Me[f] = 0;
-    for (o[e.pe[e.De]].Ie = 0, n = e.De + 1; n < le; n++) r = e.pe[n], f = o[o[r].Ue].Ie + 1, f > d && (f = d, h++), o[r].Ie = f, !(r > u) && (e.Me[f]++, _ = 0, r >= s && (_ = c[r - s]), l = o[r].U, e.ie += l * (f + _), a && (e.fe += l * (a[r].Ie + _)));
-    if (0 != h) {
+  function In(e2, t2) {
+    let n2, r2, i, f2, l2, _, o2 = t2.I, a2 = t2.C, u = t2.M.Z, c2 = t2.M.W, s2 = t2.M.q, h = t2.M.S, d = 0;
+    for (f2 = 0; f2 <= be; f2++) e2.Ie[f2] = 0;
+    for (o2[e2.Te[e2.Se]].Re = 0, n2 = e2.Se + 1; n2 < fe; n2++) r2 = e2.Te[n2], f2 = o2[o2[r2].He].Re + 1, f2 > h && (f2 = h, d++), o2[r2].Re = f2, !(r2 > a2) && (e2.Ie[f2]++, l2 = 0, r2 >= s2 && (l2 = c2[r2 - s2]), _ = o2[r2].R, e2.ie += _ * (f2 + l2), u && (e2.fe += _ * (u[r2].Re + l2)));
+    if (0 != d) {
       do {
-        for (f = d - 1; 0 == e.Me[f]; ) f--;
-        e.Me[f]--, e.Me[f + 1] += 2, e.Me[d]--, h -= 2;
-      } while (h > 0);
-      for (f = d; 0 != f; f--) for (r = e.Me[f]; 0 != r; ) i = e.pe[--n], !(i > u) && (o[i].Ie != f && (e.ie += (f - o[i].Ie) * o[i].U, o[i].Ie = f), r--);
+        for (f2 = h - 1; 0 == e2.Ie[f2]; ) f2--;
+        e2.Ie[f2]--, e2.Ie[f2 + 1] += 2, e2.Ie[h]--, d -= 2;
+      } while (d > 0);
+      for (f2 = h; 0 != f2; f2--) for (r2 = e2.Ie[f2]; 0 != r2; ) i = e2.Te[--n2], !(i > a2) && (o2[i].Re != f2 && (e2.ie += (f2 - o2[i].Re) * o2[i].R, o2[i].Re = f2), r2--);
     }
   }
-  function N_(e, t) {
-    let n, r, i, f = t.M, _ = t.Z.W, l = t.Z.S, o = -1;
-    for (e.Qe = 0, e.De = le, n = 0; n < l; n++) 0 != f[n].U ? (e.pe[++e.Qe] = o = n, e.Le[n] = 0) : f[n].Ie = 0;
-    for (; e.Qe < 2; ) i = e.pe[++e.Qe] = o < 2 ? ++o : 0, f[i].U = 1, e.Le[i] = 0, e.ie--, _ && (e.fe -= _[i].Ie);
-    for (t.N = o, n = N.floor(e.Qe / 2); n >= 1; n--) k_(e, f, n);
-    i = l;
+  function O_(e2, t2) {
+    let n2, r2, i, f2 = t2.I, l2 = t2.M.Z, _ = t2.M.O, o2 = -1;
+    for (e2.Oe = 0, e2.Se = fe, n2 = 0; n2 < _; n2++) 0 != f2[n2].R ? (e2.Te[++e2.Oe] = o2 = n2, e2.ye[n2] = 0) : f2[n2].Re = 0;
+    for (; e2.Oe < 2; ) i = e2.Te[++e2.Oe] = o2 < 2 ? ++o2 : 0, f2[i].R = 1, e2.ye[i] = 0, e2.ie--, l2 && (e2.fe -= l2[i].Re);
+    for (t2.C = o2, n2 = O.floor(e2.Oe / 2); n2 >= 1; n2--) z_(e2, f2, n2);
+    i = _;
     do {
-      n = wn(e, f, n), r = e.pe[he], e.pe[--e.De] = n, e.pe[--e.De] = r, f[i].U = f[n].U + f[r].U, e.Le[i] = (e.Le[n] >= e.Le[r] ? e.Le[n] : e.Le[r]) + 1, f[n].Ue = f[r].Ue = i, e.pe[he] = i++, k_(e, f, he);
-    } while (e.Qe >= 2);
-    e.pe[--e.De] = e.pe[he], An(e, t), Tn(f, t.N, e.Me);
+      n2 = vn(e2, f2, n2), r2 = e2.Te[he], e2.Te[--e2.Se] = n2, e2.Te[--e2.Se] = r2, f2[i].R = f2[n2].R + f2[r2].R, e2.ye[i] = (e2.ye[n2] >= e2.ye[r2] ? e2.ye[n2] : e2.ye[r2]) + 1, f2[n2].He = f2[r2].He = i, e2.Te[he] = i++, z_(e2, f2, he);
+    } while (e2.Oe >= 2);
+    e2.Te[--e2.Se] = e2.Te[he], In(e2, t2), yn(f2, t2.C, e2.Ie);
   }
-  function dt(e, t, n) {
-    let r, i, f = -1, _ = t[0].Ie, l = 0, o = 7, u = 4;
-    for (0 == _ && (o = 138, u = 3), t[n + 1].Ie = 65535, r = 0; r <= n; r++) i = _, _ = t[r + 1].Ie, !(++l < o && i == _) && (l < u ? e.Se[i].U += l : 0 != i ? (i != f && e.Se[i].U++, e.Se[n_].U++) : l <= 10 ? e.Se[r_].U++ : e.Se[a_].U++, l = 0, f = i, 0 == _ ? (o = 138, u = 3) : i == _ ? (o = 6, u = 3) : (o = 7, u = 4));
+  function bt(e2, t2, n2) {
+    let r2, i, f2 = -1, l2 = t2[0].Re, _ = 0, o2 = 7, a2 = 4;
+    for (0 == l2 && (o2 = 138, a2 = 3), t2[n2 + 1].Re = 65535, r2 = 0; r2 <= n2; r2++) i = l2, l2 = t2[r2 + 1].Re, !(++_ < o2 && i == l2) && (_ < a2 ? e2.De[i].R += _ : 0 != i ? (i != f2 && e2.De[i].R++, e2.De[t_].R++) : _ <= 10 ? e2.De[n_].R++ : e2.De[r_].R++, _ = 0, f2 = i, 0 == l2 ? (o2 = 138, a2 = 3) : i == l2 ? (o2 = 6, a2 = 3) : (o2 = 7, a2 = 4));
   }
-  function mt(e, t, n) {
-    let r, i = -1, f = t[0].Ie, _ = 0, l = 7, o = 4;
-    0 == f && (l = 138, o = 3);
-    for (let u = 0; u <= n; u++) if (r = f, f = t[u + 1].Ie, !(++_ < l && r == f)) {
-      if (_ < o) do {
-        L(e, e.Se[r].Ae, e.Se[r].Ie);
-      } while (0 != --_);
-      else 0 != r ? (r != i && (L(e, e.Se[r].Ae, e.Se[r].Ie), _--), L(e, e.Se[n_].Ae, e.Se[n_].Ie), L(e, _ - 3, 2)) : _ <= 10 ? (L(e, e.Se[r_].Ae, e.Se[r_].Ie), L(e, _ - 3, 3)) : (L(e, e.Se[a_].Ae, e.Se[a_].Ie), L(e, _ - 11, 7));
-      _ = 0, i = r, 0 == f ? (l = 138, o = 3) : r == f ? (l = 6, o = 3) : (l = 7, o = 4);
+  function st(e2, t2, n2) {
+    let r2, i = -1, f2 = t2[0].Re, l2 = 0, _ = 7, o2 = 4;
+    0 == f2 && (_ = 138, o2 = 3);
+    for (let a2 = 0; a2 <= n2; a2++) if (r2 = f2, f2 = t2[a2 + 1].Re, !(++l2 < _ && r2 == f2)) {
+      if (l2 < o2) do {
+        C(e2, e2.De[r2].Ne, e2.De[r2].Re);
+      } while (0 != --l2);
+      else 0 != r2 ? (r2 != i && (C(e2, e2.De[r2].Ne, e2.De[r2].Re), l2--), C(e2, e2.De[t_].Ne, e2.De[t_].Re), C(e2, l2 - 3, 2)) : l2 <= 10 ? (C(e2, e2.De[n_].Ne, e2.De[n_].Re), C(e2, l2 - 3, 3)) : (C(e2, e2.De[r_].Ne, e2.De[r_].Re), C(e2, l2 - 11, 7));
+      l2 = 0, i = r2, 0 == f2 ? (_ = 138, o2 = 3) : r2 == f2 ? (_ = 6, o2 = 3) : (_ = 7, o2 = 4);
     }
   }
-  function Dn(e) {
-    let t;
-    for (dt(e, e.B, e.$e.N), dt(e, e.C, e.qe.N), N_(e, e.Te), t = oe - 1; t >= 3 && 0 == e.Se[Se[t]].Ie; t--) ;
-    return e.ie += 3 * (t + 1) + 5 + 5 + 4, t;
+  function kn(e2) {
+    let t2;
+    for (bt(e2, e2.H, e2.je.C), bt(e2, e2.J, e2.Ae.C), O_(e2, e2.Qe), t2 = oe - 1; t2 >= 3 && 0 == e2.De[pe[t2]].Re; t2--) ;
+    return e2.ie += 3 * (t2 + 1) + 5 + 5 + 4, t2;
   }
-  function yn(e, t, n, r) {
+  function Nn(e2, t2, n2, r2) {
     let i;
-    for (L(e, t - 257, 5), L(e, n - 1, 5), L(e, r - 4, 4), i = 0; i < r; i++) L(e, e.Se[Se[i]].Ie, 3);
-    mt(e, e.B, t - 1), mt(e, e.C, n - 1);
+    for (C(e2, t2 - 257, 5), C(e2, n2 - 1, 5), C(e2, r2 - 4, 4), i = 0; i < r2; i++) C(e2, e2.De[pe[i]].Re, 3);
+    st(e2, e2.H, t2 - 1), st(e2, e2.J, n2 - 1);
   }
-  function Xe(e, t, n, r, i = 0) {
-    L(e, (it << 1) + r, 3), ht(e), De(e, n), De(e, ~n), n && t && M(e.q, e.T, t, i, n), e.T += n;
+  function Pe(e2, t2, n2, r2, i = 0) {
+    C(e2, (ft << 1) + r2, 3), pt(e2), Ae(e2, n2), Ae(e2, ~n2), n2 && t2 && M(e2.D, e2.j, t2, i, n2), e2.j += n2;
   }
-  function St(e) {
-    st(e);
+  function gt(e2) {
+    xt(e2);
   }
-  function Et(e) {
-    L(e, v_ << 1, 3), L(e, Ze[Ie].Ae, Ze[Ie].Ie), st(e);
+  function Tt(e2) {
+    C(e2, N_ << 1, 3), C(e2, Fe[ve].Ne, Fe[ve].Re), xt(e2);
   }
-  function bt(e, t, n) {
-    let r, i, f, _, l = 0;
-    if (0 != e.I) do {
-      r = 255 & e.Ee[l], r += (255 & e.Ee[l + 1]) << 8, i = e.Ee[l + 2], l += 3, 0 == r ? L(e, t[i].Ae, t[i].Ie) : (f = t_[i], L(e, t[f + ie + 1].Ae, t[f + ie + 1].Ie), _ = i_[f], 0 != _ && (i -= Te[f], L(e, i, _)), r--, f = w_(r), L(e, n[f].Ae, n[f].Ie), _ = o_[f], 0 != _ && (r -= ge[f], L(e, r, _)));
-    } while (l < e.I);
-    L(e, t[Ie].Ae, t[Ie].Ie);
+  function ht(e2, t2, n2) {
+    let r2, i, f2, l2, _ = 0;
+    if (0 != e2.N) do {
+      r2 = 255 & e2.Me[_], r2 += (255 & e2.Me[_ + 1]) << 8, i = e2.Me[_ + 2], _ += 3, 0 == r2 ? C(e2, t2[i].Ne, t2[i].Re) : (f2 = __[i], C(e2, t2[f2 + ie + 1].Ne, t2[f2 + ie + 1].Re), l2 = a_[f2], 0 != l2 && (i -= ge[f2], C(e2, i, l2)), r2--, f2 = y_(r2), C(e2, n2[f2].Ne, n2[f2].Re), l2 = i_[f2], 0 != l2 && (r2 -= Ee[f2], C(e2, r2, l2)));
+    } while (_ < e2.N);
+    C(e2, t2[ve].Ne, t2[ve].Re);
   }
-  function vn(e) {
-    let t, n = 4093624447;
-    for (t = 0; t <= 31; t++, n >>= 1) if (1 & n && 0 != e.B[t].U) return 0;
-    if (0 != e.B[9].U || 0 != e.B[10].U || 0 != e.B[13].U) return 1;
-    for (t = 32; t < ie; t++) if (0 != e.B[t].U) return 1;
+  function Rn(e2) {
+    let t2, n2 = 4093624447;
+    for (t2 = 0; t2 <= 31; t2++, n2 >>= 1) if (1 & n2 && 0 != e2.H[t2].R) return 0;
+    if (0 != e2.H[9].R || 0 != e2.H[10].R || 0 != e2.H[13].R) return 1;
+    for (t2 = 32; t2 < ie; t2++) if (0 != e2.H[t2].R) return 1;
     return 0;
   }
-  function gt(e, t, n, r, i = 0) {
-    let f, _, l = 0;
-    e.be > 0 ? (2 == e.o.t && (e.o.t = vn(e)), N_(e, e.$e), N_(e, e.qe), l = Dn(e), f = e.ie + 3 + 7 >> 3, _ = e.fe + 3 + 7 >> 3, (_ <= f || 4 == e.ge) && (f = _)) : f = _ = n + 5, n + 4 <= f && t ? Xe(e, t, n, r, i) : _ == f ? (L(e, (v_ << 1) + r, 3), bt(e, Ze, I_)) : (L(e, (ot << 1) + r, 3), yn(e, e.$e.N + 1, e.qe.N + 1, l + 1), bt(e, e.B, e.C)), xt(e), r && ht(e);
+  function wt(e2, t2, n2, r2, i = 0) {
+    let f2, l2, _ = 0;
+    e2.ke > 0 ? (2 == e2.o.t && (e2.o.t = Rn(e2)), O_(e2, e2.je), O_(e2, e2.Ae), _ = kn(e2), f2 = e2.ie + 3 + 7 >> 3, l2 = e2.fe + 3 + 7 >> 3, (l2 <= f2 || 4 == e2.ge) && (f2 = l2)) : f2 = l2 = n2 + 5, n2 + 4 <= f2 && t2 ? Pe(e2, t2, n2, r2, i) : l2 == f2 ? (C(e2, (N_ << 1) + r2, 3), ht(e2, Fe, R_)) : (C(e2, (lt << 1) + r2, 3), Nn(e2, e2.je.C + 1, e2.Ae.C + 1, _ + 1), ht(e2, e2.H, e2.J)), St(e2), r2 && pt(e2);
   }
-  function Dt() {
-    let e = Je();
-    return e.l = A_(e), e;
+  function vt() {
+    let e2 = je();
+    return e2._ = v_(e2), e2;
   }
-  var We = [{ Be: Rt, Ce: 0, Xe: 0, Fe: 0, He: 0 }, { Be: C_, Ce: 4, Xe: 4, Fe: 8, He: 4 }, { Be: C_, Ce: 5, Xe: 5, Fe: 16, He: 8 }, { Be: C_, Ce: 6, Xe: 16, Fe: 32, He: 32 }, { Be: Re, Ce: 4, Xe: 4, Fe: 16, He: 16 }, { Be: Re, Ce: 16, Xe: 8, Fe: 16, He: 32 }, { Be: Re, Ce: 16, Xe: 16, Fe: 32, He: 128 }, { Be: Re, Ce: 32, Xe: 32, Fe: 128, He: 256 }, { Be: Re, Ce: 128, Xe: 128, Fe: 256, He: 1024 }, { Be: Re, Ce: 258, Xe: 258, Fe: 258, He: 4096 }];
-  function Tt(e) {
-    return 2 * e - (e > 4 ? 9 : 0);
+  var Ye = [{ Je: Ot, Ue: 0, Ee: 0, Ye: 0, Pe: 0 }, { Je: U_, Ue: 4, Ee: 4, Ye: 8, Pe: 4 }, { Je: U_, Ue: 4, Ee: 5, Ye: 16, Pe: 8 }, { Je: U_, Ue: 4, Ee: 6, Ye: 32, Pe: 32 }, { Je: Ne, Ue: 4, Ee: 4, Ye: 16, Pe: 16 }, { Je: Ne, Ue: 8, Ee: 16, Ye: 32, Pe: 32 }, { Je: Ne, Ue: 8, Ee: 16, Ye: 128, Pe: 128 }, { Je: Ne, Ue: 8, Ee: 32, Ye: 128, Pe: 256 }, { Je: Ne, Ue: 32, Ee: 128, Ye: 258, Pe: 1024 }, { Je: Ne, Ue: 32, Ee: 258, Ye: 258, Pe: 4096 }];
+  function At(e2) {
+    return 2 * e2 - (e2 > 4 ? 9 : 0);
   }
-  function u_(e, t, n) {
-    return ((t << e.K ^ n) & e.J) >>> 0;
+  function l_(e2, t2, n2) {
+    return ((t2 << e2.X ^ n2) & e2.L) >>> 0;
   }
-  function c_(e, t) {
-    e.ke = u_(e, e.ke, e.u[t + (k - 1)]);
-    let n = e.V[t & e.O] = e.G[e.ke];
-    return e.G[e.ke] = t, n;
+  function u_(e2, t2) {
+    e2.be = l_(e2, e2.be, e2.u[t2 + (I - 1)]);
+    let n2 = e2.$[t2 & e2.F] = e2.K[e2.be];
+    return e2.K[e2.be] = t2, n2;
   }
-  function yt(e) {
-    e.G[e.R - 1] = 0, je(e.G, 0, (e.R - 1) * e.G.BYTES_PER_ELEMENT);
+  function It(e2) {
+    e2.K[e2.V - 1] = 0, Ve(e2.K, 0, (e2.V - 1) * e2.K.BYTES_PER_ELEMENT);
   }
-  function Cn(e) {
-    let t, n, r = e.h;
-    for (t = e.R; t > 0; ) t--, n = e.G[t], e.G[t] = n >= r ? n - r : 0;
-    for (t = r; t > 0; ) t--, n = e.V[t], e.V[t] = n >= r ? n - r : 0;
+  function Bn(e2) {
+    let t2, n2, r2 = e2.h;
+    for (t2 = e2.V; t2 > 0; ) t2--, n2 = e2.K[t2], e2.K[t2] = n2 >= r2 ? n2 - r2 : 0;
+    for (t2 = r2; t2 > 0; ) t2--, n2 = e2.$[t2], e2.$[t2] = n2 >= r2 ? n2 - r2 : 0;
   }
-  function L_(e, t, n, r) {
-    let i = e.avail_in;
-    return i > r && (i = r), 0 == i ? 0 : (e.avail_in -= i, M(t, n, e.next_in, e.next_in_index, i), 1 == e.l.H ? e.i = se(e.i, new x(t.buffer, t.byteOffset + n, i), i) : 2 == e.l.H && (e.i = W(e.i, new x(t.buffer, t.byteOffset + n, i), i)), e.next_in_index += i, e.total_in += i, i);
+  function H_(e2, t2, n2, r2) {
+    let i = e2.avail_in;
+    return i > r2 && (i = r2), 0 == i ? 0 : (e2.avail_in -= i, M(t2, n2, e2.next_in, e2.next_in_index, i), 1 == e2._.P ? e2.i = se(e2.i, new p(t2.buffer, t2.byteOffset + n2, i), i) : 2 == e2._.P && (e2.i = W(e2.i, new p(t2.buffer, t2.byteOffset + n2, i), i)), e2.next_in_index += i, e2.total_in += i, i);
   }
-  function d_(e) {
-    let t, n, r = e.h;
+  function c_(e2) {
+    let t2, n2, r2 = e2.h;
     do {
-      if (n = e.We - e.ce - e.ae, 0 == n && 0 == e.ae && 0 == e.ce ? n = r : -1 == n && n--, e.ae >= r + ve(e) && (M(e.u, 0, e.u, r, r - n), e.je -= r, e.ae -= r, e.ue -= r, e.le > e.ae && (e.le = e.ae), Cn(e), n += r), 0 == e.o.avail_in) break;
-      if (t = L_(e.o, e.u, e.ae + e.ce, n), e.ce += t, e.ce + e.le >= k) {
-        let t2 = e.ae - e.le;
-        for (e.ke = e.u[t2], e.ke = u_(e, e.ke, e.u[t2 + 1]); e.le && (e.ke = u_(e, e.ke, e.u[t2 + k - 1]), e.V[t2 & e.O] = e.G[e.ke], e.G[e.ke] = t2, t2++, e.le--, !(e.ce + e.le < k)); ) ;
+      if (n2 = e2.We - e2.ce - e2.ue, 0 == n2 && 0 == e2.ue && 0 == e2.ce ? n2 = r2 : -1 == n2 && n2--, e2.ue >= r2 + ye(e2) && (M(e2.u, 0, e2.u, r2, r2 - n2), e2.qe -= r2, e2.ue -= r2, e2.ae -= r2, e2._e > e2.ue && (e2._e = e2.ue), Bn(e2), n2 += r2), 0 == e2.o.avail_in) break;
+      if (t2 = H_(e2.o, e2.u, e2.ue + e2.ce, n2), e2.ce += t2, e2.ce + e2._e >= I) {
+        let t3 = e2.ue - e2._e;
+        for (e2.be = e2.u[t3], e2.be = l_(e2, e2.be, e2.u[t3 + 1]); e2._e && (e2.be = l_(e2, e2.be, e2.u[t3 + I - 1]), e2.$[t3 & e2.F] = e2.K[e2.be], e2.K[e2.be] = t3, t3++, e2._e--, !(e2.ce + e2._e < I)); ) ;
       }
-    } while (e.ce < ae && 0 != e.o.avail_in);
-    if (e.v < e.We) {
-      let t2, n2 = e.ae + e.ce;
-      e.v < n2 ? (t2 = e.We - n2, t2 > Be && (t2 = Be), je(e.u, n2, t2), e.v = n2 + t2) : e.v < n2 + Be && (t2 = n2 + Be - e.v, t2 > e.We - e.v && (t2 = e.We - e.v), je(e.u, e.v, t2), e.v += t2);
+    } while (e2.ce < ae && 0 != e2.o.avail_in);
+    if (e2.m < e2.We) {
+      let t3, n3 = e2.ue + e2.ce;
+      e2.m < n3 ? (t3 = e2.We - n3, t3 > He && (t3 = He), Ve(e2.u, n3, t3), e2.m = n3 + t3) : e2.m < n3 + He && (t3 = n3 + He - e2.m, t3 > e2.We - e2.m && (t3 = e2.We - e2.m), Ve(e2.u, e2.m, t3), e2.m += t3);
     }
   }
-  function vt(e, t, n = 8, r = 15, i = He, f = 0) {
-    let _ = 1;
-    if (!e) return -2;
-    if (e.msg = "", -1 == t && (t = 6), r < 0) {
-      if (_ = 0, r < -15) return -2;
-      r = -r;
-    } else r > 15 && (_ = 2, r -= 16);
-    if (i < 1 || i > tt || 8 != n || r < 8 || r > 15 || t < 0 || t > 9 || f < 0 || f > 4 || 8 == r && 1 != _) return -2;
-    8 == r && (r = 9);
-    let l = A_(e);
-    return l ? (e.l = l, l.o = e, l.F = 42, l.H = _, l.Y = void 0, l.k = r, l.h = 1 << l.k, l.O = l.h - 1, l.P = i + 7, l.R = 1 << l.P, l.J = l.R - 1, l.K = (l.P + k - 1) / k, l.u = new x(2 * l.h), l.V = new E(l.h), l.G = new E(l.R), l.v = 0, l.ee = 1 << i + 6, l.q = new x(l.ee * at), l.ne = 4 * l.ee, l.u && l.V && l.G && l.q ? (l.Ee = l.q.subarray(l.ee), l.A = l.te + l.ee, l.X = 3 * (l.ee - 1), l.be = t, l.ge = f, l.Ne = n, Hn(e)) : (l.F = 666, e.msg = T_(-4), F_(e), -4)) : -4;
+  function kt(e2, t2, n2 = 8, r2 = 15, i = Ce, f2 = 0) {
+    let l2 = 1;
+    if (!e2) return -2;
+    if (e2.msg = "", -1 == t2 && (t2 = 6), r2 < 0) {
+      if (l2 = 0, r2 < -15) return -2;
+      r2 = -r2;
+    } else r2 > 15 && (l2 = 2, r2 -= 16);
+    if (i < 1 || i > rt || 8 != n2 || r2 < 8 || r2 > 15 || t2 < 0 || t2 > 9 || f2 < 0 || f2 > 4 || 8 == r2 && 1 != l2) return -2;
+    8 == r2 && (r2 = 9);
+    let _ = v_(e2);
+    return _ ? (e2._ = _, _.o = e2, _.Y = 42, _.P = l2, _.B = void 0, _.k = r2, _.h = 1 << _.k, _.F = _.h - 1, _.G = i + 7, _.V = 1 << _.G, _.L = _.V - 1, _.X = (_.G + I - 1) / I, _.u = new p(2 * _.h), _.$ = new g2(_.h), _.K = new g2(_.V), _.m = 0, _.ee = 1 << i + 6, _.D = new p(_.ee * ot), _.ne = 4 * _.ee, _.u && _.$ && _.K && _.D ? (_.Me = _.D.subarray(_.ee), _.A = _.te + _.ee, _.U = 3 * (_.ee - 1), _.ke = t2, _.ge = f2, _.Ze = n2, Pn(e2)) : (_.Y = 666, e2.msg = D_(-4), P_(e2), -4)) : -4;
   }
-  function B_(e) {
-    if (null == e) return true;
-    let t = e.l;
-    return !t || t.o != e || 42 != t.F && 57 != t.F && 69 != t.F && 73 != t.F && 91 != t.F && 103 != t.F && 113 != t.F && 666 != t.F;
+  function Z_(e2) {
+    if (null == e2) return true;
+    let t2 = e2._;
+    return !t2 || t2.o != e2 || 42 != t2.Y && 57 != t2.Y && 69 != t2.Y && 73 != t2.Y && 91 != t2.Y && 103 != t2.Y && 113 != t2.Y && 666 != t2.Y;
   }
-  function Ln(e) {
-    let t;
-    return B_(e) ? -2 : (e.total_in = e.total_out = 0, e.msg = "", e.t = 2, t = e.l, t.T = 0, t.re = t.te, t.H < 0 && (t.H = -t.H), t.F = 2 == t.H ? 57 : 42, e.i = 2 == t.H ? W(0) : se(0), t.oe = -2, pt(t), 0);
+  function Fn(e2) {
+    let t2;
+    return Z_(e2) ? -2 : (e2.total_in = e2.total_out = 0, e2.msg = "", e2.t = 2, t2 = e2._, t2.j = 0, t2.re = t2.te, t2.P < 0 && (t2.P = -t2.P), t2.Y = 2 == t2.P ? 57 : 42, e2.i = 2 == t2.P ? W(0) : se(0), t2.oe = -2, Et(t2), 0);
   }
-  function On(e) {
-    e.We = 2 * e.h, yt(e), e.ye = We[e.be].Ce, e.ve = We[e.be].Xe, e.me = We[e.be].Fe, e.xe = We[e.be].He, e.ae = 0, e.ue = 0, e.ce = 0, e.le = 0, e.se = e.de = k - 1, e.we = 0, e.ke = 0;
+  function Zn(e2) {
+    e2.We = 2 * e2.h, It(e2), e2.xe = Ye[e2.ke].Ee, e2.me = Ye[e2.ke].Ue, e2.ve = Ye[e2.ke].Ye, e2.pe = Ye[e2.ke].Pe, e2.ue = 0, e2.ae = 0, e2.ce = 0, e2._e = 0, e2.se = e2.he = I - 1, e2.we = 0, e2.be = 0;
   }
-  function Hn(e) {
-    let t = Ln(e);
-    return 0 == t && On(e.l), t;
+  function Pn(e2) {
+    let t2 = Fn(e2);
+    return 0 == t2 && Zn(e2._), t2;
   }
-  function Ye(e, t) {
-    g2(e, t >> 8), g2(e, 255 & t);
+  function Me(e2, t2) {
+    T8(e2, t2 >> 8), T8(e2, 255 & t2);
   }
-  function q(e) {
-    let t, n = e.l;
-    St(n), t = n.T, t > e.avail_out && (t = e.avail_out), 0 != t && (M(e.next_out, e.next_out_index, n.q, n.re, t), e.next_out_index += t, n.re += t, e.total_out += t, e.avail_out -= t, n.T -= t, 0 == n.T && (n.re = n.te));
+  function q(e2) {
+    let t2, n2 = e2._;
+    gt(n2), t2 = n2.j, t2 > e2.avail_out && (t2 = e2.avail_out), 0 != t2 && (M(e2.next_out, e2.next_out_index, n2.D, n2.re, t2), e2.next_out_index += t2, n2.re += t2, e2.total_out += t2, e2.avail_out -= t2, n2.j -= t2, 0 == n2.j && (n2.re = n2.te));
   }
-  function ke(e, t) {
-    let n = e.l;
-    n.Y && n.Y.Ye && (e.i = W(e.i, new x(n.q.buffer, n.te + t, n.T - t), n.T - t));
+  function Ie(e2, t2) {
+    let n2 = e2._;
+    n2.B && n2.B.Be && (e2.i = W(e2.i, new p(n2.D.buffer, n2.te + t2, n2.j - t2), n2.j - t2));
   }
-  function It(e, t) {
-    let n, r = e.l;
-    if (B_(e) || t > 5 || t < 0) return Ae(e, -2);
-    if (!e.next_out || 0 != e.avail_in && !e.next_in || 666 == r.F && 4 != t) return Ae(e, -2);
-    if (0 == e.avail_out) return Ae(e, -5);
-    if (n = r.oe, r.oe = t, 0 != r.T) {
-      if (q(e), 0 == e.avail_out) return r.oe = $, 0;
-    } else if (0 == e.avail_in && Tt(t) <= Tt(n) && 4 != t) return Ae(e, -5);
-    if (666 == r.F && 0 != e.avail_in) return Ae(e, -5);
-    if (42 == r.F && 0 == r.H && (r.F = 113), 42 == r.F) {
-      let t2, n2 = 8 + (r.k - 8 << 4) << 8;
-      if (t2 = r.ge >= 2 || r.be < 2 ? 0 : r.be < 6 ? 1 : 6 == r.be ? 2 : 3, n2 |= t2 << 6, 0 != r.ae && (n2 |= rt), n2 += 31 - n2 % 31, Ye(r, n2), 0 != r.ae && (Ye(r, e.i >> 16), Ye(r, 65535 & e.i)), e.i = 1, r.F = 113, q(e), 0 != r.T) return r.oe = $, 0;
+  function Nt(e2, t2) {
+    let n2, r2 = e2._;
+    if (Z_(e2) || t2 > 5 || t2 < 0) return we(e2, -2);
+    if (!e2.next_out || 0 != e2.avail_in && !e2.next_in || 666 == r2.Y && 4 != t2) return we(e2, -2);
+    if (0 == e2.avail_out) return we(e2, -5);
+    if (n2 = r2.oe, r2.oe = t2, 0 != r2.j) {
+      if (q(e2), 0 == e2.avail_out) return r2.oe = Q, 0;
+    } else if (0 == e2.avail_in && At(t2) <= At(n2) && 4 != t2) return we(e2, -5);
+    if (666 == r2.Y && 0 != e2.avail_in) return we(e2, -5);
+    if (42 == r2.Y && 0 == r2.P && (r2.Y = 113), 42 == r2.Y) {
+      let t3, n3 = 8 + (r2.k - 8 << 4) << 8;
+      if (t3 = r2.ge >= 2 || r2.ke < 2 ? 0 : r2.ke < 6 ? 1 : 6 == r2.ke ? 2 : 3, n3 |= t3 << 6, 0 != r2.ue && (n3 |= it), n3 += 31 - n3 % 31, Me(r2, n3), 0 != r2.ue && (Me(r2, e2.i >> 16), Me(r2, 65535 & e2.i)), e2.i = 1, r2.Y = 113, q(e2), 0 != r2.j) return r2.oe = Q, 0;
     }
-    if (57 == r.F) {
-      if (e.i = W(0), g2(r, 31), g2(r, 139), g2(r, 8), r.Y) g2(r, (r.Y.Oe ? 1 : 0) + (r.Y.Ye ? 2 : 0) + (null == r.Y.Pe ? 0 : 4) + (null == r.Y.Re ? 0 : 8) + (null == r.Y.Je ? 0 : 16)), g2(r, 255 & r.Y.Ke), g2(r, r.Y.Ke >>> 8 & 255), g2(r, r.Y.Ke >>> 16 & 255), g2(r, r.Y.Ke >>> 24 & 255), g2(r, 9 == r.be ? 2 : r.ge >= 2 || r.be < 2 ? 4 : 0), g2(r, 255 & r.Y.Ve), null != r.Y.Pe && (g2(r, 255 & r.Y.Ge), g2(r, r.Y.Ge >>> 8 & 255)), r.Y.Ye && (e.i = W(e.i, r.q, r.T)), r.Ze = 0, r.F = 69;
-      else if (g2(r, 0), g2(r, 0), g2(r, 0), g2(r, 0), g2(r, 0), g2(r, 9 == r.be ? 2 : r.ge >= 2 || r.be < 2 ? 4 : 0), g2(r, nt), r.F = 113, q(e), 0 != r.T) return r.oe = $, 0;
+    if (57 == r2.Y) {
+      if (e2.i = W(0), T8(r2, 31), T8(r2, 139), T8(r2, 8), r2.B) T8(r2, (r2.B.Fe ? 1 : 0) + (r2.B.Be ? 2 : 0) + (null == r2.B.Ge ? 0 : 4) + (null == r2.B.Ve ? 0 : 8) + (null == r2.B.Le ? 0 : 16)), T8(r2, 255 & r2.B.Xe), T8(r2, r2.B.Xe >>> 8 & 255), T8(r2, r2.B.Xe >>> 16 & 255), T8(r2, r2.B.Xe >>> 24 & 255), T8(r2, 9 == r2.ke ? 2 : r2.ge >= 2 || r2.ke < 2 ? 4 : 0), T8(r2, 255 & r2.B.$e), null != r2.B.Ge && (T8(r2, 255 & r2.B.Ke), T8(r2, r2.B.Ke >>> 8 & 255)), r2.B.Be && (e2.i = W(e2.i, r2.D, r2.j)), r2.Ce = 0, r2.Y = 69;
+      else if (T8(r2, 0), T8(r2, 0), T8(r2, 0), T8(r2, 0), T8(r2, 0), T8(r2, 9 == r2.ke ? 2 : r2.ge >= 2 || r2.ke < 2 ? 4 : 0), T8(r2, at), r2.Y = 113, q(e2), 0 != r2.j) return r2.oe = Q, 0;
     }
-    if (69 == r.F) {
-      if (r.Y && null != r.Y.Pe) {
-        let t2 = r.T, n2 = (65535 & r.Y.Ge) - r.Ze;
-        for (; r.T + n2 > r.ne; ) {
-          let i = r.ne - r.T;
-          if (M(r.q, r.T, r.Y.Pe, r.Ze, i), r.T = r.ne, ke(e, t2), r.Ze += i, q(e), 0 != r.T) return r.oe = $, 0;
-          t2 = 0, n2 -= i;
+    if (69 == r2.Y) {
+      if (r2.B && null != r2.B.Ge) {
+        let t3 = r2.j, n3 = (65535 & r2.B.Ke) - r2.Ce;
+        for (; r2.j + n3 > r2.ne; ) {
+          let i = r2.ne - r2.j;
+          if (M(r2.D, r2.j, r2.B.Ge, r2.Ce, i), r2.j = r2.ne, Ie(e2, t3), r2.Ce += i, q(e2), 0 != r2.j) return r2.oe = Q, 0;
+          t3 = 0, n3 -= i;
         }
-        M(r.q, r.T, r.Y.Pe, r.Ze, n2), r.T += n2, ke(e, t2), r.Ze = 0;
+        M(r2.D, r2.j, r2.B.Ge, r2.Ce, n3), r2.j += n3, Ie(e2, t3), r2.Ce = 0;
       }
-      r.F = 73;
+      r2.Y = 73;
     }
-    if (73 == r.F) {
-      if (r.Y && r.Y.Re && r.Y.Re.length) {
-        let t2, n2 = r.T;
+    if (73 == r2.Y) {
+      if (r2.B && r2.B.Ve && r2.B.Ve.length) {
+        let t3, n3 = r2.j;
         do {
-          if (r.T == r.ne) {
-            if (ke(e, n2), q(e), 0 != r.T) return r.oe = $, 0;
-            n2 = 0;
+          if (r2.j == r2.ne) {
+            if (Ie(e2, n3), q(e2), 0 != r2.j) return r2.oe = Q, 0;
+            n3 = 0;
           }
-          t2 = r.Y.Re[r.Ze++], g2(r, t2);
-        } while (0 != t2);
-        ke(e, n2), r.Ze = 0;
+          t3 = r2.B.Ve[r2.Ce++], T8(r2, t3);
+        } while (0 != t3);
+        Ie(e2, n3), r2.Ce = 0;
       }
-      r.F = 91;
+      r2.Y = 91;
     }
-    if (91 == r.F) {
-      if (r.Y && r.Y.Je && r.Y.Je.length) {
-        let t2, n2 = r.T;
+    if (91 == r2.Y) {
+      if (r2.B && r2.B.Le && r2.B.Le.length) {
+        let t3, n3 = r2.j;
         do {
-          if (r.T == r.ne) {
-            if (ke(e, n2), q(e), 0 != r.T) return r.oe = $, 0;
-            n2 = 0;
+          if (r2.j == r2.ne) {
+            if (Ie(e2, n3), q(e2), 0 != r2.j) return r2.oe = Q, 0;
+            n3 = 0;
           }
-          t2 = r.Y.Je[r.Ze++], g2(r, t2);
-        } while (0 != t2);
-        ke(e, n2);
+          t3 = r2.B.Le[r2.Ce++], T8(r2, t3);
+        } while (0 != t3);
+        Ie(e2, n3);
       }
-      r.F = 103;
+      r2.Y = 103;
     }
-    if (103 == r.F) {
-      if (r.Y && r.Y.Ye) {
-        if (r.T + 2 > r.ne && (q(e), 0 != r.T)) return r.oe = $, 0;
-        g2(r, 255 & e.i), g2(r, e.i >>> 8 & 255), e.i = W(0);
+    if (103 == r2.Y) {
+      if (r2.B && r2.B.Be) {
+        if (r2.j + 2 > r2.ne && (q(e2), 0 != r2.j)) return r2.oe = Q, 0;
+        T8(r2, 255 & e2.i), T8(r2, e2.i >>> 8 & 255), e2.i = W(0);
       }
-      if (r.F = 113, q(e), 0 != r.T) return r.oe = $, 0;
+      if (r2.Y = 113, q(e2), 0 != r2.j) return r2.oe = Q, 0;
     }
-    if (0 != e.avail_in || 0 != r.ce || 0 != t && 666 != r.F) {
-      let n2 = 0 == r.be ? Rt(r, t) : 2 == r.ge ? Bn(r, t) : 3 == r.ge ? Un(r, t) : We[r.be].Be(r, t);
-      if ((2 == n2 || 3 == n2) && (r.F = 666), 0 == n2 || 2 == n2) return 0 == e.avail_out && (r.oe = $), 0;
-      if (1 == n2 && (1 == t ? Et(r) : 5 != t && (Xe(r, null, 0, 0), 3 == t && (yt(r), 0 == r.ce && (r.ae = 0, r.ue = 0, r.le = 0))), q(e), 0 == e.avail_out)) return r.oe = $, 0;
+    if (0 != e2.avail_in || 0 != r2.ce || 0 != t2 && 666 != r2.Y) {
+      let n3 = 0 == r2.ke ? Ot(r2, t2) : 2 == r2.ge ? Yn(r2, t2) : 3 == r2.ge ? Mn(r2, t2) : Ye[r2.ke].Je(r2, t2);
+      if ((2 == n3 || 3 == n3) && (r2.Y = 666), 0 == n3 || 2 == n3) return 0 == e2.avail_out && (r2.oe = Q), 0;
+      if (1 == n3 && (1 == t2 ? Tt(r2) : 5 != t2 && (Pe(r2, null, 0, 0), 3 == t2 && (It(r2), 0 == r2.ce && (r2.ue = 0, r2.ae = 0, r2._e = 0))), q(e2), 0 == e2.avail_out)) return r2.oe = Q, 0;
     }
-    return 4 != t ? 0 : r.H <= 0 ? 1 : (2 == r.H ? (g2(r, 255 & e.i), g2(r, e.i >>> 8 & 255), g2(r, e.i >>> 16 & 255), g2(r, e.i >>> 24 & 255), g2(r, 255 & e.total_in), g2(r, e.total_in >>> 8 & 255), g2(r, e.total_in >>> 16 & 255), g2(r, e.total_in >>> 24 & 255)) : (Ye(r, e.i >>> 16 & 65535), Ye(r, 65535 & e.i)), q(e), r.H > 0 && (r.H = -r.H), 0 != r.T ? 0 : 1);
+    return 4 != t2 ? 0 : r2.P <= 0 ? 1 : (2 == r2.P ? (T8(r2, 255 & e2.i), T8(r2, e2.i >>> 8 & 255), T8(r2, e2.i >>> 16 & 255), T8(r2, e2.i >>> 24 & 255), T8(r2, 255 & e2.total_in), T8(r2, e2.total_in >>> 8 & 255), T8(r2, e2.total_in >>> 16 & 255), T8(r2, e2.total_in >>> 24 & 255)) : (Me(r2, e2.i >>> 16 & 65535), Me(r2, 65535 & e2.i)), q(e2), r2.P > 0 && (r2.P = -r2.P), 0 != r2.j ? 0 : 1);
   }
-  function F_(e) {
-    if (B_(e)) return -2;
-    let t = e.l, n = t.F;
-    return t.u = Z, t.V = Ve, t.G = Ve, t.q = Z, t.Ee = Z, t.pe = new H(0), t.Le = Z, t.Me = Ve, t.B.length = 0, t.C.length = 0, t.Se.length = 0, t.Y = void 0, t.te = 0, t.re = 0, t.A = 0, 113 == n ? -3 : 0;
+  function P_(e2) {
+    if (Z_(e2)) return -2;
+    let t2 = e2._, n2 = t2.Y;
+    return t2.u = Z, t2.$ = qe, t2.K = qe, t2.D = Z, t2.Me = Z, t2.Te = new R(0), t2.ye = Z, t2.Ie = qe, t2.H.length = 0, t2.J.length = 0, t2.De.length = 0, t2.B = void 0, t2.te = 0, t2.re = 0, t2.A = 0, 113 == n2 ? -3 : 0;
   }
-  function kt(e, t) {
-    let n, r, i = e.xe, f = e.ae, _ = e.de, l = e.me, o = e.ae > ve(e) ? e.ae - ve(e) : 0, u = e.V, a = e.O, c = e.u[f], s = e.u[f + 1], d = e.u[f + _ - 1], h = e.u[f + _];
-    e.de >= e.ve && (i >>= 2), l > e.ce && (l = e.ce);
+  function Rt(e2, t2) {
+    let n2, r2, i = e2.pe, f2 = e2.ue, l2 = e2.he, _ = e2.ve, o2 = e2.ue > ye(e2) ? e2.ue - ye(e2) : 0, a2 = e2.$, u = e2.F, c2 = e2.u, s2 = e2.ce, h = ee < s2 ? ee : s2, d = c2[f2], w = c2[f2 + 1], b = c2[f2 + l2 - 1], k2 = c2[f2 + l2];
+    l2 >= e2.me && (i >>= 2), _ > s2 && (_ = s2);
     do {
-      if (n = t, e.u[n + _] != h || e.u[n + _ - 1] != d || e.u[n] != c || e.u[n + 1] != s) continue;
-      let i2 = N.min(_e, e.ce), o2 = 2;
-      for (; o2 < i2 && e.u[f + o2] == e.u[n + o2]; ) o2++;
-      if (r = o2, r > _) {
-        if (e.je = t, _ = r, r >= l) break;
-        d = e.u[f + _ - 1], h = e.u[f + _];
+      if (n2 = t2, c2[n2 + l2] != k2 || c2[n2 + l2 - 1] != b || c2[n2] != d || c2[n2 + 1] != w) continue;
+      let i2 = 2;
+      for (; i2 < h && c2[f2 + i2] == c2[n2 + i2]; ) i2++;
+      if (r2 = i2, r2 > l2) {
+        if (e2.qe = t2, l2 = r2, r2 >= _) break;
+        b = c2[f2 + l2 - 1], k2 = c2[f2 + l2];
       }
-    } while ((t = u[t & a]) > o && 0 != --i);
-    return _ <= e.ce ? _ : e.ce;
+    } while ((t2 = a2[t2 & u]) > o2 && 0 != --i);
+    return l2 <= s2 ? l2 : s2;
   }
-  function Nt(e, t) {
-    gt(e, e.u, e.ae - e.ue, t, e.ue), e.ue = e.ae, q(e.o);
+  function zt(e2, t2) {
+    wt(e2, e2.u, e2.ue - e2.ae, t2, e2.ae), e2.ae = e2.ue, q(e2.o);
   }
-  function j(e, t) {
-    return Nt(e, t ? 1 : 0), 0 == e.o.avail_out ? t ? 2 : 0 : null;
+  function j(e2, t2) {
+    return zt(e2, t2 ? 1 : 0), 0 == e2.o.avail_out ? t2 ? 2 : 0 : null;
   }
-  var wt = 65535;
-  function Ne(e, t) {
-    return e < t ? e : t;
+  var Dt = 65535;
+  function ke(e2, t2) {
+    return e2 < t2 ? e2 : t2;
   }
-  function Rt(e, t) {
-    let n, r, i, f = Ne(e.ne - 5, e.h), _ = 0, l = e.o.avail_in;
+  function Ot(e2, t2) {
+    let n2, r2, i, f2 = ke(e2.ne - 5, e2.h), l2 = 0, _ = e2.o.avail_in;
     do {
-      if (n = wt, i = e.L + 42 >> 3, e.o.avail_out < i || (i = e.o.avail_out - i, r = e.ae - e.ue, n > r + e.o.avail_in && (n = r + e.o.avail_in), n > i && (n = i), n < f && (0 == n && 4 != t || 0 == t || n != r + e.o.avail_in))) break;
-      _ = 4 == t && n == r + e.o.avail_in ? 1 : 0, Xe(e, null, 0, _), e.q[e.T - 4] = n, e.q[e.T - 3] = n >> 8, e.q[e.T - 2] = ~n, e.q[e.T - 1] = ~n >> 8, q(e.o), r && (r > n && (r = n), M(e.o.next_out, e.o.next_out_index, e.u, e.ue, r), e.o.next_out_index += r, e.o.avail_out -= r, e.o.total_out += r, e.ue += r, n -= r), n && (L_(e.o, e.o.next_out, e.o.next_out_index, n), e.o.next_out_index += n, e.o.avail_out -= n, e.o.total_out += n);
-    } while (0 == _);
-    if (l -= e.o.avail_in, l) {
-      if (l >= e.h) {
-        e._e = 2;
-        let t2 = e.o.next_in_index - e.h;
-        M(e.u, 0, e.o.next_in, t2, e.h), e.ae = e.h, e.le = e.ae;
-      } else e.We - e.ae <= l && (e.ae -= e.h, M(e.u, 0, e.u, e.h, e.ae), e._e < 2 && e._e++, e.le > e.ae && (e.le = e.ae)), M(e.u, e.ae, e.o.next_in, e.o.next_in_index - l, l), e.ae += l, e.le += Ne(l, e.h - e.le);
-      e.ue = e.ae;
+      if (n2 = Dt, i = e2.T + 42 >> 3, e2.o.avail_out < i || (i = e2.o.avail_out - i, r2 = e2.ue - e2.ae, n2 > r2 + e2.o.avail_in && (n2 = r2 + e2.o.avail_in), n2 > i && (n2 = i), n2 < f2 && (0 == n2 && 4 != t2 || 0 == t2 || n2 != r2 + e2.o.avail_in))) break;
+      l2 = 4 == t2 && n2 == r2 + e2.o.avail_in ? 1 : 0, Pe(e2, null, 0, l2), e2.D[e2.j - 4] = n2, e2.D[e2.j - 3] = n2 >> 8, e2.D[e2.j - 2] = ~n2, e2.D[e2.j - 1] = ~n2 >> 8, q(e2.o), r2 && (r2 > n2 && (r2 = n2), M(e2.o.next_out, e2.o.next_out_index, e2.u, e2.ae, r2), e2.o.next_out_index += r2, e2.o.avail_out -= r2, e2.o.total_out += r2, e2.ae += r2, n2 -= r2), n2 && (H_(e2.o, e2.o.next_out, e2.o.next_out_index, n2), e2.o.next_out_index += n2, e2.o.avail_out -= n2, e2.o.total_out += n2);
+    } while (0 == l2);
+    if (_ -= e2.o.avail_in, _) {
+      if (_ >= e2.h) {
+        e2.le = 2;
+        let t3 = e2.o.next_in_index - e2.h;
+        M(e2.u, 0, e2.o.next_in, t3, e2.h), e2.ue = e2.h, e2._e = e2.ue;
+      } else e2.We - e2.ue <= _ && (e2.ue -= e2.h, M(e2.u, 0, e2.u, e2.h, e2.ue), e2.le < 2 && e2.le++, e2._e > e2.ue && (e2._e = e2.ue)), M(e2.u, e2.ue, e2.o.next_in, e2.o.next_in_index - _, _), e2.ue += _, e2._e += ke(_, e2.h - e2._e);
+      e2.ae = e2.ue;
     }
-    return e.v < e.ae && (e.v = e.ae), _ ? (e.ze = 8, 3) : 0 != t && 4 != t && 0 == e.o.avail_in && e.ae == e.ue ? 1 : (i = e.We - e.ae, e.o.avail_in > i && e.ue >= e.h && (e.ue -= e.h, e.ae -= e.h, M(e.u, 0, e.u, e.h, e.ae), e._e < 2 && e._e++, i += e.h, e.le > e.ae && (e.le = e.ae)), i > e.o.avail_in && (i = e.o.avail_in), i && (L_(e.o, e.u, e.ae, i), e.ae += i, e.le += Ne(i, e.h - e.le)), e.v < e.ae && (e.v = e.ae), i = e.L + 42 >> 3, i = Ne(e.ne - i, wt), f = Ne(i, e.h), r = e.ae - e.ue, (r >= f || (r || 4 == t) && 0 != t && 0 == e.o.avail_in && r <= i) && (n = Ne(r, i), _ = 4 == t && 0 == e.o.avail_in && n == r ? 1 : 0, Xe(e, e.u, n, _, e.ue), e.ue += n, q(e.o)), _ && (e.ze = 8), _ ? 2 : 0);
+    return e2.m < e2.ue && (e2.m = e2.ue), l2 ? (e2.ze = 8, 3) : 0 != t2 && 4 != t2 && 0 == e2.o.avail_in && e2.ue == e2.ae ? 1 : (i = e2.We - e2.ue, e2.o.avail_in > i && e2.ae >= e2.h && (e2.ae -= e2.h, e2.ue -= e2.h, M(e2.u, 0, e2.u, e2.h, e2.ue), e2.le < 2 && e2.le++, i += e2.h, e2._e > e2.ue && (e2._e = e2.ue)), i > e2.o.avail_in && (i = e2.o.avail_in), i && (H_(e2.o, e2.u, e2.ue, i), e2.ue += i, e2._e += ke(i, e2.h - e2._e)), e2.m < e2.ue && (e2.m = e2.ue), i = e2.T + 42 >> 3, i = ke(e2.ne - i, Dt), f2 = ke(i, e2.h), r2 = e2.ue - e2.ae, (r2 >= f2 || (r2 || 4 == t2) && 0 != t2 && 0 == e2.o.avail_in && r2 <= i) && (n2 = ke(r2, i), l2 = 4 == t2 && 0 == e2.o.avail_in && n2 == r2 ? 1 : 0, Pe(e2, e2.u, n2, l2, e2.ae), e2.ae += n2, q(e2.o)), l2 && (e2.ze = 8), l2 ? 2 : 0);
   }
-  function C_(e, t) {
-    let n, r = false;
+  function U_(e2, t2) {
+    let n2, r2 = false;
     for (; ; ) {
-      if (e.ce < ae) {
-        if (d_(e), e.ce < ae && 0 == t) return 0;
-        if (0 == e.ce) break;
+      if (e2.ce < ae) {
+        if (c_(e2), e2.ce < ae && 0 == t2) return 0;
+        if (0 == e2.ce) break;
       }
-      if (n = 0, e.ce >= k && (n = c_(e, e.ae)), 0 != n && e.ae - n <= ve(e) && (e.se = kt(e, n)), e.se >= k) if (e.ae, e.je, e.se, r = __(e, e.ae - e.je, e.se - k), e.ce -= e.se, e.se <= e.ye && e.ce >= k) {
-        e.se--;
+      if (n2 = 0, e2.ce >= I && (n2 = u_(e2, e2.ue)), 0 != n2 && e2.ue - n2 <= ye(e2) && (e2.se = Rt(e2, n2)), e2.se >= I) if (e2.ue, e2.qe, e2.se, r2 = e_(e2, e2.ue - e2.qe, e2.se - I), e2.ce -= e2.se, e2.se <= e2.xe && e2.ce >= I) {
+        e2.se--;
         do {
-          e.ae++, n = c_(e, e.ae);
-        } while (0 != --e.se);
-        e.ae++;
-      } else e.ae += e.se, e.se = 0, e.ke = e.u[e.ae], e.ke = u_(e, e.ke, e.u[e.ae + 1]);
-      else r = ye(e, e.u[e.ae]), e.ce--, e.ae++;
-      if (r) {
-        let t2 = j(e, false);
-        if (null != t2) return t2;
+          e2.ue++, n2 = u_(e2, e2.ue);
+        } while (0 != --e2.se);
+        e2.ue++;
+      } else e2.ue += e2.se, e2.se = 0, e2.be = e2.u[e2.ue], e2.be = l_(e2, e2.be, e2.u[e2.ue + 1]);
+      else r2 = De(e2, e2.u[e2.ue]), e2.ce--, e2.ue++;
+      if (r2) {
+        let t3 = j(e2, false);
+        if (null != t3) return t3;
       }
     }
-    if (e.le = e.ae < k - 1 ? e.ae : k - 1, 4 == t) {
-      return j(e, true) ?? 3;
+    if (e2._e = e2.ue < I - 1 ? e2.ue : I - 1, 4 == t2) {
+      let t3 = j(e2, true);
+      return null != t3 ? t3 : 3;
     }
-    if (e.I) {
-      let t2 = j(e, false);
-      if (null != t2) return t2;
+    if (e2.N) {
+      let t3 = j(e2, false);
+      if (null != t3) return t3;
     }
     return 1;
   }
-  function Re(e, t) {
-    let n, r = false;
+  function Ne(e2, t2) {
+    let n2, r2 = false;
     for (; ; ) {
-      if (e.ce < ae) {
-        if (d_(e), e.ce < ae && 0 == t) return 0;
-        if (0 == e.ce) break;
+      if (e2.ce < ae) {
+        if (c_(e2), e2.ce < ae && 0 == t2) return 0;
+        if (0 == e2.ce) break;
       }
-      if (n = 0, e.ce >= k && (n = c_(e, e.ae)), e.de = e.se, e.he = e.je, e.se = k - 1, 0 != n && e.de < e.ye && e.ae - n <= ve(e) && (e.se = kt(e, n), e.se <= 5 && 1 == e.ge && (e.se = k - 1)), e.de >= k && e.se <= e.de) {
-        let t2 = e.ae + e.ce - k;
-        e.ae, e.he, e.de, r = __(e, e.ae - 1 - e.he, e.de - k), e.ce -= e.de - 1, e.de -= 2;
+      if (n2 = 0, e2.ce >= I && (n2 = u_(e2, e2.ue)), e2.he = e2.se, e2.de = e2.qe, e2.se = I - 1, 0 != n2 && e2.he < e2.xe && e2.ue - n2 <= ye(e2) && (e2.se = Rt(e2, n2), e2.se <= 5 && (1 == e2.ge || e2.se == I && e2.ue - e2.qe > nt) && (e2.se = I - 1)), e2.he >= I && e2.se <= e2.he) {
+        let t3 = e2.ue + e2.ce - I;
+        e2.ue, e2.de, e2.he, r2 = e_(e2, e2.ue - 1 - e2.de, e2.he - I), e2.ce -= e2.he - 1, e2.he -= 2;
         do {
-          ++e.ae <= t2 && (n = c_(e, e.ae));
-        } while (0 != --e.de);
-        if (e.we = 0, e.se = k - 1, e.ae++, r) {
-          let t3 = j(e, false);
-          if (null != t3) return t3;
+          ++e2.ue <= t3 && (n2 = u_(e2, e2.ue));
+        } while (0 != --e2.he);
+        if (e2.we = 0, e2.se = I - 1, e2.ue++, r2) {
+          let t4 = j(e2, false);
+          if (null != t4) return t4;
         }
-      } else if (e.we) {
-        if (r = ye(e, e.u[e.ae - 1]), r && Nt(e, 0), e.ae++, e.ce--, 0 == e.o.avail_out) return 0;
-      } else e.we = 1, e.ae++, e.ce--;
+      } else if (e2.we) {
+        if (r2 = De(e2, e2.u[e2.ue - 1]), r2 && zt(e2, 0), e2.ue++, e2.ce--, 0 == e2.o.avail_out) return 0;
+      } else e2.we = 1, e2.ue++, e2.ce--;
     }
-    if (e.we && (r = ye(e, e.u[e.ae - 1]), e.we = 0), e.le = e.ae < k - 1 ? e.ae : k - 1, 4 == t) {
-      return j(e, true) ?? 3;
+    if (e2.we && (r2 = De(e2, e2.u[e2.ue - 1]), e2.we = 0), e2._e = e2.ue < I - 1 ? e2.ue : I - 1, 4 == t2) {
+      let t3 = j(e2, true);
+      return null != t3 ? t3 : 3;
     }
-    if (e.I) {
-      let t2 = j(e, false);
-      if (null != t2) return t2;
+    if (e2.N) {
+      let t3 = j(e2, false);
+      if (null != t3) return t3;
     }
     return 1;
   }
-  function Un(e, t) {
-    let n, r, i, f;
+  function Mn(e2, t2) {
+    let n2, r2, i, f2;
     for (; ; ) {
-      if (e.ce <= _e) {
-        if (d_(e), e.ce <= _e && 0 == t) return 0;
-        if (0 == e.ce) break;
+      if (e2.ce <= ee) {
+        if (c_(e2), e2.ce <= ee && 0 == t2) return 0;
+        if (0 == e2.ce) break;
       }
-      if (e.se = 0, e.ce >= k && e.ae > 0 && (i = e.ae - 1, r = e.u[i], r == ++i && r == ++i && r == ++i)) {
-        f = e.ae + _e;
+      if (e2.se = 0, e2.ce >= I && e2.ue > 0 && (i = e2.ue - 1, r2 = e2.u[i], r2 == ++i && r2 == ++i && r2 == ++i)) {
+        f2 = e2.ue + ee;
         do {
-        } while (r == ++i && r == ++i && r == ++i && r == ++i && r == ++i && r == ++i && r == ++i && r == ++i && i < f);
-        e.se = _e - (f - i), e.se > e.ce && (e.se = e.ce);
+        } while (r2 == ++i && r2 == ++i && r2 == ++i && r2 == ++i && r2 == ++i && r2 == ++i && r2 == ++i && r2 == ++i && i < f2);
+        e2.se = ee - (f2 - i), e2.se > e2.ce && (e2.se = e2.ce);
       }
-      if (e.se >= k ? (e.ae, e.ae, e.se, n = __(e, 1, e.se - k), e.ce -= e.se, e.ae += e.se, e.se = 0) : (n = ye(e, e.u[e.ae]), e.ce--, e.ae++), n) {
-        let t2 = j(e, false);
-        if (null != t2) return t2;
+      if (e2.se >= I ? (e2.ue, e2.ue, e2.se, n2 = e_(e2, 1, e2.se - I), e2.ce -= e2.se, e2.ue += e2.se, e2.se = 0) : (n2 = De(e2, e2.u[e2.ue]), e2.ce--, e2.ue++), n2) {
+        let t3 = j(e2, false);
+        if (null != t3) return t3;
       }
     }
-    if (e.le = 0, 4 == t) {
-      return j(e, true) ?? 3;
+    if (e2._e = 0, 4 == t2) {
+      let t3 = j(e2, true);
+      return null != t3 ? t3 : 3;
     }
-    if (e.I) {
-      let t2 = j(e, false);
-      if (null != t2) return t2;
+    if (e2.N) {
+      let t3 = j(e2, false);
+      if (null != t3) return t3;
     }
     return 1;
   }
-  function Bn(e, t) {
-    let n = false;
+  function Yn(e2, t2) {
+    let n2 = false;
     for (; ; ) {
-      if (0 == e.ce && (d_(e), 0 == e.ce)) {
-        if (0 == t) return 0;
+      if (0 == e2.ce && (c_(e2), 0 == e2.ce)) {
+        if (0 == t2) return 0;
         break;
       }
-      if (e.se = 0, n = ye(e, e.u[e.ae]), e.ce--, e.ae++, n) {
-        let t2 = j(e, false);
-        if (null != t2) return t2;
+      if (e2.se = 0, n2 = De(e2, e2.u[e2.ue]), e2.ce--, e2.ue++, n2) {
+        let t3 = j(e2, false);
+        if (null != t3) return t3;
       }
     }
-    if (e.le = 0, 4 == t) {
-      return j(e, true) ?? 3;
+    if (e2._e = 0, 4 == t2) {
+      let t3 = j(e2, true);
+      return null != t3 ? t3 : 3;
     }
-    if (e.I) {
-      let t2 = j(e, false);
-      if (null != t2) return t2;
+    if (e2.N) {
+      let t3 = j(e2, false);
+      if (null != t3) return t3;
     }
     return 1;
   }
   var ue = 852;
-  var m_ = 592;
-  var b_ = 594;
-  var zt = ge.map((e) => e + 1);
-  var Ct = Te.subarray(0, -1).map((e) => e + 3);
-  var Fn = [16, 1, 73, 1, 200, 1];
-  var Zn = [144, 1, 72, 1, 78, 1];
-  var Lt = Ee.map(Gt);
-  var Ot = Ee.map(Kt);
-  Lt.push(64, 2), Ot.push(142, 2);
-  var Ht = de.slice(0, -2).map(Gt);
-  var Ut = de.slice(0, -2).map(Kt);
-  Ht.push(...Fn), Ut.push(...Zn);
-  var Bt = new E([...Ct, 258, 0, 0]);
-  var Ft = new E([...Ct, 3, 0, 0]);
-  var Zt = te(Ht);
-  var Pt = te(Ut);
-  var Mt = new E([...zt, 0, 0]);
-  var Xt = new E([...zt, 32769, 49153]);
-  var Yt = te(Lt);
-  var Wt = te(Ot);
-  function Gt(e, t) {
-    return t % 2 ? e : e + 16;
+  var d_ = 592;
+  var m_ = 594;
+  var Lt = Ee.map((e2) => e2 + 1);
+  var Ct = ge.subarray(0, -1).map((e2) => e2 + 3);
+  var Xn = [16, 1, 73, 1, 200, 1];
+  var Wn = [144, 1, 72, 1, 78, 1];
+  var Ut = Se.map(qt);
+  var Ht = Se.map(Vt);
+  Ut.push(64, 2), Ht.push(142, 2);
+  var Bt = de.slice(0, -2).map(qt);
+  var Ft = de.slice(0, -2).map(Vt);
+  Bt.push(...Xn), Ft.push(...Wn);
+  var Zt = new g2([...Ct, 258, 0, 0]);
+  var Pt = new g2([...Ct, 3, 0, 0]);
+  var Mt = te(Bt);
+  var Yt = te(Ft);
+  var Xt = new g2([...Lt, 0, 0]);
+  var Wt = new g2([...Lt, 32769, 49153]);
+  var Gt = te(Ut);
+  var Kt = te(Ht);
+  function qt(e2, t2) {
+    return t2 % 2 ? e2 : e2 + 16;
   }
-  function Kt(e, t) {
-    return t % 2 ? e : e + 128;
+  function Vt(e2, t2) {
+    return t2 % 2 ? e2 : e2 + 128;
   }
-  function Vt(e, t) {
-    let n, r = e.l, i = e.next_in_index, f = e.next_out_index, _ = e.next_in, l = e.next_out, o = r.u, u = r.p >>> 0, a = r.L >>> 0, c = r.et, s = r.tt, d = (1 << r.nt) - 1, h = (1 << r.rt) - 1, w = r.h >>> 0, k2 = r.v >>> 0, b = r.m >>> 0, g3 = r.it, v2 = f - (t - e.avail_out), m = f + (e.avail_out - 257), x2 = i + (e.avail_in - 5), y = 0, p = 0, L2 = 0, M2 = 0;
+  function $t(e2, t2) {
+    let n2, r2 = e2._, i = e2.next_in_index, f2 = e2.next_out_index, l2 = e2.next_in, _ = e2.next_out, o2 = r2.u, a2 = r2.p >>> 0, u = r2.T >>> 0, c2 = r2.et, s2 = r2.tt, h = (1 << r2.nt) - 1, d = (1 << r2.rt) - 1, w = r2.h >>> 0, b = r2.m >>> 0, k2 = r2.v >>> 0, g3 = r2.it, m = f2 - (t2 - e2.avail_out), v = f2 + (e2.avail_out - 257), p2 = i + (e2.avail_in - 5), x = 0, T9 = 0, y = 0, I2 = 0;
     e: do {
-      for (; a < 15; ) {
-        if (!(i < _.length)) break e;
-        u += _[i++] << a, a += 8;
+      for (; u < 15; ) {
+        if (!(i < l2.length)) break e;
+        a2 += l2[i++] << u, u += 8;
       }
-      n = c[u & d];
+      n2 = c2[a2 & h];
       t: for (; ; ) {
-        if (L2 = n.ft, u >>>= L2, a -= L2, L2 = n._t, 0 == L2) {
-          l[f++] = n.lt;
+        if (y = n2 >>> 16 & 255, a2 >>>= y, u -= y, y = n2 >>> 24, 0 == y) {
+          _[f2++] = 65535 & n2;
           break;
         }
-        if (16 & L2) {
-          if (y = n.lt, L2 &= 15, L2) {
-            for (; a < L2; ) {
-              if (!(i < _.length)) {
-                r.ot = 16200;
+        if (16 & y) {
+          if (x = 65535 & n2, y &= 15, y) {
+            for (; u < y; ) {
+              if (!(i < l2.length)) {
+                r2.ft = 16200;
                 break e;
               }
-              u += _[i++] << a, a += 8;
+              a2 += l2[i++] << u, u += 8;
             }
-            y += u & (1 << L2) - 1, u >>>= L2, a -= L2;
+            x += a2 & (1 << y) - 1, a2 >>>= y, u -= y;
           }
-          for (; a < 15; ) {
-            if (!(i < _.length)) {
-              r.ot = 16200;
+          for (; u < 15; ) {
+            if (!(i < l2.length)) {
+              r2.ft = 16200;
               break e;
             }
-            u += _[i++] << a, a += 8;
+            a2 += l2[i++] << u, u += 8;
           }
-          n = s[u & h];
+          n2 = s2[a2 & d];
           n: for (; ; ) {
-            if (L2 = n.ft, u >>>= L2, a -= L2, L2 = n._t, 16 & L2) {
-              if (p = n.lt, L2 &= 15, L2) {
-                for (; a < L2; ) {
-                  if (!(i < _.length)) {
-                    r.ot = 16200;
+            if (y = n2 >>> 16 & 255, a2 >>>= y, u -= y, y = n2 >>> 24, 16 & y) {
+              if (T9 = 65535 & n2, y &= 15, y) {
+                for (; u < y; ) {
+                  if (!(i < l2.length)) {
+                    r2.ft = 16200;
                     break e;
                   }
-                  u += _[i++] << a, a += 8;
+                  a2 += l2[i++] << u, u += 8;
                 }
-                p += u & (1 << L2) - 1, u >>>= L2, a -= L2;
+                T9 += a2 & (1 << y) - 1, a2 >>>= y, u -= y;
               }
-              let t2 = y, c2 = f - v2;
-              if (p > c2) {
-                let n2 = p - c2;
-                if (n2 > k2 && g3) {
-                  e.msg = "invalid distance too far back", r.ot = 16209;
+              let t3 = x, c3 = f2 - m;
+              if (T9 > c3) {
+                let n3 = T9 - c3;
+                if (n3 > b && g3) {
+                  e2.msg = "invalid distance too far back", r2.ft = 16209;
                   break e;
                 }
-                if (0 == b) {
-                  if (M2 = w - n2, !(n2 < t2)) {
-                    for (let e2 = 0; e2 < t2; ++e2) l[f++] = o[M2++];
+                if (0 == k2) {
+                  if (I2 = w - n3, !(n3 < t3)) {
+                    for (let e3 = 0; e3 < t3; ++e3) _[f2++] = o2[I2++];
                     continue e;
                   }
-                  for (let e2 = 0; e2 < n2; ++e2) l[f++] = o[M2++];
-                  t2 -= n2, M2 = f - p;
-                } else if (b < n2) {
-                  M2 = w + b - n2;
-                  let e2 = n2 - b;
-                  if (!(e2 < t2)) {
-                    for (let e3 = 0; e3 < t2; ++e3) l[f++] = o[M2++];
+                  for (let e3 = 0; e3 < n3; ++e3) _[f2++] = o2[I2++];
+                  t3 -= n3, I2 = f2 - T9;
+                } else if (k2 < n3) {
+                  I2 = w + k2 - n3;
+                  let e3 = n3 - k2;
+                  if (!(e3 < t3)) {
+                    for (let e4 = 0; e4 < t3; ++e4) _[f2++] = o2[I2++];
                     continue e;
                   }
-                  for (let t3 = 0; t3 < e2; ++t3) l[f++] = o[M2++];
-                  if (t2 -= e2, M2 = 0, b < t2) {
-                    for (let e3 = 0; e3 < b; ++e3) l[f++] = o[M2++];
-                    t2 -= b, M2 = f - p;
+                  for (let t4 = 0; t4 < e3; ++t4) _[f2++] = o2[I2++];
+                  if (t3 -= e3, I2 = 0, !(k2 < t3)) {
+                    for (let e4 = 0; e4 < t3; ++e4) _[f2++] = o2[I2++];
+                    continue e;
                   }
+                  for (let e4 = 0; e4 < k2; ++e4) _[f2++] = o2[I2++];
+                  t3 -= k2, I2 = f2 - T9;
                 } else {
-                  if (M2 = b - n2, !(n2 < t2)) {
-                    for (let e2 = 0; e2 < t2; ++e2) l[f++] = o[M2++];
+                  if (I2 = k2 - n3, !(n3 < t3)) {
+                    for (let e3 = 0; e3 < t3; ++e3) _[f2++] = o2[I2++];
                     continue e;
                   }
-                  for (let e2 = 0; e2 < n2; ++e2) l[f++] = o[M2++];
-                  t2 -= n2, M2 = f - p;
+                  for (let e3 = 0; e3 < n3; ++e3) _[f2++] = o2[I2++];
+                  t3 -= n3, I2 = f2 - T9;
                 }
-                for (; t2 > 2; ) l[f++] = l[M2++], l[f++] = l[M2++], l[f++] = l[M2++], t2 -= 3;
-                t2 && (l[f++] = l[M2++], t2 > 1 && (l[f++] = l[M2++]));
+                for (; t3 > 2; ) _[f2++] = _[I2++], _[f2++] = _[I2++], _[f2++] = _[I2++], t3 -= 3;
+                t3 && (_[f2++] = _[I2++], t3 > 1 && (_[f2++] = _[I2++]));
               } else {
-                for (M2 = f - p; t2 > 2; ) l[f++] = l[M2++], l[f++] = l[M2++], l[f++] = l[M2++], t2 -= 3;
-                t2 && (l[f++] = l[M2++], t2 > 1 && (l[f++] = l[M2++]));
+                for (I2 = f2 - T9; t3 > 2; ) _[f2++] = _[I2++], _[f2++] = _[I2++], _[f2++] = _[I2++], t3 -= 3;
+                t3 && (_[f2++] = _[I2++], t3 > 1 && (_[f2++] = _[I2++]));
               }
               break;
             }
-            if (64 & L2) {
-              e.msg = "invalid distance code", r.ot = 16209;
+            if (64 & y) {
+              e2.msg = "invalid distance code", r2.ft = 16209;
               break e;
             }
-            n = s[n.lt + (u & (1 << L2) - 1)];
+            n2 = s2[(65535 & n2) + (a2 & (1 << y) - 1)];
             continue n;
           }
           break;
         }
-        if (64 & L2) {
-          if (32 & L2) {
-            r.ot = 16191;
+        if (64 & y) {
+          if (32 & y) {
+            r2.ft = 16191;
             break e;
           }
-          e.msg = "invalid literal/length code", r.ot = 16209;
+          e2.msg = "invalid literal/length code", r2.ft = 16209;
           break e;
         }
-        n = c[n.lt + (u & (1 << L2) - 1)];
+        n2 = c2[(65535 & n2) + (a2 & (1 << y) - 1)];
         continue t;
       }
-    } while (i < x2 && f < m);
-    let E2 = a >> 3;
-    i -= E2, a -= E2 << 3, u &= (1 << a) - 1, e.next_in_index = i, e.next_out_index = f, e.avail_in = i < x2 ? x2 - i + 5 : 5 - (i - x2), e.avail_out = f < m ? m - f + 257 : 257 - (f - m), r.p = u >>> 0, r.L = a >>> 0;
+    } while (i < p2 && f2 < v);
+    let M2 = u >> 3;
+    i -= M2, u -= M2 << 3, a2 &= (1 << u) - 1, e2.next_in_index = i, e2.next_out_index = f2, e2.avail_in = i < p2 ? p2 - i + 5 : 5 - (i - p2), e2.avail_out = f2 < v ? v - f2 + 257 : 257 - (f2 - v), r2.p = a2 >>> 0, r2.T = u >>> 0;
   }
-  function Z_(e, t) {
-    let n = [], r = t ? ue + b_ : ue + m_;
-    return { ...Qe(e, 0), o: e, ot: 16180, ut: false, H: 0, ct: false, st: 0, dt: 0, ht: 0, wt: 0, u: Z, kt: 0, bt: 0, Pe: 0, et: n, tt: n, nt: 0, rt: 0, gt: 0, vt: 0, xt: 0, yt: 0, Lt: n, Mt: new E(320), Et: new E(288), zt: new v(r).fill(null).map(() => pe()), Zt: 0, it: true, Nt: 0, Wt: 0, jt: t };
+  var Gn = new R(0);
+  function M_(e2, t2) {
+    let n2 = Gn, r2 = t2 ? ue + m_ : ue + d_;
+    return { ...$e(e2, 0), o: e2, ft: 16180, lt: false, P: 0, _t: false, ot: 0, ut: 0, ct: 0, st: 0, u: Z, ht: 0, dt: 0, Ge: 0, et: n2, tt: n2, nt: 0, rt: 0, wt: 0, bt: 0, kt: 0, gt: 0, vt: n2, xt: new g2(320), Tt: new g2(288), yt: new R(r2), It: 0, it: true, Mt: 0, zt: 0, Ct: t2 };
   }
-  function pe(e = 0, t = 0, n = 0) {
-    return { _t: e, ft: t, lt: n };
+  function We(e2, t2, n2) {
+    return e2 << 24 | t2 << 16 | n2;
   }
-  function P_(e = 1) {
-    return { _t: 64, ft: e, lt: 0 };
+  function b_(e2 = 0, t2 = 0, n2 = 0) {
+    return We(e2, t2, n2);
   }
-  function jt(e = 0) {
-    return { _t: 96, ft: e, lt: 0 };
+  function s_(e2 = 1) {
+    return We(64, e2, 0);
   }
-  function M_(e) {
-    return (255 & e) << 24 | (e >> 8 & 255) << 16 | (e >> 16 & 255) << 8 | e >> 24 & 255;
+  function Jt(e2 = 0) {
+    return We(96, e2, 0);
   }
-  var Le = 15;
-  var Mn = { jt: false, Qt: Bt, Dt: Zt, St: Mt, $t: Yt, qt: 20, Tt: 257, At: 0, It: m_, Ut: false, Bt: true };
-  var Xn = { jt: true, Qt: Ft, Dt: Pt, St: Xt, $t: Wt, qt: 19, Tt: 256, At: -1, It: b_, Ut: true, Bt: false };
-  function Oe(e, t, n, r, i, f, _, l) {
-    let o, u, a, c, s, d, h, w, k2, b, g3, v2, m, x2, y, p, L2, M2, z2, Z2 = new E(Le + 1), N2 = new E(Le + 1), W2 = l ? Xn : Mn;
-    for (o = 0; o <= Le; o++) Z2[o] = 0;
-    for (u = 0; u < n; u++) Z2[t[u]]++;
-    for (s = i.Ct, c = Le; c >= 1 && 0 == Z2[c]; c--) ;
-    if (s > c && (s = c), 0 == c) return W2.Bt ? (y = P_(1), r.Ct[0] = y, r.Ct[1] = y, i.Ct = 1, 0) : -1;
-    for (a = 1; a < c && 0 == Z2[a]; a++) ;
-    for (s < a && (s = a), w = 1, o = 1; o <= Le; o++) if (w <<= 1, w -= Z2[o], w < 0) return -1;
-    if (w > 0 && (0 == e || 1 != c)) return -1;
-    for (N2[1] = 0, o = 1; o < Le; o++) N2[o + 1] = N2[o] + Z2[o];
-    for (u = 0; u < n; u++) 0 != t[u] && (f[N2[t[u]]++] = u);
-    switch (e) {
+  function Y_(e2) {
+    return ((255 & e2) << 24 | (e2 >> 8 & 255) << 16 | (e2 >> 16 & 255) << 8 | e2 >> 24 & 255) >>> 0;
+  }
+  var Oe = 15;
+  var qn = { Ct: false, Zt, Wt: Mt, qt: Xt, Ot: Gt, St: 20, Dt: 257, jt: 0, At: d_, Qt: false, Nt: true };
+  var Vn = { Ct: true, Zt: Pt, Wt: Yt, qt: Wt, Ot: Kt, St: 19, Dt: 256, jt: -1, At: m_, Qt: true, Nt: false };
+  function Le(e2, t2, n2, r2, i, f2, l2, _) {
+    let o2, a2, u, c2, s2, h, d, w, b, k2, m, v, p2, x, T9, y, I2, M2, z2, C2 = new g2(Oe + 1), Z2 = new g2(Oe + 1), W2 = _ ? Vn : qn;
+    for (o2 = 0; o2 <= Oe; o2++) C2[o2] = 0;
+    for (a2 = 0; a2 < n2; a2++) C2[t2[a2]]++;
+    for (s2 = i.Rt, c2 = Oe; c2 >= 1 && 0 == C2[c2]; c2--) ;
+    if (s2 > c2 && (s2 = c2), 0 == c2) return W2.Nt ? (T9 = s_(1), r2.Rt[0] = T9, r2.Rt[1] = T9, i.Rt = 1, 0) : -1;
+    for (u = 1; u < c2 && 0 == C2[u]; u++) ;
+    for (s2 < u && (s2 = u), w = 1, o2 = 1; o2 <= Oe; o2++) if (w <<= 1, w -= C2[o2], w < 0) return -1;
+    if (w > 0 && (0 == e2 || 1 != c2)) return -1;
+    for (Z2[1] = 0, o2 = 1; o2 < Oe; o2++) Z2[o2 + 1] = Z2[o2] + C2[o2];
+    for (a2 = 0; a2 < n2; a2++) 0 != t2[a2] && (f2[Z2[t2[a2]]++] = a2);
+    switch (e2) {
       case 0:
-        L2 = M2 = f, z2 = W2.qt;
+        I2 = M2 = f2, z2 = W2.St;
         break;
       case 1:
-        L2 = W2.Qt, M2 = W2.Dt, z2 = W2.Tt;
+        I2 = W2.Zt, M2 = W2.Wt, z2 = W2.Dt;
         break;
       default:
-        L2 = W2.St, M2 = W2.$t, z2 = W2.At;
+        I2 = W2.qt, M2 = W2.Ot, z2 = W2.jt;
     }
-    if (b = 0, u = 0, o = a, p = _.Ct, d = s, h = 0, m = -1, k2 = 1 << s, x2 = k2 - 1, 1 == e && (W2.Ut ? k2 >= ue : k2 > ue) || 2 == e && (W2.Ut ? k2 >= W2.It : k2 > W2.It)) return 1;
+    if (k2 = 0, a2 = 0, o2 = u, y = l2.Rt, h = s2, d = 0, p2 = -1, b = 1 << s2, x = b - 1, 1 == e2 && (W2.Qt ? b >= ue : b > ue) || 2 == e2 && (W2.Qt ? b >= W2.At : b > W2.At)) return 1;
     for (; ; ) {
-      y = Yn(f, u, o, h, e, L2, M2, z2, W2.jt), g3 = 1 << o - h, v2 = 1 << d, a = v2;
+      T9 = jn(f2, a2, o2, d, e2, I2, M2, z2, W2.Ct), m = 1 << o2 - d, v = 1 << h, u = v;
       do {
-        v2 -= g3;
-        let e2 = (b >> h) + v2;
-        r.Ct[p + e2] = { ...y };
-      } while (0 != v2);
-      for (g3 = 1 << o - 1; b & g3; ) g3 >>= 1;
-      if (0 != g3 ? (b &= g3 - 1, b += g3) : b = 0, u++, 0 == --Z2[o]) {
-        if (o == c) break;
-        o = t[f[u]];
+        v -= m;
+        let e3 = (k2 >> d) + v;
+        r2.Rt[y + e3] = T9;
+      } while (0 != v);
+      for (m = 1 << o2 - 1; k2 & m; ) m >>= 1;
+      if (0 != m ? (k2 &= m - 1, k2 += m) : k2 = 0, a2++, 0 == --C2[o2]) {
+        if (o2 == c2) break;
+        o2 = t2[f2[a2]];
       }
-      if (o > s && (b & x2) != m) {
-        for (0 == h && (h = s), p += 1 << d, d = o - h, w = 1 << d; d + h < c && (w -= Z2[d + h], !(w <= 0)); ) d++, w <<= 1;
-        if (k2 += 1 << d, 1 == e && (W2.Ut ? k2 >= ue : k2 > ue) || 2 == e && (W2.Ut ? k2 >= W2.It : k2 > W2.It)) return 1;
-        m = b & x2, r.Ct[_.Ct + m] = { _t: d, ft: s, lt: p - _.Ct };
+      if (o2 > s2 && (k2 & x) != p2) {
+        for (0 == d && (d = s2), y += 1 << h, h = o2 - d, w = 1 << h; h + d < c2 && (w -= C2[h + d], !(w <= 0)); ) h++, w <<= 1;
+        if (b += 1 << h, 1 == e2 && (W2.Qt ? b >= ue : b > ue) || 2 == e2 && (W2.Qt ? b >= W2.At : b > W2.At)) return 1;
+        p2 = k2 & x, r2.Rt[l2.Rt + p2] = We(h, s2, y - l2.Rt);
       }
     }
-    if (0 != b) for (y = P_(o - h); 0 != b; ) {
-      for (0 != h && (b & x2) != m && (h = 0, o = s, p = _.Ct, d = s, y.ft = o), r.Ct[p + (b >> h)] = { ...y }, g3 = 1 << o - 1; b & g3; ) g3 >>= 1;
-      0 != g3 ? (b &= g3 - 1, b += g3) : b = 0;
+    if (0 != k2) for (T9 = s_(o2 - d); 0 != k2; ) {
+      for (0 != d && (k2 & x) != p2 && (d = 0, o2 = s2, y = l2.Rt, h = s2, T9 = s_(o2)), r2.Rt[y + (k2 >> d)] = T9, m = 1 << o2 - 1; k2 & m; ) m >>= 1;
+      0 != m ? (k2 &= m - 1, k2 += m) : k2 = 0;
     }
-    return _.Ct += k2, i.Ct = s, 0;
+    return l2.Rt += b, i.Rt = s2, 0;
   }
-  function Yn(e, t, n, r, i, f, _, l, o) {
-    let u;
-    if (o ? e[t] < l : e[t] + 1 < l) u = pe(0, n - r, e[t]);
-    else if (o ? e[t] > l : e[t] >= l) if (o && 1 == i) {
-      let i2 = e[t] - 257;
-      u = pe(_[i2], n - r, f[i2]);
+  function jn(e2, t2, n2, r2, i, f2, l2, _, o2) {
+    let a2;
+    if (o2 ? e2[t2] < _ : e2[t2] + 1 < _) a2 = b_(0, n2 - r2, e2[t2]);
+    else if (o2 ? e2[t2] > _ : e2[t2] >= _) if (o2 && 1 == i) {
+      let i2 = e2[t2] - 257;
+      a2 = b_(l2[i2], n2 - r2, f2[i2]);
     } else {
-      let i2 = o ? e[t] : e[t] - l;
-      u = pe(_[i2], n - r, f[i2]);
+      let i2 = o2 ? e2[t2] : e2[t2] - _;
+      a2 = b_(l2[i2], n2 - r2, f2[i2]);
     }
-    else u = jt(n - r);
-    return u;
+    else a2 = Jt(n2 - r2);
+    return a2;
   }
-  var Vn = { Xt: true, Ft: new v(544), Ht: [], Yt: [] };
-  var jn = { Xt: true, Ft: new v(544), Ht: [], Yt: [] };
-  function Jt(e) {
-    let t = Je();
-    return t.l = Z_(t, !!e), t;
+  var p_ = new R(0);
+  var er = { Ht: true, Jt: new R(544), Ut: p_, Et: p_ };
+  var _r = { Ht: true, Jt: new R(544), Ut: p_, Et: p_ };
+  function Qt() {
+    let e2 = je();
+    return e2._ = M_(e2, false), e2;
   }
-  function Ke(e) {
-    let t;
-    return !(e && (t = e.l, !(!t || t.o != e || t.jt && (t.ot < 16191 || t.ot > 16209) || !t.jt && (t.ot < 16180 || t.ot > 16211))));
+  function Ge(e2) {
+    let t2;
+    return !(e2 && (t2 = e2._, !(!t2 || t2.o != e2 || t2.Ct && (t2.ft < 16191 || t2.ft > 16209) || !t2.Ct && (t2.ft < 16180 || t2.ft > 16211))));
   }
-  function Jn(e) {
-    let t;
-    return Ke(e) ? -2 : (t = e.l, e.total_in = e.total_out = t.wt = 0, e.msg = "", t.H && (e.i = 1 & t.H), t.ot = t.jt ? 16191 : 16180, t.ut = false, t.ct = false, t.st = -1, t.dt = t.jt ? 65536 : 32768, delete t.Y, t.p = 0, t.L = 0, t.et = t.zt, t.tt = t.zt, t.Lt = t.zt, t.it = true, t.Nt = -1, 0);
+  function tr(e2) {
+    let t2;
+    return Ge(e2) ? -2 : (t2 = e2._, e2.total_in = e2.total_out = t2.st = 0, e2.msg = "", t2.P && (e2.i = 1 & t2.P), t2.ft = t2.Ct ? 16191 : 16180, t2.lt = false, t2._t = false, t2.ot = -1, t2.ut = t2.Ct ? 65536 : 32768, delete t2.B, t2.p = 0, t2.T = 0, t2.et = t2.yt, t2.tt = t2.yt, t2.vt = t2.yt, t2.it = true, t2.Mt = -1, 0);
   }
-  function Qn(e) {
-    let t;
-    return Ke(e) ? -2 : (t = e.l, t.h = 0, t.v = 0, t.m = 0, Jn(e));
+  function nr(e2) {
+    let t2;
+    return Ge(e2) ? -2 : (t2 = e2._, t2.h = 0, t2.m = 0, t2.v = 0, tr(e2));
   }
-  function $n(e, t) {
-    let n, r, i;
-    if (Ke(e)) return -2;
-    if (r = e.l, r.jt ? (t = -16, i = 16) : i = 15, t < 0) {
-      if (t < -i) return -2;
-      n = 0, t = -t;
-    } else n = 5 + (t >> 4), !r.jt && t < 48 && (t &= 15);
-    return t && (t < 8 || t > i) ? -2 : (r.u.length > 0 && r.k != t && (r.u = Z), r.H = n, r.k = t, Qn(e));
+  function rr(e2, t2) {
+    let n2, r2;
+    if (Ge(e2)) return -2;
+    if (r2 = e2._, t2 < 0) {
+      if (t2 < -16) return -2;
+      n2 = 0, r2.Ct = -16 == t2, t2 = -t2;
+    } else n2 = 5 + (t2 >> 4), r2.Ct = false, t2 < 48 && (t2 &= 15);
+    let i = r2.Ct ? 16 : 15;
+    return t2 && (t2 < 8 || t2 > i) ? -2 : (r2.u.length > 0 && r2.k != t2 && (r2.u = Z), r2.P = n2, r2.k = t2, nr(e2));
   }
-  function Qt(e, t) {
-    let n, r;
-    if (!e) return -2;
-    e.msg = "";
-    let i = !!e.l.jt;
-    return r = Z_(e, i), i && (t = -16), e.l = r, r.o = e, r.ot = r.jt ? 16191 : 16180, n = $n(e, t), n;
+  function en(e2, t2) {
+    let n2, r2;
+    if (!e2) return -2;
+    e2.msg = "";
+    let i = -16 == t2;
+    return r2 = M_(e2, i), e2._ = r2, r2.o = e2, r2.ft = i ? 16191 : 16180, n2 = rr(e2, t2), n2;
   }
-  function er(e) {
-    let t = e.jt ? jn : Vn, n = { Ct: 0 };
-    if (t.Xt) {
-      let r, i, f;
-      for (r = 0; r < 144; ) e.Mt[r++] = 8;
-      for (; r < 256; ) e.Mt[r++] = 9;
-      for (; r < 280; ) e.Mt[r++] = 7;
-      for (; r < 288; ) e.Mt[r++] = 8;
-      for (let e2 = 0; e2 < 544; e2++) t.Ft[e2] = pe();
-      f = t.Ft, t.Ht = f, i = 9;
-      let _ = { Ct: f }, l = { Ct: i }, o = { Ct: 0 };
-      for (Oe(1, e.Mt, 288, _, l, e.Et, o, e.jt), f = _.Ct, i = l.Ct, e.Zt = o.Ct, r = 0; r < 32; ) e.Mt[r++] = 5;
+  function ar(e2) {
+    let t2 = e2.Ct ? _r : er, n2 = { Rt: 0 };
+    if (t2.Ht) {
+      let r2, i, f2;
+      for (r2 = 0; r2 < 144; ) e2.xt[r2++] = 8;
+      for (; r2 < 256; ) e2.xt[r2++] = 9;
+      for (; r2 < 280; ) e2.xt[r2++] = 7;
+      for (; r2 < 288; ) e2.xt[r2++] = 8;
+      t2.Jt.fill(0), f2 = t2.Jt, t2.Ut = f2, i = 9;
+      let l2 = { Rt: f2 }, _ = { Rt: i }, o2 = { Rt: 0 };
+      for (Le(1, e2.xt, 288, l2, _, e2.Tt, o2, e2.Ct), f2 = l2.Rt, i = _.Rt, e2.It = o2.Rt, r2 = 0; r2 < 32; ) e2.xt[r2++] = 5;
       i = 5;
-      let u = o.Ct, a = { Ct: f }, c = { Ct: i };
-      n.Ct = u, Oe(2, e.Mt, 32, a, c, e.Et, n, e.jt), t.Yt = f.slice(u), t.Xt = false;
+      let a2 = o2.Rt, u = { Rt: f2 }, c2 = { Rt: i };
+      n2.Rt = a2, Le(2, e2.xt, 32, u, c2, e2.Tt, n2, e2.Ct), t2.Et = f2.slice(a2), t2.Ht = false;
     }
-    e.et = t.Ht, e.nt = 9, e.tt = t.Yt, e.rt = 5, e.Zt = n.Ct;
+    e2.et = t2.Ut, e2.nt = 9, e2.tt = t2.Et, e2.rt = 5, e2.It = n2.Rt;
   }
-  function _r(e, t, n) {
-    let r = e.l;
-    if (!(r.u && 0 != r.u.length || (r.u = new x(1 << r.k), r.u))) return 1;
-    if (0 == r.h && (r.h = 1 << r.k, r.m = 0, r.v = 0), n >= r.h) M(r.u, 0, t, t.length - r.h, r.h), r.m = 0, r.v = r.h;
+  function ir(e2, t2, n2) {
+    let r2 = e2._;
+    if (!(r2.u && 0 != r2.u.length || (r2.u = new p(1 << r2.k), r2.u))) return 1;
+    if (0 == r2.h && (r2.h = 1 << r2.k, r2.v = 0, r2.m = 0), n2 >= r2.h) M(r2.u, 0, t2, t2.length - r2.h, r2.h), r2.v = 0, r2.m = r2.h;
     else {
-      let e2 = r.h - r.m;
-      e2 > n && (e2 = n), M(r.u, r.m, t, t.length - n, e2), (n -= e2) ? (M(r.u, 0, t, t.length - n, n), r.m = n, r.v = r.h) : (r.m += e2, r.m == r.h && (r.m = 0), r.v < r.h && (r.v += e2));
+      let e3 = r2.h - r2.v;
+      e3 > n2 && (e3 = n2), M(r2.u, r2.v, t2, t2.length - n2, e3), (n2 -= e3) ? (M(r2.u, 0, t2, t2.length - n2, n2), r2.v = n2, r2.m = r2.h) : (r2.v += e3, r2.v == r2.h && (r2.v = 0), r2.m < r2.h && (r2.m += e3));
     }
     return 0;
   }
-  var h_ = class extends z {
+  var S_ = class extends z {
     constructor() {
       super("Need more input");
     }
   };
-  function $t(e, t) {
-    let n, r, i, f, _, l, o, u, a, c, s, d, h, w, k2, b, g3, v2 = new x(4);
-    if (Ke(e) || !e.next_out || !e.next_in && 0 != e.avail_in) return -2;
-    l = 0, u = 0, o = 0, a = 0, r = Z, i = 0, f = Z, _ = 0, n = e.l, 16191 == n.ot && (n.ot = 16192), E2(), c = l, s = o, g3 = 0;
+  function _n(e2, t2) {
+    let n2, r2, i, f2, l2, _, o2, a2, u, c2, s2, h, d, w, b, k2, g3, m = new p(4);
+    if (Ge(e2) || !e2.next_out || !e2.next_in && 0 != e2.avail_in) return -2;
+    _ = 0, a2 = 0, o2 = 0, u = 0, r2 = Z, i = 0, f2 = Z, l2 = 0, n2 = e2._, 16191 == n2.ft && (n2.ft = 16192), I2(), c2 = _, s2 = o2, g3 = 0;
     try {
-      for (; ; ) switch (n.ot) {
+      for (; ; ) switch (n2.ft) {
         case 16180:
-          if (0 == n.H) {
-            n.ot = 16192;
+          if (0 == n2.P) {
+            n2.ft = 16192;
             break;
           }
-          if (Q2(16), 2 & n.H && 35615 == u) {
-            0 == n.k && (n.k = 15), n.ht = W(0), n.ht = p(n.ht, u), N2(), n.ot = 16181;
+          if (O2(16), 2 & n2.P && 35615 == a2) {
+            0 == n2.k && (n2.k = 15), n2.ct = W(0), n2.ct = T9(n2.ct, a2), C2(), n2.ft = 16181;
             break;
           }
-          if (n.Y && (n.Y.Ot = -1), !(1 & n.H) || ((D(8) << 8) + (u >> 8)) % 31) {
-            e.msg = "incorrect header check", n.ot = 16209;
+          if (n2.B && (n2.B.Yt = -1), !(1 & n2.P) || ((S(8) << 8) + (a2 >> 8)) % 31) {
+            e2.msg = "incorrect header check", n2.ft = 16209;
             break;
           }
-          if (8 != D(4)) {
-            e.msg = "unknown compression method", n.ot = 16209;
+          if (8 != S(4)) {
+            e2.msg = "unknown compression method", n2.ft = 16209;
             break;
           }
-          if (S(4), b = D(4) + 8, 0 == n.k && (n.k = b), b > 15 || b > n.k) {
-            e.msg = "invalid window size", n.ot = 16209;
+          if (D(4), k2 = S(4) + 8, 0 == n2.k && (n2.k = k2), k2 > 15 || k2 > n2.k) {
+            e2.msg = "invalid window size", n2.ft = 16209;
             break;
           }
-          n.dt = 1 << b, n.st = 0, e.i = n.ht = se(0), n.ot = 512 & u ? 16189 : 16191, N2();
+          n2.ut = 1 << k2, n2.ot = 0, e2.i = n2.ct = se(0), n2.ft = 512 & a2 ? 16189 : 16191, C2();
           break;
         case 16181:
-          if (Q2(16), n.st = u, 8 != (255 & n.st)) {
-            e.msg = "unknown compression method", n.ot = 16209;
+          if (O2(16), n2.ot = a2, 8 != (255 & n2.ot)) {
+            e2.msg = "unknown compression method", n2.ft = 16209;
             break;
           }
-          if (57344 & n.st) {
-            e.msg = "unknown header flags set", n.ot = 16209;
+          if (57344 & n2.ot) {
+            e2.msg = "unknown header flags set", n2.ft = 16209;
             break;
           }
-          n.Y && (n.Y.Oe = u >> 8 & 1), 512 & n.st && 4 & n.H && (n.ht = p(n.ht, u)), N2(), n.ot = 16182;
+          n2.B && (n2.B.Fe = a2 >> 8 & 1), 512 & n2.ot && 4 & n2.P && (n2.ct = T9(n2.ct, a2)), C2(), n2.ft = 16182;
         case 16182:
-          Q2(32), n.Y && (n.Y.Ke = u), 512 & n.st && 4 & n.H && (n.ht = L2(n.ht, u)), N2(), n.ot = 16183;
+          O2(32), n2.B && (n2.B.Xe = a2), 512 & n2.ot && 4 & n2.P && (n2.ct = y(n2.ct, a2)), C2(), n2.ft = 16183;
         case 16183:
-          Q2(16), n.Y && (n.Y.Pt = 255 & u, n.Y.Ve = u >> 8), 512 & n.st && 4 & n.H && (n.ht = p(n.ht, u)), N2(), n.ot = 16184;
+          O2(16), n2.B && (n2.B.Pt = 255 & a2, n2.B.$e = a2 >> 8), 512 & n2.ot && 4 & n2.P && (n2.ct = T9(n2.ct, a2)), C2(), n2.ft = 16184;
         case 16184:
-          1024 & n.st ? (Q2(16), n.kt = u, n.Y && (n.Y.Ge = u), 512 & n.st && 4 & n.H && (n.ht = p(n.ht, u)), N2()) : n.Y && (n.Y.Pe = Z), n.ot = 16185;
+          1024 & n2.ot ? (O2(16), n2.ht = a2, n2.B && (n2.B.Ke = a2), 512 & n2.ot && 4 & n2.P && (n2.ct = T9(n2.ct, a2)), C2()) : n2.B && (n2.B.Ge = Z), n2.ft = 16185;
         case 16185:
-          if (1024 & n.st && (d = n.kt, d > l && (d = l), d && (n.Y && n.Y.Pe && n.Y.Rt && (b = n.Y.Ge - n.kt) < n.Y.Rt && M(n.Y.Pe, b, r, i, d), 512 & n.st && 4 & n.H && (n.ht = W(n.ht, r.subarray(i, i + d), d)), l -= d, i += d, n.kt -= d), n.kt)) return m();
-          n.kt = 0, n.ot = 16186;
+          if (1024 & n2.ot && (h = n2.ht, h > _ && (h = _), h && (n2.B && n2.B.Ge && n2.B.Bt && (k2 = n2.B.Ke - n2.ht) < n2.B.Bt && M(n2.B.Ge, k2, r2, i, h), 512 & n2.ot && 4 & n2.P && (n2.ct = W(n2.ct, r2.subarray(i, i + h), h)), _ -= h, i += h, n2.ht -= h), n2.ht)) return v();
+          n2.ht = 0, n2.ft = 16186;
         case 16186:
-          if (2048 & n.st) {
-            if (0 == l) return m();
-            d = 0;
+          if (2048 & n2.ot) {
+            if (0 == _) return v();
+            h = 0;
             do {
-              b = r[i + d++], n.Y && n.Y.Jt && n.kt < n.Y.Jt && (n.Y.Re[n.kt++] = b);
-            } while (b && d < l);
-            if (512 & n.st && 4 & n.H && (n.ht = W(n.ht, r.subarray(i, i + d), d)), l -= d, i += d, b) return m();
-          } else n.Y && (n.Y.Re = Z);
-          n.kt = 0, n.ot = 16187;
+              k2 = r2[i + h++], n2.B && n2.B.Ft && n2.ht < n2.B.Ft && (n2.B.Ve[n2.ht++] = k2);
+            } while (k2 && h < _);
+            if (512 & n2.ot && 4 & n2.P && (n2.ct = W(n2.ct, r2.subarray(i, i + h), h)), _ -= h, i += h, k2) return v();
+          } else n2.B && (n2.B.Ve = Z);
+          n2.ht = 0, n2.ft = 16187;
         case 16187:
-          if (4096 & n.st) {
-            if (0 == l) return m();
-            d = 0;
+          if (4096 & n2.ot) {
+            if (0 == _) return v();
+            h = 0;
             do {
-              b = r[i + d++], n.Y && n.Y.Kt && n.kt < n.Y.Kt && (n.Y.Je[n.kt++] = b);
-            } while (b && d < l);
-            if (512 & n.st && 4 & n.H && (n.ht = W(n.ht, r.subarray(i, i + d), d)), l -= d, i += d, b) return m();
-          } else n.Y && (n.Y.Je = Z);
-          n.ot = 16188;
+              k2 = r2[i + h++], n2.B && n2.B.Gt && n2.ht < n2.B.Gt && (n2.B.Le[n2.ht++] = k2);
+            } while (k2 && h < _);
+            if (512 & n2.ot && 4 & n2.P && (n2.ct = W(n2.ct, r2.subarray(i, i + h), h)), _ -= h, i += h, k2) return v();
+          } else n2.B && (n2.B.Le = Z);
+          n2.ft = 16188;
         case 16188:
-          if (512 & n.st) {
-            if (Q2(16), 4 & n.H && u != (65535 & n.ht)) {
-              e.msg = "header crc mismatch", n.ot = 16209;
+          if (512 & n2.ot) {
+            if (O2(16), 4 & n2.P && a2 != (65535 & n2.ct)) {
+              e2.msg = "header crc mismatch", n2.ft = 16209;
               break;
             }
-            N2();
+            C2();
           }
-          n.Y && (n.Y.Ye = n.st >> 9 & 1, n.Y.Ot = 1), e.i = n.ht = W(0), n.ot = 16191;
+          n2.B && (n2.B.Be = n2.ot >> 9 & 1, n2.B.Yt = 1), e2.i = n2.ct = W(0), n2.ft = 16191;
           break;
         case 16189:
-          Q2(32), e.i = n.ht = M_(u), N2(), n.ot = 16190;
+          O2(32), e2.i = n2.ct = Y_(a2), C2(), n2.ft = 16190;
         case 16190:
-          if (!n.ct) return z2(), 2;
-          e.i = n.ht = se(0), n.ot = 16191;
+          if (!n2._t) return z2(), 2;
+          e2.i = n2.ct = se(0), n2.ft = 16191;
         case 16191:
-          if (5 == t || 6 == t) return m();
+          if (5 == t2 || 6 == t2) return v();
         case 16192:
-          if (n.ut) {
-            $2(), n.ot = 16206;
+          if (n2.lt) {
+            j2(), n2.ft = 16206;
             break;
           }
-          switch (Q2(3), n.ut = !!D(1), S(1), D(2)) {
+          switch (O2(3), n2.lt = !!S(1), D(1), S(2)) {
             case 0:
-              n.ot = 16193;
+              n2.ft = 16193;
               break;
             case 1:
-              if (er(n), n.ot = 16199, 6 == t) return S(2), m();
+              if (ar(n2), n2.ft = 16199, 6 == t2) return D(2), v();
               break;
             case 2:
-              n.ot = 16196;
+              n2.ft = 16196;
               break;
             case 3:
-              e.msg = "invalid block type", n.ot = 16209;
+              e2.msg = "invalid block type", n2.ft = 16209;
           }
-          S(2);
+          D(2);
           break;
         case 16193:
-          if ($2(), Q2(32), (65535 & u) != (u >>> 16 ^ 65535)) {
-            e.msg = "invalid stored block lengths", n.ot = 16209;
+          if (j2(), O2(32), (65535 & a2) != (a2 >>> 16 ^ 65535)) {
+            e2.msg = "invalid stored block lengths", n2.ft = 16209;
             break;
           }
-          if (n.kt = 65535 & u, N2(), n.ot = 16194, 6 == t) return m();
+          if (n2.ht = 65535 & a2, C2(), n2.ft = 16194, 6 == t2) return v();
         case 16194:
-          n.ot = 16195;
+          n2.ft = 16195;
         case 16195:
-          if (d = n.kt, d) {
-            if (d > l && (d = l), d > o && (d = o), 0 == d) return m();
-            M(f, _, r, i, d), l -= d, i += d, o -= d, _ += d, n.kt -= d;
+          if (h = n2.ht, h) {
+            if (h > _ && (h = _), h > o2 && (h = o2), 0 == h) return v();
+            M(f2, l2, r2, i, h), _ -= h, i += h, o2 -= h, l2 += h, n2.ht -= h;
             break;
           }
-          n.ot = 16191;
+          n2.ft = 16191;
           break;
         case 16196:
-          if (Q2(14), n.vt = D(5) + 257, S(5), n.xt = D(5) + 1, S(5), n.gt = D(4) + 4, S(4), n.vt > 286 || !n.jt && n.xt > 30) {
-            e.msg = n.jt ? "too many length" : "too many length or distance symbols", n.ot = 16209;
+          if (O2(14), n2.bt = S(5) + 257, D(5), n2.kt = S(5) + 1, D(5), n2.wt = S(4) + 4, D(4), n2.bt > 286 || !n2.Ct && n2.kt > 30) {
+            e2.msg = n2.Ct ? "too many length" : "too many length or distance symbols", n2.ft = 16209;
             break;
           }
-          n.yt = 0, n.ot = 16197;
+          n2.gt = 0, n2.ft = 16197;
         case 16197:
-          for (; n.yt < n.gt; ) Q2(3), n.Mt[Se[n.yt++]] = D(3), S(3);
-          for (; n.yt < 19; ) n.Mt[Se[n.yt++]] = 0;
-          n.Lt = n.zt, n.et = n.tt = n.Lt, n.nt = 7;
-          let c2 = { Ct: n.Lt }, v3 = { Ct: n.nt }, x2 = { Ct: 0 };
-          if (g3 = Oe(0, n.Mt, 19, c2, v3, n.Et, x2, n.jt), n.Lt = c2.Ct, n.nt = v3.Ct, g3) {
-            e.msg = "invalid code lengths set", n.ot = 16209;
+          for (; n2.gt < n2.wt; ) O2(3), n2.xt[pe[n2.gt++]] = S(3), D(3);
+          for (; n2.gt < 19; ) n2.xt[pe[n2.gt++]] = 0;
+          n2.vt = n2.yt, n2.et = n2.tt = n2.vt, n2.nt = 7;
+          let c3 = { Rt: n2.vt }, m2 = { Rt: n2.nt }, p2 = { Rt: 0 };
+          if (g3 = Le(0, n2.xt, 19, c3, m2, n2.Tt, p2, n2.Ct), n2.vt = c3.Rt, n2.nt = m2.Rt, g3) {
+            e2.msg = "invalid code lengths set", n2.ft = 16209;
             break;
           }
-          n.yt = 0, n.ot = 16198;
+          n2.gt = 0, n2.ft = 16198;
         case 16198:
-          for (; n.yt < n.vt + n.xt; ) {
-            for (; w = n.et[D(n.nt)], !(w.ft <= a); ) j2();
-            if (w.lt < 16) S(w.ft), n.Mt[n.yt++] = w.lt;
+          for (; n2.gt < n2.bt + n2.kt; ) {
+            for (; w = n2.et[S(n2.nt)], !((w >>> 16 & 255) <= u); ) q2();
+            if ((65535 & w) < 16) D(w >>> 16 & 255), n2.xt[n2.gt++] = 65535 & w;
             else {
-              if (16 == w.lt) {
-                if (Q2(w.ft + 2), S(w.ft), 0 == n.yt) {
-                  e.msg = "invalid bit length repeat", n.ot = 16209;
+              if (16 == (65535 & w)) {
+                if (O2(2 + (w >>> 16 & 255)), D(w >>> 16 & 255), 0 == n2.gt) {
+                  e2.msg = "invalid bit length repeat", n2.ft = 16209;
                   break;
                 }
-                b = n.Mt[n.yt - 1], d = 3 + D(2), S(2);
-              } else 17 == w.lt ? (Q2(w.ft + 3), S(w.ft), b = 0, d = 3 + D(3), S(3)) : (Q2(w.ft + 7), S(w.ft), b = 0, d = 11 + D(7), S(7));
-              if (n.yt + d > n.vt + n.xt) {
-                e.msg = "invalid bit length repeat", n.ot = 16209;
+                k2 = n2.xt[n2.gt - 1], h = 3 + S(2), D(2);
+              } else 17 == (65535 & w) ? (O2(3 + (w >>> 16 & 255)), D(w >>> 16 & 255), k2 = 0, h = 3 + S(3), D(3)) : (O2(7 + (w >>> 16 & 255)), D(w >>> 16 & 255), k2 = 0, h = 11 + S(7), D(7));
+              if (n2.gt + h > n2.bt + n2.kt) {
+                e2.msg = "invalid bit length repeat", n2.ft = 16209;
                 break;
               }
-              for (; d--; ) n.Mt[n.yt++] = b;
+              for (; h--; ) n2.xt[n2.gt++] = k2;
             }
           }
-          if (16209 == n.ot) break;
-          if (0 == n.Mt[256]) {
-            e.msg = "invalid code -- missing end-of-block", n.ot = 16209;
+          if (16209 == n2.ft) break;
+          if (0 == n2.xt[256]) {
+            e2.msg = "invalid code -- missing end-of-block", n2.ft = 16209;
             break;
           }
-          n.Lt = n.zt, n.nt = 9;
-          let q2 = { Ct: n.Lt }, T8 = { Ct: n.nt }, A2 = { Ct: 0 };
-          g3 = Oe(1, n.Mt, n.vt, q2, T8, n.Et, A2, n.jt), n.Lt = q2.Ct, n.nt = T8.Ct;
-          let I = A2.Ct;
-          if (n.et = n.Lt.slice(0, I), g3) {
-            e.msg = "invalid literal/lengths set", n.ot = 16209;
+          n2.vt = n2.yt, n2.nt = 9;
+          let A = { Rt: n2.vt }, Q2 = { Rt: n2.nt }, N = { Rt: 0 };
+          g3 = Le(1, n2.xt, n2.bt, A, Q2, n2.Tt, N, n2.Ct), n2.vt = A.Rt, n2.nt = Q2.Rt;
+          let R2 = N.Rt;
+          if (n2.et = n2.vt.slice(0, R2), g3) {
+            e2.msg = "invalid literal/lengths set", n2.ft = 16209;
             break;
           }
-          n.rt = 6;
-          let U2 = n.Mt.subarray(n.vt, n.vt + n.xt), B = { Ct: n.Lt }, C = { Ct: n.rt }, X = { Ct: I };
-          if (g3 = Oe(2, U2, n.xt, B, C, n.Et, X, n.jt), n.Lt = B.Ct, n.rt = C.Ct, n.tt = n.Lt.slice(I), g3) {
-            e.msg = "invalid distances set", n.ot = 16209;
+          n2.rt = 6;
+          let H2 = n2.xt.subarray(n2.bt, n2.bt + n2.kt), J2 = { Rt: n2.vt }, U = { Rt: n2.rt }, E = { Rt: R2 };
+          if (g3 = Le(2, H2, n2.kt, J2, U, n2.Tt, E, n2.Ct), n2.vt = J2.Rt, n2.rt = U.Rt, n2.tt = n2.vt.slice(R2), g3) {
+            e2.msg = "invalid distances set", n2.ft = 16209;
             break;
           }
-          if (n.ot = 16199, 6 == t) return m();
+          if (n2.ft = 16199, 6 == t2) return v();
         case 16199:
-          n.ot = 16200;
+          n2.ft = 16200;
         case 16200:
-          if (!n.jt && l >= 6 && o >= 258) {
-            z2(), Vt(e, s), E2(), 16191 == n.ot && (n.Nt = -1);
+          if (!n2.Ct && _ >= 6 && o2 >= 258) {
+            z2(), $t(e2, s2), I2(), 16191 == n2.ft && (n2.Mt = -1);
             break;
           }
-          for (n.Nt = 0; w = n.et[D(n.nt)], !(w.ft <= a); ) j2();
-          if (w._t && !(240 & w._t)) {
-            for (k2 = w; w = n.et[k2.lt + (D(k2.ft + k2._t) >> k2.ft)], !(k2.ft + w.ft <= a); ) j2();
-            S(k2.ft), n.Nt += k2.ft;
+          for (n2.Mt = 0; w = n2.et[S(n2.nt)], !((w >>> 16 & 255) <= u); ) q2();
+          if (w >>> 24 && !(w >>> 24 & 240)) {
+            for (b = w; w = n2.et[(65535 & b) + (S((b >>> 16 & 255) + (b >>> 24)) >> (b >>> 16 & 255))], !((b >>> 16 & 255) + (w >>> 16 & 255) <= u); ) q2();
+            D(b >>> 16 & 255), n2.Mt += b >>> 16 & 255;
           }
-          if (S(w.ft), n.Nt += w.ft, n.kt = w.lt, 0 == w._t) {
-            n.ot = 16205;
+          if (D(w >>> 16 & 255), n2.Mt += w >>> 16 & 255, n2.ht = 65535 & w, !(w >>> 24)) {
+            n2.ft = 16205;
             break;
           }
-          if (32 & w._t) {
-            n.Nt = -1, n.ot = 16191;
+          if (w >>> 24 & 32) {
+            n2.Mt = -1, n2.ft = 16191;
             break;
           }
-          if (64 & w._t) {
-            e.msg = "invalid literal/length code", n.ot = 16209;
+          if (w >>> 24 & 64) {
+            e2.msg = "invalid literal/length code", n2.ft = 16209;
             break;
           }
-          n.Pe = w._t & (n.jt ? 31 : 15), n.ot = 16201;
+          n2.Ge = w >>> 24 & (n2.Ct ? 31 : 15), n2.ft = 16201;
         case 16201:
-          n.Pe && (Q2(n.Pe), n.kt += D(n.Pe), S(n.Pe), n.Nt += n.Pe), n.Wt = n.kt, n.ot = 16202;
+          n2.Ge && (O2(n2.Ge), n2.ht += S(n2.Ge), D(n2.Ge), n2.Mt += n2.Ge), n2.zt = n2.ht, n2.ft = 16202;
         case 16202:
-          for (; w = n.tt[D(n.rt)], !(w.ft <= a); ) j2();
-          if (!(240 & w._t)) {
-            for (k2 = w; w = n.tt[k2.lt + (D(k2.ft + k2._t) >> k2.ft)], !(k2.ft + w.ft <= a); ) j2();
-            S(k2.ft), n.Nt += k2.ft;
+          for (; w = n2.tt[S(n2.rt)], !((w >>> 16 & 255) <= u); ) q2();
+          if (!(w >>> 24 & 240)) {
+            for (b = w; w = n2.tt[(65535 & b) + (S((b >>> 16 & 255) + (b >>> 24)) >> (b >>> 16 & 255))], !((b >>> 16 & 255) + (w >>> 16 & 255) <= u); ) q2();
+            D(b >>> 16 & 255), n2.Mt += b >>> 16 & 255;
           }
-          if (S(w.ft), n.Nt += w.ft, 64 & w._t) {
-            e.msg = "invalid distance code", n.ot = 16209;
+          if (D(w >>> 16 & 255), n2.Mt += w >>> 16 & 255, w >>> 24 & 64) {
+            e2.msg = "invalid distance code", n2.ft = 16209;
             break;
           }
-          n.bt = w.lt, n.Pe = 15 & w._t, n.ot = 16203;
+          n2.dt = 65535 & w, n2.Ge = w >>> 24 & 15, n2.ft = 16203;
         case 16203:
-          n.Pe && (Q2(n.Pe), n.bt += D(n.Pe), S(n.Pe), n.Nt += n.Pe), n.ot = 16204;
+          n2.Ge && (O2(n2.Ge), n2.dt += S(n2.Ge), D(n2.Ge), n2.Mt += n2.Ge), n2.ft = 16204;
         case 16204:
-          if (0 == o) return m();
-          if (d = s - o, n.bt > d) {
-            if (d = n.bt - d, d > n.v && n.it) {
-              e.msg = "invalid distance too far back", n.ot = 16209;
+          if (0 == o2) return v();
+          if (h = s2 - o2, n2.dt > h) {
+            if (h = n2.dt - h, h > n2.m && n2.it) {
+              e2.msg = "invalid distance too far back", n2.ft = 16209;
               break;
             }
-            d > n.m ? (d -= n.m, h = n.h - d) : h = n.m - d, d > n.kt && (d = n.kt), d > o && (d = o);
-            for (let e2 = 0; e2 < d; ++e2) f[_] = 255 & n.u[h], ++_, ++h;
+            h > n2.v ? (h -= n2.v, d = n2.h - h) : d = n2.v - h, h > n2.ht && (h = n2.ht), h > o2 && (h = o2);
+            for (let e3 = 0; e3 < h; ++e3) f2[l2] = 255 & n2.u[d], ++l2, ++d;
           } else {
-            h = _ - n.bt, d = n.kt, d > o && (d = o);
-            for (let e2 = 0; e2 < d; ++e2) f[_] = f[h], ++_, ++h;
+            d = l2 - n2.dt, h = n2.ht, h > o2 && (h = o2);
+            for (let e3 = 0; e3 < h; ++e3) f2[l2] = f2[d], ++l2, ++d;
           }
-          d > o && (d = o), o -= d, n.kt -= d, 0 == n.kt && (n.ot = 16200);
+          h > o2 && (h = o2), o2 -= h, n2.ht -= h, 0 == n2.ht && (n2.ft = 16200);
           break;
         case 16205:
-          if (0 == o) return m();
-          f[_++] = n.kt, o--, n.ot = 16200;
+          if (0 == o2) return v();
+          f2[l2++] = n2.ht, o2--, n2.ft = 16200;
           break;
         case 16206:
-          if (n.H) {
-            if (Q2(32), s -= o, e.total_out += s, n.wt += s, 4 & n.H && s) {
-              let t2 = f.subarray(_ - s, _);
-              e.i = n.ht = y(n.ht, t2, s);
+          if (n2.P) {
+            if (O2(32), s2 -= o2, e2.total_out += s2, n2.st += s2, 4 & n2.P && s2) {
+              let t3 = f2.subarray(l2 - s2, l2);
+              e2.i = n2.ct = x(n2.ct, t3, s2);
             }
-            if (s = o, 4 & n.H && (n.st ? u : M_(u) >>> 0) != n.ht) {
-              e.msg = "incorrect data check", n.ot = 16209;
+            if (s2 = o2, 4 & n2.P && (n2.ot ? a2 : Y_(a2) >>> 0) != n2.ct) {
+              e2.msg = "incorrect data check", n2.ft = 16209;
               break;
             }
-            N2();
+            C2();
           }
-          n.ot = 16207;
+          n2.ft = 16207;
         case 16207:
-          if (n.H && n.st) {
-            if (Q2(32), 4 & n.H && u != (4294967295 & n.wt)) {
-              e.msg = "incorrect length check", n.ot = 16209;
+          if (n2.P && n2.ot) {
+            if (O2(32), 4 & n2.P && a2 != (4294967295 & n2.st)) {
+              e2.msg = "incorrect length check", n2.ft = 16209;
               break;
             }
-            N2();
+            C2();
           }
-          n.ot = 16208;
+          n2.ft = 16208;
         case 16208:
-          return g3 = 1, m();
+          return g3 = 1, v();
         case 16209:
-          return g3 = -3, m();
+          return g3 = -3, v();
         case 16210:
           return -4;
         default:
           return -2;
       }
-    } catch (e2) {
-      if (e2 instanceof h_) return m();
-      throw e2;
+    } catch (e3) {
+      if (e3 instanceof S_) return v();
+      throw e3;
     }
-    function m() {
-      if (z2(), n.h || s != e.avail_out && n.ot < 16209 && (n.jt ? n.ot < 16208 : n.ot < 16206) || 4 != t) {
-        let t2 = s - e.avail_out;
-        if (_r(e, e.next_out.subarray(e.next_out_index - t2, e.next_out_index), t2)) return n.ot = 16210, -4;
+    function v() {
+      if (z2(), n2.h || s2 != e2.avail_out && n2.ft < 16209 && ((n2.Ct ? n2.ft < 16208 : n2.ft < 16206) || 4 != t2)) {
+        let t3 = s2 - e2.avail_out;
+        if (ir(e2, e2.next_out.subarray(e2.next_out_index - t3, e2.next_out_index), t3)) return n2.ft = 16210, -4;
       }
-      return c -= e.avail_in, s -= e.avail_out, e.total_in += c, e.total_out += s, n.wt += s, 4 & n.H && s && (e.i = n.ht = y(n.ht, e.next_out.subarray(e.next_out_index - s, e.next_out_index), s)), e.t = n.L + (n.ut ? 64 : 0) + (16191 == n.ot ? 128 : 0) + (16199 == n.ot || 16194 == n.ot ? 256 : 0), (0 == c && 0 == s && 0 == g3 || 4 == t && 0 == g3) && (g3 = -5), g3;
+      return c2 -= e2.avail_in, s2 -= e2.avail_out, e2.total_in += c2, e2.total_out += s2, n2.st += s2, 4 & n2.P && s2 && (e2.i = n2.ct = x(n2.ct, e2.next_out.subarray(e2.next_out_index - s2, e2.next_out_index), s2)), e2.t = n2.T + (n2.lt ? 64 : 0) + (16191 == n2.ft ? 128 : 0) + (16199 == n2.ft || 16194 == n2.ft ? 256 : 0), (0 == c2 && 0 == s2 && 0 == g3 || 4 == t2 && 0 == g3) && (g3 = -5), g3;
     }
-    function y(e2, t2, r2) {
-      return n.st ? W(e2, t2, r2) : se(e2, t2, r2);
+    function x(e3, t3, r3) {
+      return n2.ot ? W(e3, t3, r3) : se(e3, t3, r3);
     }
-    function p(e2, t2) {
-      return v2[0] = 255 & t2, v2[1] = t2 >>> 8 & 255, W(e2, v2, 2) >>> 0;
+    function T9(e3, t3) {
+      return m[0] = 255 & t3, m[1] = t3 >>> 8 & 255, W(e3, m, 2) >>> 0;
     }
-    function L2(e2, t2) {
-      return v2[0] = 255 & t2, v2[1] = t2 >>> 8 & 255, v2[2] = t2 >>> 16 & 255, v2[3] = t2 >>> 24 & 255, W(e2, v2, 4) >>> 0;
+    function y(e3, t3) {
+      return m[0] = 255 & t3, m[1] = t3 >>> 8 & 255, m[2] = t3 >>> 16 & 255, m[3] = t3 >>> 24 & 255, W(e3, m, 4) >>> 0;
     }
-    function E2() {
-      f = e.next_out, _ = e.next_out_index, o = e.avail_out, r = e.next_in, i = e.next_in_index, l = e.avail_in, u = n.p, a = n.L;
+    function I2() {
+      f2 = e2.next_out, l2 = e2.next_out_index, o2 = e2.avail_out, r2 = e2.next_in, i = e2.next_in_index, _ = e2.avail_in, a2 = n2.p, u = n2.T;
     }
     function z2() {
-      e.next_out = f, e.next_out_index = _, e.avail_out = o, e.next_in = r, e.next_in_index = i, e.avail_in = l, n.p = u, n.L = a;
+      e2.next_out = f2, e2.next_out_index = l2, e2.avail_out = o2, e2.next_in = r2, e2.next_in_index = i, e2.avail_in = _, n2.p = a2, n2.T = u;
     }
-    function N2() {
-      u = 0, a = 0;
+    function C2() {
+      a2 = 0, u = 0;
+    }
+    function q2() {
+      if (0 == _) throw new S_();
+      _--, a2 += (255 & r2[i]) << u, i++, a2 >>>= 0, u += 8;
+    }
+    function O2(e3) {
+      for (; u < e3; ) q2();
+    }
+    function S(e3) {
+      return a2 & (1 << e3) - 1;
+    }
+    function D(e3) {
+      a2 >>>= e3, u -= e3;
     }
     function j2() {
-      if (0 == l) throw new h_();
-      l--, u += (255 & r[i]) << a, i++, u >>>= 0, a += 8;
-    }
-    function Q2(e2) {
-      for (; a < e2; ) j2();
-    }
-    function D(e2) {
-      return u & (1 << e2) - 1;
-    }
-    function S(e2) {
-      u >>>= e2, a -= e2;
-    }
-    function $2() {
-      u >>>= 7 & a, a -= 7 & a;
+      a2 >>>= 7 & u, u -= 7 & u;
     }
   }
-  function en(e) {
-    return Ke(e) ? -2 : 0;
+  function tn(e2) {
+    return Ge(e2) ? -2 : 0;
   }
   var X_ = 65536;
-  var tr = 32768;
-  var Y_ = class {
-    constructor(e = 16, t = X_) {
-      this.Vt = [], this.Gt = e;
-      for (let n = 0; n < N.min(e, 4); n++) this.Vt.push(new x(t));
+  var or = 32768;
+  var nn = "trailing data after the end of the stream";
+  var W_ = class {
+    constructor(e2 = 16, t2 = X_) {
+      this.Vt = [], this.Lt = e2;
+      for (let n2 = 0; n2 < O.min(e2, 4); n2++) this.Vt.push(new p(t2));
     }
-    acquire(e = X_) {
-      for (let t = this.Vt.length - 1; t >= 0; t--) {
-        let n = this.Vt[t];
-        if (n.length >= e) return this.Vt.splice(t, 1), n;
+    acquire(e2 = X_) {
+      for (let t2 = this.Vt.length - 1; t2 >= 0; t2--) {
+        let n2 = this.Vt[t2];
+        if (n2.length >= e2) return this.Vt.splice(t2, 1), n2;
       }
-      return new x(e);
+      return new p(e2);
     }
-    release(e) {
-      this.Vt.length < this.Gt && this.Vt.push(e);
+    release(e2) {
+      this.Vt.length < this.Lt && this.Vt.push(e2);
     }
   };
-  function _n(e) {
-    let t = new Y_(32, X_), n = null;
-    function r(e2) {
+  function rn(e2) {
+    let t2 = new W_(32, X_), n2 = null;
+    function r2() {
+      let t3 = e2.Xt(), n3 = e2.$t(t3);
+      if (0 != n3 && 0 != n3) throw new z("init failed: " + n3);
+      return { o: t3 };
+    }
+    function i(e3) {
       try {
-        t.release(e2);
+        t2.release(e3);
       } catch {
       }
     }
-    return new U({ start() {
-    }, transform(i, f) {
-      if (!n) {
-        let t2 = e.en(), r2 = e.tn(t2);
-        if (0 != r2 && 0 != r2) throw new z("init failed: " + r2);
-        n = { o: t2 };
+    return new H({ start() {
+    }, transform(f2, l2) {
+      n2 || (n2 = r2());
+      let _ = n2.o;
+      if (n2.Kt) {
+        if (f2.length) throw new z(nn);
+        return;
       }
-      let _ = n.o, l = 0;
-      for (; l < i.length; ) {
-        let n2 = N.min(i.length - l, tr), o = i.subarray(l, l + n2);
-        for (_.next_in = o, _.next_in_index = 0, _.avail_in = o.length; _.avail_in > 0; ) {
-          let n3 = t.acquire(), i2 = false;
+      let o2 = 0;
+      for (; o2 < f2.length; ) {
+        let r3 = O.min(f2.length - o2, or), a2 = f2.subarray(o2, o2 + r3);
+        for (_.next_in = a2, _.next_in_index = 0, _.avail_in = a2.length; _.avail_in > 0; ) {
+          let r4 = t2.acquire(), f3 = false;
           try {
-            _.next_out = n3, _.next_out_index = 0, _.avail_out = n3.length;
-            let r2 = e.nn(_, 0), l2 = n3.length - _.avail_out;
-            if (l2 > 0) {
-              let e2 = false, r3 = { rn: n3.subarray(0, l2), release: () => {
-                e2 || (e2 = true, t.release(n3));
+            _.next_out = r4, _.next_out_index = 0, _.avail_out = r4.length;
+            let i2 = e2.en(_, 0), o3 = r4.length - _.avail_out;
+            if (o3 > 0) {
+              let e3 = false, n3 = { tn: r4.subarray(0, o3), release: () => {
+                e3 || (e3 = true, t2.release(r4));
               } };
-              i2 = true, f.enqueue(r3);
+              f3 = true, l2.enqueue(n3);
             }
-            if (0 != r2 && 1 != r2) throw new z("process error: " + r2);
+            if (1 == i2) {
+              n2.Kt = true;
+              break;
+            }
+            if (0 != i2) throw new z("process error: " + i2);
           } finally {
-            i2 || r(n3);
+            f3 || i(r4);
           }
         }
-        l += n2;
+        if (n2.Kt) {
+          if (_.avail_in > 0 || o2 + r3 < f2.length) throw new z(nn);
+          break;
+        }
+        o2 += r3;
       }
-    }, flush(i) {
-      if (!n) return;
-      let f = n.o;
+    }, flush(f2) {
+      if (n2 && n2.Kt) return;
+      n2 || (n2 = r2());
+      let l2 = n2.o;
       for (; ; ) {
-        let n2 = t.acquire(), _2 = false;
+        let n3 = t2.acquire(), r3 = false;
         try {
-          f.next_out = n2, f.next_out_index = 0, f.avail_out = n2.length;
-          let r2 = e.nn(f, 4), l = n2.length - f.avail_out;
-          if (l > 0) {
-            let e2 = false, r3 = { rn: n2.subarray(0, l), release: () => {
-              e2 || (e2 = true, t.release(n2));
+          l2.next_out = n3, l2.next_out_index = 0, l2.avail_out = n3.length;
+          let i2 = e2.en(l2, 4), _2 = n3.length - l2.avail_out;
+          if (_2 > 0) {
+            let e3 = false, i3 = { tn: n3.subarray(0, _2), release: () => {
+              e3 || (e3 = true, t2.release(n3));
             } };
-            _2 = true, i.enqueue(r3);
+            r3 = true, f2.enqueue(i3);
           }
-          if (1 == r2) break;
-          if (0 != r2) throw new z("finalization error: " + r2);
+          if (1 == i2) break;
+          if (0 != i2) throw new z("finalization error: " + i2);
         } finally {
-          _2 || r(n2);
+          r3 || i(n3);
         }
       }
-      let _ = e.fn(f);
+      let _ = e2.nn(l2);
       if (0 != _ && 0 != _) throw new z("end failed: " + _);
     } });
   }
-  function tn() {
-    return new U({ start() {
-    }, transform(e, t) {
+  function an() {
+    return new H({ start() {
+    }, transform(e2, t2) {
       try {
-        t.enqueue(e.rn.slice(0));
+        t2.enqueue(e2.tn.slice(0));
       } finally {
-        e.release();
+        e2.release();
       }
     }, flush() {
     } });
   }
-  function nr(e = "deflate", t) {
-    let n = "gzip" == e ? 31 : "deflate-raw" == e ? -15 : 15, r = t && "number" == typeof t.level ? t.level : -1;
-    return _n({ en: () => Dt(), tn: (e2) => vt(e2, r, 8, n, 8, 0), nn: It, fn: F_ });
+  var fr = /* @__PURE__ */ new Map([["deflate", 15], ["gzip", 31], ["deflate-raw", -15]]);
+  var lr = /* @__PURE__ */ new Map([["deflate", 15], ["gzip", 31], ["deflate-raw", -15], ["deflate64-raw", -16]]);
+  function on(e2, t2) {
+    let n2 = e2.get(t2);
+    if (void 0 === n2) throw new TypeError(`Unsupported format: ${t2}`);
+    return n2;
   }
-  function rr(e = "deflate") {
-    let t = "gzip" == e ? 31 : "deflate-raw" == e ? -15 : 15;
-    return _n({ en: () => Jt("deflate64-raw" == e), tn: (e2) => Qt(e2, t), nn: $t, fn: en });
+  function ur(e2 = "deflate", t2) {
+    let n2 = on(fr, e2), r2 = t2 && "number" == typeof t2.level ? t2.level : -1;
+    return rn({ Xt: () => vt(), $t: (e3) => kt(e3, r2, 8, n2, 8, 0), en: Nt, nn: P_ });
   }
-  var x_ = class {
-    constructor(e = "deflate", t) {
-      let n = nr(e, t);
-      this.writable = n.writable, this.readable = n.readable.pipeThrough(tn());
+  function cr(e2 = "deflate") {
+    let t2 = on(lr, e2);
+    return rn({ Xt: () => Qt(), $t: (e3) => en(e3, t2), en: _n, nn: tn });
+  }
+  var E_ = class {
+    constructor(e2 = "deflate", t2) {
+      let n2 = ur(e2, t2);
+      this.writable = n2.writable, this.readable = n2.readable.pipeThrough(an());
     }
   };
-  var p_ = class {
-    constructor(e = "deflate") {
-      let t = rr(e);
-      this.writable = t.writable, this.readable = t.readable.pipeThrough(tn());
+  var g_ = class {
+    constructor(e2 = "deflate") {
+      let t2 = cr(e2);
+      this.writable = t2.writable, this.readable = t2.readable.pipeThrough(an());
     }
   };
 
   // node_modules/@zip.js/zip.js/lib/zip-module-native.js
-  configure({
+  init_codec_pool();
+  setDefaultConfiguration({
     workerURI: "./core/web-worker-native.js",
     wasmURI: null,
-    CompressionStreamZlib: x_,
-    DecompressionStreamZlib: p_
+    CompressionStreamFallback: E_,
+    DecompressionStreamFallback: g_
   });
 
-  // node_modules/@zip.js/zip.js/lib/core/util/mime-type.js
-  var table = {
-    "application": {
-      "andrew-inset": "ez",
-      "annodex": "anx",
-      "atom+xml": "atom",
-      "atomcat+xml": "atomcat",
-      "atomserv+xml": "atomsrv",
-      "bbolin": "lin",
-      "cu-seeme": "cu",
-      "davmount+xml": "davmount",
-      "dsptype": "tsp",
-      "ecmascript": [
-        "es",
-        "ecma"
-      ],
-      "futuresplash": "spl",
-      "hta": "hta",
-      "java-archive": "jar",
-      "java-serialized-object": "ser",
-      "java-vm": "class",
-      "m3g": "m3g",
-      "mac-binhex40": "hqx",
-      "mathematica": [
-        "nb",
-        "ma",
-        "mb"
-      ],
-      "msaccess": "mdb",
-      "msword": [
-        "doc",
-        "dot",
-        "wiz"
-      ],
-      "mxf": "mxf",
-      "oda": "oda",
-      "ogg": "ogx",
-      "pdf": "pdf",
-      "pgp-keys": "key",
-      "pgp-signature": [
-        "asc",
-        "sig"
-      ],
-      "pics-rules": "prf",
-      "postscript": [
-        "ps",
-        "ai",
-        "eps",
-        "epsi",
-        "epsf",
-        "eps2",
-        "eps3"
-      ],
-      "rar": "rar",
-      "rdf+xml": "rdf",
-      "rss+xml": "rss",
-      "rtf": "rtf",
-      "xhtml+xml": [
-        "xhtml",
-        "xht"
-      ],
-      "xml": [
-        "xml",
-        "xsl",
-        "xsd",
-        "xpdl"
-      ],
-      "xspf+xml": "xspf",
-      "zip": "zip",
-      "vnd.android.package-archive": "apk",
-      "vnd.cinderella": "cdy",
-      "vnd.google-earth.kml+xml": "kml",
-      "vnd.google-earth.kmz": "kmz",
-      "vnd.mozilla.xul+xml": "xul",
-      "vnd.ms-excel": [
-        "xls",
-        "xlb",
-        "xlt",
-        "xlm",
-        "xla",
-        "xlc",
-        "xlw"
-      ],
-      "vnd.ms-pki.seccat": "cat",
-      "vnd.ms-pki.stl": "stl",
-      "vnd.ms-powerpoint": [
-        "ppt",
-        "pps",
-        "pot",
-        "ppa",
-        "pwz"
-      ],
-      "vnd.oasis.opendocument.chart": "odc",
-      "vnd.oasis.opendocument.database": "odb",
-      "vnd.oasis.opendocument.formula": "odf",
-      "vnd.oasis.opendocument.graphics": "odg",
-      "vnd.oasis.opendocument.graphics-template": "otg",
-      "vnd.oasis.opendocument.image": "odi",
-      "vnd.oasis.opendocument.presentation": "odp",
-      "vnd.oasis.opendocument.presentation-template": "otp",
-      "vnd.oasis.opendocument.spreadsheet": "ods",
-      "vnd.oasis.opendocument.spreadsheet-template": "ots",
-      "vnd.oasis.opendocument.text": "odt",
-      "vnd.oasis.opendocument.text-master": [
-        "odm",
-        "otm"
-      ],
-      "vnd.oasis.opendocument.text-template": "ott",
-      "vnd.oasis.opendocument.text-web": "oth",
-      "vnd.openxmlformats-officedocument.spreadsheetml.sheet": "xlsx",
-      "vnd.openxmlformats-officedocument.spreadsheetml.template": "xltx",
-      "vnd.openxmlformats-officedocument.presentationml.presentation": "pptx",
-      "vnd.openxmlformats-officedocument.presentationml.slideshow": "ppsx",
-      "vnd.openxmlformats-officedocument.presentationml.template": "potx",
-      "vnd.openxmlformats-officedocument.wordprocessingml.document": "docx",
-      "vnd.openxmlformats-officedocument.wordprocessingml.template": "dotx",
-      "vnd.smaf": "mmf",
-      "vnd.stardivision.calc": "sdc",
-      "vnd.stardivision.chart": "sds",
-      "vnd.stardivision.draw": "sda",
-      "vnd.stardivision.impress": "sdd",
-      "vnd.stardivision.math": [
-        "sdf",
-        "smf"
-      ],
-      "vnd.stardivision.writer": [
-        "sdw",
-        "vor"
-      ],
-      "vnd.stardivision.writer-global": "sgl",
-      "vnd.sun.xml.calc": "sxc",
-      "vnd.sun.xml.calc.template": "stc",
-      "vnd.sun.xml.draw": "sxd",
-      "vnd.sun.xml.draw.template": "std",
-      "vnd.sun.xml.impress": "sxi",
-      "vnd.sun.xml.impress.template": "sti",
-      "vnd.sun.xml.math": "sxm",
-      "vnd.sun.xml.writer": "sxw",
-      "vnd.sun.xml.writer.global": "sxg",
-      "vnd.sun.xml.writer.template": "stw",
-      "vnd.symbian.install": [
-        "sis",
-        "sisx"
-      ],
-      "vnd.visio": [
-        "vsd",
-        "vst",
-        "vss",
-        "vsw",
-        "vsdx",
-        "vssx",
-        "vstx",
-        "vssm",
-        "vstm"
-      ],
-      "vnd.wap.wbxml": "wbxml",
-      "vnd.wap.wmlc": "wmlc",
-      "vnd.wap.wmlscriptc": "wmlsc",
-      "vnd.wordperfect": "wpd",
-      "vnd.wordperfect5.1": "wp5",
-      "x-123": "wk",
-      "x-7z-compressed": "7z",
-      "x-abiword": "abw",
-      "x-apple-diskimage": "dmg",
-      "x-bcpio": "bcpio",
-      "x-bittorrent": "torrent",
-      "x-cbr": [
-        "cbr",
-        "cba",
-        "cbt",
-        "cb7"
-      ],
-      "x-cbz": "cbz",
-      "x-cdf": [
-        "cdf",
-        "cda"
-      ],
-      "x-cdlink": "vcd",
-      "x-chess-pgn": "pgn",
-      "x-cpio": "cpio",
-      "x-csh": "csh",
-      "x-director": [
-        "dir",
-        "dxr",
-        "cst",
-        "cct",
-        "cxt",
-        "w3d",
-        "fgd",
-        "swa"
-      ],
-      "x-dms": "dms",
-      "x-doom": "wad",
-      "x-dvi": "dvi",
-      "x-httpd-eruby": "rhtml",
-      "x-font": "pcf.Z",
-      "x-freemind": "mm",
-      "x-gnumeric": "gnumeric",
-      "x-go-sgf": "sgf",
-      "x-graphing-calculator": "gcf",
-      "x-gtar": [
-        "gtar",
-        "taz"
-      ],
-      "x-hdf": "hdf",
-      "x-httpd-php": [
-        "phtml",
-        "pht",
-        "php"
-      ],
-      "x-httpd-php-source": "phps",
-      "x-httpd-php3": "php3",
-      "x-httpd-php3-preprocessed": "php3p",
-      "x-httpd-php4": "php4",
-      "x-httpd-php5": "php5",
-      "x-ica": "ica",
-      "x-info": "info",
-      "x-internet-signup": [
-        "ins",
-        "isp"
-      ],
-      "x-iphone": "iii",
-      "x-iso9660-image": "iso",
-      "x-java-jnlp-file": "jnlp",
-      "x-jmol": "jmz",
-      "x-killustrator": "kil",
-      "x-latex": "latex",
-      "x-lyx": "lyx",
-      "x-lzx": "lzx",
-      "x-maker": [
-        "frm",
-        "fb",
-        "fbdoc"
-      ],
-      "x-ms-wmd": "wmd",
-      "x-msdos-program": [
-        "com",
-        "exe",
-        "bat",
-        "dll"
-      ],
-      "x-netcdf": [
-        "nc"
-      ],
-      "x-ns-proxy-autoconfig": [
-        "pac",
-        "dat"
-      ],
-      "x-nwc": "nwc",
-      "x-object": "o",
-      "x-oz-application": "oza",
-      "x-pkcs7-certreqresp": "p7r",
-      "x-python-code": [
-        "pyc",
-        "pyo"
-      ],
-      "x-qgis": [
-        "qgs",
-        "shp",
-        "shx"
-      ],
-      "x-quicktimeplayer": "qtl",
-      "x-redhat-package-manager": [
-        "rpm",
-        "rpa"
-      ],
-      "x-ruby": "rb",
-      "x-sh": "sh",
-      "x-shar": "shar",
-      "x-shockwave-flash": [
-        "swf",
-        "swfl"
-      ],
-      "x-silverlight": "scr",
-      "x-stuffit": "sit",
-      "x-sv4cpio": "sv4cpio",
-      "x-sv4crc": "sv4crc",
-      "x-tar": "tar",
-      "x-tex-gf": "gf",
-      "x-tex-pk": "pk",
-      "x-texinfo": [
-        "texinfo",
-        "texi"
-      ],
-      "x-trash": [
-        "~",
-        "%",
-        "bak",
-        "old",
-        "sik"
-      ],
-      "x-ustar": "ustar",
-      "x-wais-source": "src",
-      "x-wingz": "wz",
-      "x-x509-ca-cert": [
-        "crt",
-        "der",
-        "cer"
-      ],
-      "x-xcf": "xcf",
-      "x-xfig": "fig",
-      "x-xpinstall": "xpi",
-      "applixware": "aw",
-      "atomsvc+xml": "atomsvc",
-      "ccxml+xml": "ccxml",
-      "cdmi-capability": "cdmia",
-      "cdmi-container": "cdmic",
-      "cdmi-domain": "cdmid",
-      "cdmi-object": "cdmio",
-      "cdmi-queue": "cdmiq",
-      "docbook+xml": "dbk",
-      "dssc+der": "dssc",
-      "dssc+xml": "xdssc",
-      "emma+xml": "emma",
-      "epub+zip": "epub",
-      "exi": "exi",
-      "font-tdpfr": "pfr",
-      "gml+xml": "gml",
-      "gpx+xml": "gpx",
-      "gxf": "gxf",
-      "hyperstudio": "stk",
-      "inkml+xml": [
-        "ink",
-        "inkml"
-      ],
-      "ipfix": "ipfix",
-      "jsonml+json": "jsonml",
-      "lost+xml": "lostxml",
-      "mads+xml": "mads",
-      "marc": "mrc",
-      "marcxml+xml": "mrcx",
-      "mathml+xml": [
-        "mathml",
-        "mml"
-      ],
-      "mbox": "mbox",
-      "mediaservercontrol+xml": "mscml",
-      "metalink+xml": "metalink",
-      "metalink4+xml": "meta4",
-      "mets+xml": "mets",
-      "mods+xml": "mods",
-      "mp21": [
-        "m21",
-        "mp21"
-      ],
-      "mp4": "mp4s",
-      "oebps-package+xml": "opf",
-      "omdoc+xml": "omdoc",
-      "onenote": [
-        "onetoc",
-        "onetoc2",
-        "onetmp",
-        "onepkg"
-      ],
-      "oxps": "oxps",
-      "patch-ops-error+xml": "xer",
-      "pgp-encrypted": "pgp",
-      "pkcs10": "p10",
-      "pkcs7-mime": [
-        "p7m",
-        "p7c"
-      ],
-      "pkcs7-signature": "p7s",
-      "pkcs8": "p8",
-      "pkix-attr-cert": "ac",
-      "pkix-crl": "crl",
-      "pkix-pkipath": "pkipath",
-      "pkixcmp": "pki",
-      "pls+xml": "pls",
-      "prs.cww": "cww",
-      "pskc+xml": "pskcxml",
-      "reginfo+xml": "rif",
-      "relax-ng-compact-syntax": "rnc",
-      "resource-lists+xml": "rl",
-      "resource-lists-diff+xml": "rld",
-      "rls-services+xml": "rs",
-      "rpki-ghostbusters": "gbr",
-      "rpki-manifest": "mft",
-      "rpki-roa": "roa",
-      "rsd+xml": "rsd",
-      "sbml+xml": "sbml",
-      "scvp-cv-request": "scq",
-      "scvp-cv-response": "scs",
-      "scvp-vp-request": "spq",
-      "scvp-vp-response": "spp",
-      "sdp": "sdp",
-      "set-payment-initiation": "setpay",
-      "set-registration-initiation": "setreg",
-      "shf+xml": "shf",
-      "sparql-query": "rq",
-      "sparql-results+xml": "srx",
-      "srgs": "gram",
-      "srgs+xml": "grxml",
-      "sru+xml": "sru",
-      "ssdl+xml": "ssdl",
-      "ssml+xml": "ssml",
-      "tei+xml": [
-        "tei",
-        "teicorpus"
-      ],
-      "thraud+xml": "tfi",
-      "timestamped-data": "tsd",
-      "vnd.3gpp.pic-bw-large": "plb",
-      "vnd.3gpp.pic-bw-small": "psb",
-      "vnd.3gpp.pic-bw-var": "pvb",
-      "vnd.3gpp2.tcap": "tcap",
-      "vnd.3m.post-it-notes": "pwn",
-      "vnd.accpac.simply.aso": "aso",
-      "vnd.accpac.simply.imp": "imp",
-      "vnd.acucobol": "acu",
-      "vnd.acucorp": [
-        "atc",
-        "acutc"
-      ],
-      "vnd.adobe.air-application-installer-package+zip": "air",
-      "vnd.adobe.formscentral.fcdt": "fcdt",
-      "vnd.adobe.fxp": [
-        "fxp",
-        "fxpl"
-      ],
-      "vnd.adobe.xdp+xml": "xdp",
-      "vnd.adobe.xfdf": "xfdf",
-      "vnd.ahead.space": "ahead",
-      "vnd.airzip.filesecure.azf": "azf",
-      "vnd.airzip.filesecure.azs": "azs",
-      "vnd.amazon.ebook": "azw",
-      "vnd.americandynamics.acc": "acc",
-      "vnd.amiga.ami": "ami",
-      "vnd.anser-web-certificate-issue-initiation": "cii",
-      "vnd.anser-web-funds-transfer-initiation": "fti",
-      "vnd.antix.game-component": "atx",
-      "vnd.apple.installer+xml": "mpkg",
-      "vnd.apple.mpegurl": "m3u8",
-      "vnd.aristanetworks.swi": "swi",
-      "vnd.astraea-software.iota": "iota",
-      "vnd.audiograph": "aep",
-      "vnd.blueice.multipass": "mpm",
-      "vnd.bmi": "bmi",
-      "vnd.businessobjects": "rep",
-      "vnd.chemdraw+xml": "cdxml",
-      "vnd.chipnuts.karaoke-mmd": "mmd",
-      "vnd.claymore": "cla",
-      "vnd.cloanto.rp9": "rp9",
-      "vnd.clonk.c4group": [
-        "c4g",
-        "c4d",
-        "c4f",
-        "c4p",
-        "c4u"
-      ],
-      "vnd.cluetrust.cartomobile-config": "c11amc",
-      "vnd.cluetrust.cartomobile-config-pkg": "c11amz",
-      "vnd.commonspace": "csp",
-      "vnd.contact.cmsg": "cdbcmsg",
-      "vnd.cosmocaller": "cmc",
-      "vnd.crick.clicker": "clkx",
-      "vnd.crick.clicker.keyboard": "clkk",
-      "vnd.crick.clicker.palette": "clkp",
-      "vnd.crick.clicker.template": "clkt",
-      "vnd.crick.clicker.wordbank": "clkw",
-      "vnd.criticaltools.wbs+xml": "wbs",
-      "vnd.ctc-posml": "pml",
-      "vnd.cups-ppd": "ppd",
-      "vnd.curl.car": "car",
-      "vnd.curl.pcurl": "pcurl",
-      "vnd.dart": "dart",
-      "vnd.data-vision.rdz": "rdz",
-      "vnd.dece.data": [
-        "uvf",
-        "uvvf",
-        "uvd",
-        "uvvd"
-      ],
-      "vnd.dece.ttml+xml": [
-        "uvt",
-        "uvvt"
-      ],
-      "vnd.dece.unspecified": [
-        "uvx",
-        "uvvx"
-      ],
-      "vnd.dece.zip": [
-        "uvz",
-        "uvvz"
-      ],
-      "vnd.denovo.fcselayout-link": "fe_launch",
-      "vnd.dna": "dna",
-      "vnd.dolby.mlp": "mlp",
-      "vnd.dpgraph": "dpg",
-      "vnd.dreamfactory": "dfac",
-      "vnd.ds-keypoint": "kpxx",
-      "vnd.dvb.ait": "ait",
-      "vnd.dvb.service": "svc",
-      "vnd.dynageo": "geo",
-      "vnd.ecowin.chart": "mag",
-      "vnd.enliven": "nml",
-      "vnd.epson.esf": "esf",
-      "vnd.epson.msf": "msf",
-      "vnd.epson.quickanime": "qam",
-      "vnd.epson.salt": "slt",
-      "vnd.epson.ssf": "ssf",
-      "vnd.eszigno3+xml": [
-        "es3",
-        "et3"
-      ],
-      "vnd.ezpix-album": "ez2",
-      "vnd.ezpix-package": "ez3",
-      "vnd.fdf": "fdf",
-      "vnd.fdsn.mseed": "mseed",
-      "vnd.fdsn.seed": [
-        "seed",
-        "dataless"
-      ],
-      "vnd.flographit": "gph",
-      "vnd.fluxtime.clip": "ftc",
-      "vnd.framemaker": [
-        "fm",
-        "frame",
-        "maker",
-        "book"
-      ],
-      "vnd.frogans.fnc": "fnc",
-      "vnd.frogans.ltf": "ltf",
-      "vnd.fsc.weblaunch": "fsc",
-      "vnd.fujitsu.oasys": "oas",
-      "vnd.fujitsu.oasys2": "oa2",
-      "vnd.fujitsu.oasys3": "oa3",
-      "vnd.fujitsu.oasysgp": "fg5",
-      "vnd.fujitsu.oasysprs": "bh2",
-      "vnd.fujixerox.ddd": "ddd",
-      "vnd.fujixerox.docuworks": "xdw",
-      "vnd.fujixerox.docuworks.binder": "xbd",
-      "vnd.fuzzysheet": "fzs",
-      "vnd.genomatix.tuxedo": "txd",
-      "vnd.geogebra.file": "ggb",
-      "vnd.geogebra.tool": "ggt",
-      "vnd.geometry-explorer": [
-        "gex",
-        "gre"
-      ],
-      "vnd.geonext": "gxt",
-      "vnd.geoplan": "g2w",
-      "vnd.geospace": "g3w",
-      "vnd.gmx": "gmx",
-      "vnd.grafeq": [
-        "gqf",
-        "gqs"
-      ],
-      "vnd.groove-account": "gac",
-      "vnd.groove-help": "ghf",
-      "vnd.groove-identity-message": "gim",
-      "vnd.groove-injector": "grv",
-      "vnd.groove-tool-message": "gtm",
-      "vnd.groove-tool-template": "tpl",
-      "vnd.groove-vcard": "vcg",
-      "vnd.hal+xml": "hal",
-      "vnd.handheld-entertainment+xml": "zmm",
-      "vnd.hbci": "hbci",
-      "vnd.hhe.lesson-player": "les",
-      "vnd.hp-hpgl": "hpgl",
-      "vnd.hp-hpid": "hpid",
-      "vnd.hp-hps": "hps",
-      "vnd.hp-jlyt": "jlt",
-      "vnd.hp-pcl": "pcl",
-      "vnd.hp-pclxl": "pclxl",
-      "vnd.hydrostatix.sof-data": "sfd-hdstx",
-      "vnd.ibm.minipay": "mpy",
-      "vnd.ibm.modcap": [
-        "afp",
-        "listafp",
-        "list3820"
-      ],
-      "vnd.ibm.rights-management": "irm",
-      "vnd.ibm.secure-container": "sc",
-      "vnd.iccprofile": [
-        "icc",
-        "icm"
-      ],
-      "vnd.igloader": "igl",
-      "vnd.immervision-ivp": "ivp",
-      "vnd.immervision-ivu": "ivu",
-      "vnd.insors.igm": "igm",
-      "vnd.intercon.formnet": [
-        "xpw",
-        "xpx"
-      ],
-      "vnd.intergeo": "i2g",
-      "vnd.intu.qbo": "qbo",
-      "vnd.intu.qfx": "qfx",
-      "vnd.ipunplugged.rcprofile": "rcprofile",
-      "vnd.irepository.package+xml": "irp",
-      "vnd.is-xpr": "xpr",
-      "vnd.isac.fcs": "fcs",
-      "vnd.jam": "jam",
-      "vnd.jcp.javame.midlet-rms": "rms",
-      "vnd.jisp": "jisp",
-      "vnd.joost.joda-archive": "joda",
-      "vnd.kahootz": [
-        "ktz",
-        "ktr"
-      ],
-      "vnd.kde.karbon": "karbon",
-      "vnd.kde.kchart": "chrt",
-      "vnd.kde.kformula": "kfo",
-      "vnd.kde.kivio": "flw",
-      "vnd.kde.kontour": "kon",
-      "vnd.kde.kpresenter": [
-        "kpr",
-        "kpt"
-      ],
-      "vnd.kde.kspread": "ksp",
-      "vnd.kde.kword": [
-        "kwd",
-        "kwt"
-      ],
-      "vnd.kenameaapp": "htke",
-      "vnd.kidspiration": "kia",
-      "vnd.kinar": [
-        "kne",
-        "knp"
-      ],
-      "vnd.koan": [
-        "skp",
-        "skd",
-        "skt",
-        "skm"
-      ],
-      "vnd.kodak-descriptor": "sse",
-      "vnd.las.las+xml": "lasxml",
-      "vnd.llamagraphics.life-balance.desktop": "lbd",
-      "vnd.llamagraphics.life-balance.exchange+xml": "lbe",
-      "vnd.lotus-1-2-3": "123",
-      "vnd.lotus-approach": "apr",
-      "vnd.lotus-freelance": "pre",
-      "vnd.lotus-notes": "nsf",
-      "vnd.lotus-organizer": "org",
-      "vnd.lotus-screencam": "scm",
-      "vnd.lotus-wordpro": "lwp",
-      "vnd.macports.portpkg": "portpkg",
-      "vnd.mcd": "mcd",
-      "vnd.medcalcdata": "mc1",
-      "vnd.mediastation.cdkey": "cdkey",
-      "vnd.mfer": "mwf",
-      "vnd.mfmp": "mfm",
-      "vnd.micrografx.flo": "flo",
-      "vnd.micrografx.igx": "igx",
-      "vnd.mif": "mif",
-      "vnd.mobius.daf": "daf",
-      "vnd.mobius.dis": "dis",
-      "vnd.mobius.mbk": "mbk",
-      "vnd.mobius.mqy": "mqy",
-      "vnd.mobius.msl": "msl",
-      "vnd.mobius.plc": "plc",
-      "vnd.mobius.txf": "txf",
-      "vnd.mophun.application": "mpn",
-      "vnd.mophun.certificate": "mpc",
-      "vnd.ms-artgalry": "cil",
-      "vnd.ms-cab-compressed": "cab",
-      "vnd.ms-excel.addin.macroenabled.12": "xlam",
-      "vnd.ms-excel.sheet.binary.macroenabled.12": "xlsb",
-      "vnd.ms-excel.sheet.macroenabled.12": "xlsm",
-      "vnd.ms-excel.template.macroenabled.12": "xltm",
-      "vnd.ms-fontobject": "eot",
-      "vnd.ms-htmlhelp": "chm",
-      "vnd.ms-ims": "ims",
-      "vnd.ms-lrm": "lrm",
-      "vnd.ms-officetheme": "thmx",
-      "vnd.ms-powerpoint.addin.macroenabled.12": "ppam",
-      "vnd.ms-powerpoint.presentation.macroenabled.12": "pptm",
-      "vnd.ms-powerpoint.slide.macroenabled.12": "sldm",
-      "vnd.ms-powerpoint.slideshow.macroenabled.12": "ppsm",
-      "vnd.ms-powerpoint.template.macroenabled.12": "potm",
-      "vnd.ms-project": [
-        "mpp",
-        "mpt"
-      ],
-      "vnd.ms-word.document.macroenabled.12": "docm",
-      "vnd.ms-word.template.macroenabled.12": "dotm",
-      "vnd.ms-works": [
-        "wps",
-        "wks",
-        "wcm",
-        "wdb"
-      ],
-      "vnd.ms-wpl": "wpl",
-      "vnd.ms-xpsdocument": "xps",
-      "vnd.mseq": "mseq",
-      "vnd.musician": "mus",
-      "vnd.muvee.style": "msty",
-      "vnd.mynfc": "taglet",
-      "vnd.neurolanguage.nlu": "nlu",
-      "vnd.nitf": [
-        "ntf",
-        "nitf"
-      ],
-      "vnd.noblenet-directory": "nnd",
-      "vnd.noblenet-sealer": "nns",
-      "vnd.noblenet-web": "nnw",
-      "vnd.nokia.n-gage.data": "ngdat",
-      "vnd.nokia.n-gage.symbian.install": "n-gage",
-      "vnd.nokia.radio-preset": "rpst",
-      "vnd.nokia.radio-presets": "rpss",
-      "vnd.novadigm.edm": "edm",
-      "vnd.novadigm.edx": "edx",
-      "vnd.novadigm.ext": "ext",
-      "vnd.oasis.opendocument.chart-template": "otc",
-      "vnd.oasis.opendocument.formula-template": "odft",
-      "vnd.oasis.opendocument.image-template": "oti",
-      "vnd.olpc-sugar": "xo",
-      "vnd.oma.dd2+xml": "dd2",
-      "vnd.openofficeorg.extension": "oxt",
-      "vnd.openxmlformats-officedocument.presentationml.slide": "sldx",
-      "vnd.osgeo.mapguide.package": "mgp",
-      "vnd.osgi.dp": "dp",
-      "vnd.osgi.subsystem": "esa",
-      "vnd.palm": [
-        "pdb",
-        "pqa",
-        "oprc"
-      ],
-      "vnd.pawaafile": "paw",
-      "vnd.pg.format": "str",
-      "vnd.pg.osasli": "ei6",
-      "vnd.picsel": "efif",
-      "vnd.pmi.widget": "wg",
-      "vnd.pocketlearn": "plf",
-      "vnd.powerbuilder6": "pbd",
-      "vnd.previewsystems.box": "box",
-      "vnd.proteus.magazine": "mgz",
-      "vnd.publishare-delta-tree": "qps",
-      "vnd.pvi.ptid1": "ptid",
-      "vnd.quark.quarkxpress": [
-        "qxd",
-        "qxt",
-        "qwd",
-        "qwt",
-        "qxl",
-        "qxb"
-      ],
-      "vnd.realvnc.bed": "bed",
-      "vnd.recordare.musicxml": "mxl",
-      "vnd.recordare.musicxml+xml": "musicxml",
-      "vnd.rig.cryptonote": "cryptonote",
-      "vnd.rn-realmedia": "rm",
-      "vnd.rn-realmedia-vbr": "rmvb",
-      "vnd.route66.link66+xml": "link66",
-      "vnd.sailingtracker.track": "st",
-      "vnd.seemail": "see",
-      "vnd.sema": "sema",
-      "vnd.semd": "semd",
-      "vnd.semf": "semf",
-      "vnd.shana.informed.formdata": "ifm",
-      "vnd.shana.informed.formtemplate": "itp",
-      "vnd.shana.informed.interchange": "iif",
-      "vnd.shana.informed.package": "ipk",
-      "vnd.simtech-mindmapper": [
-        "twd",
-        "twds"
-      ],
-      "vnd.smart.teacher": "teacher",
-      "vnd.solent.sdkm+xml": [
-        "sdkm",
-        "sdkd"
-      ],
-      "vnd.spotfire.dxp": "dxp",
-      "vnd.spotfire.sfs": "sfs",
-      "vnd.stepmania.package": "smzip",
-      "vnd.stepmania.stepchart": "sm",
-      "vnd.sus-calendar": [
-        "sus",
-        "susp"
-      ],
-      "vnd.svd": "svd",
-      "vnd.syncml+xml": "xsm",
-      "vnd.syncml.dm+wbxml": "bdm",
-      "vnd.syncml.dm+xml": "xdm",
-      "vnd.tao.intent-module-archive": "tao",
-      "vnd.tcpdump.pcap": [
-        "pcap",
-        "cap",
-        "dmp"
-      ],
-      "vnd.tmobile-livetv": "tmo",
-      "vnd.trid.tpt": "tpt",
-      "vnd.triscape.mxs": "mxs",
-      "vnd.trueapp": "tra",
-      "vnd.ufdl": [
-        "ufd",
-        "ufdl"
-      ],
-      "vnd.uiq.theme": "utz",
-      "vnd.umajin": "umj",
-      "vnd.unity": "unityweb",
-      "vnd.uoml+xml": "uoml",
-      "vnd.vcx": "vcx",
-      "vnd.visionary": "vis",
-      "vnd.vsf": "vsf",
-      "vnd.webturbo": "wtb",
-      "vnd.wolfram.player": "nbp",
-      "vnd.wqd": "wqd",
-      "vnd.wt.stf": "stf",
-      "vnd.xara": "xar",
-      "vnd.xfdl": "xfdl",
-      "vnd.yamaha.hv-dic": "hvd",
-      "vnd.yamaha.hv-script": "hvs",
-      "vnd.yamaha.hv-voice": "hvp",
-      "vnd.yamaha.openscoreformat": "osf",
-      "vnd.yamaha.openscoreformat.osfpvg+xml": "osfpvg",
-      "vnd.yamaha.smaf-audio": "saf",
-      "vnd.yamaha.smaf-phrase": "spf",
-      "vnd.yellowriver-custom-menu": "cmp",
-      "vnd.zul": [
-        "zir",
-        "zirz"
-      ],
-      "vnd.zzazz.deck+xml": "zaz",
-      "voicexml+xml": "vxml",
-      "widget": "wgt",
-      "winhlp": "hlp",
-      "wsdl+xml": "wsdl",
-      "wspolicy+xml": "wspolicy",
-      "x-ace-compressed": "ace",
-      "x-authorware-bin": [
-        "aab",
-        "x32",
-        "u32",
-        "vox"
-      ],
-      "x-authorware-map": "aam",
-      "x-authorware-seg": "aas",
-      "x-blorb": [
-        "blb",
-        "blorb"
-      ],
-      "x-bzip": "bz",
-      "x-bzip2": [
-        "bz2",
-        "boz"
-      ],
-      "x-cfs-compressed": "cfs",
-      "x-chat": "chat",
-      "x-conference": "nsc",
-      "x-dgc-compressed": "dgc",
-      "x-dtbncx+xml": "ncx",
-      "x-dtbook+xml": "dtb",
-      "x-dtbresource+xml": "res",
-      "x-eva": "eva",
-      "x-font-bdf": "bdf",
-      "x-font-ghostscript": "gsf",
-      "x-font-linux-psf": "psf",
-      "x-font-pcf": "pcf",
-      "x-font-snf": "snf",
-      "x-font-ttf": [
-        "ttf",
-        "ttc"
-      ],
-      "x-font-type1": [
-        "pfa",
-        "pfb",
-        "pfm",
-        "afm"
-      ],
-      "x-freearc": "arc",
-      "x-gca-compressed": "gca",
-      "x-glulx": "ulx",
-      "x-gramps-xml": "gramps",
-      "x-install-instructions": "install",
-      "x-lzh-compressed": [
-        "lzh",
-        "lha"
-      ],
-      "x-mie": "mie",
-      "x-mobipocket-ebook": [
-        "prc",
-        "mobi"
-      ],
-      "x-ms-application": "application",
-      "x-ms-shortcut": "lnk",
-      "x-ms-xbap": "xbap",
-      "x-msbinder": "obd",
-      "x-mscardfile": "crd",
-      "x-msclip": "clp",
-      "application/x-ms-installer": "msi",
-      "x-msmediaview": [
-        "mvb",
-        "m13",
-        "m14"
-      ],
-      "x-msmetafile": [
-        "wmf",
-        "wmz",
-        "emf",
-        "emz"
-      ],
-      "x-msmoney": "mny",
-      "x-mspublisher": "pub",
-      "x-msschedule": "scd",
-      "x-msterminal": "trm",
-      "x-mswrite": "wri",
-      "x-nzb": "nzb",
-      "x-pkcs12": [
-        "p12",
-        "pfx"
-      ],
-      "x-pkcs7-certificates": [
-        "p7b",
-        "spc"
-      ],
-      "x-research-info-systems": "ris",
-      "x-silverlight-app": "xap",
-      "x-sql": "sql",
-      "x-stuffitx": "sitx",
-      "x-subrip": "srt",
-      "x-t3vm-image": "t3",
-      "x-tex-tfm": "tfm",
-      "x-tgif": "obj",
-      "x-xliff+xml": "xlf",
-      "x-xz": "xz",
-      "x-zmachine": [
-        "z1",
-        "z2",
-        "z3",
-        "z4",
-        "z5",
-        "z6",
-        "z7",
-        "z8"
-      ],
-      "xaml+xml": "xaml",
-      "xcap-diff+xml": "xdf",
-      "xenc+xml": "xenc",
-      "xml-dtd": "dtd",
-      "xop+xml": "xop",
-      "xproc+xml": "xpl",
-      "xslt+xml": "xslt",
-      "xv+xml": [
-        "mxml",
-        "xhvml",
-        "xvml",
-        "xvm"
-      ],
-      "yang": "yang",
-      "yin+xml": "yin",
-      "envoy": "evy",
-      "fractals": "fif",
-      "internet-property-stream": "acx",
-      "olescript": "axs",
-      "vnd.ms-outlook": "msg",
-      "vnd.ms-pkicertstore": "sst",
-      "x-compress": "z",
-      "x-perfmon": [
-        "pma",
-        "pmc",
-        "pmr",
-        "pmw"
-      ],
-      "ynd.ms-pkipko": "pko",
-      "gzip": [
-        "gz",
-        "tgz"
-      ],
-      "smil+xml": [
-        "smi",
-        "smil"
-      ],
-      "vnd.debian.binary-package": [
-        "deb",
-        "udeb"
-      ],
-      "vnd.hzn-3d-crossword": "x3d",
-      "vnd.sqlite3": [
-        "db",
-        "sqlite",
-        "sqlite3",
-        "db-wal",
-        "sqlite-wal",
-        "db-shm",
-        "sqlite-shm"
-      ],
-      "vnd.wap.sic": "sic",
-      "vnd.wap.slc": "slc",
-      "x-krita": [
-        "kra",
-        "krz"
-      ],
-      "x-perl": [
-        "pm",
-        "pl"
-      ],
-      "yaml": [
-        "yaml",
-        "yml"
-      ]
-    },
-    "audio": {
-      "amr": "amr",
-      "amr-wb": "awb",
-      "annodex": "axa",
-      "basic": [
-        "au",
-        "snd"
-      ],
-      "flac": "flac",
-      "midi": [
-        "mid",
-        "midi",
-        "kar",
-        "rmi"
-      ],
-      "mpeg": [
-        "mpga",
-        "mpega",
-        "mp3",
-        "m4a",
-        "mp2a",
-        "m2a",
-        "m3a"
-      ],
-      "mpegurl": "m3u",
-      "ogg": [
-        "oga",
-        "ogg",
-        "spx"
-      ],
-      "prs.sid": "sid",
-      "x-aiff": "aifc",
-      "x-gsm": "gsm",
-      "x-ms-wma": "wma",
-      "x-ms-wax": "wax",
-      "x-pn-realaudio": "ram",
-      "x-realaudio": "ra",
-      "x-sd2": "sd2",
-      "adpcm": "adp",
-      "mp4": "mp4a",
-      "s3m": "s3m",
-      "silk": "sil",
-      "vnd.dece.audio": [
-        "uva",
-        "uvva"
-      ],
-      "vnd.digital-winds": "eol",
-      "vnd.dra": "dra",
-      "vnd.dts": "dts",
-      "vnd.dts.hd": "dtshd",
-      "vnd.lucent.voice": "lvp",
-      "vnd.ms-playready.media.pya": "pya",
-      "vnd.nuera.ecelp4800": "ecelp4800",
-      "vnd.nuera.ecelp7470": "ecelp7470",
-      "vnd.nuera.ecelp9600": "ecelp9600",
-      "vnd.rip": "rip",
-      "webm": "weba",
-      "x-caf": "caf",
-      "x-matroska": "mka",
-      "x-pn-realaudio-plugin": "rmp",
-      "xm": "xm",
-      "aac": "aac",
-      "aiff": [
-        "aiff",
-        "aif",
-        "aff"
-      ],
-      "opus": "opus",
-      "wav": "wav"
-    },
-    "chemical": {
-      "x-alchemy": "alc",
-      "x-cache": [
-        "cac",
-        "cache"
-      ],
-      "x-cache-csf": "csf",
-      "x-cactvs-binary": [
-        "cbin",
-        "cascii",
-        "ctab"
-      ],
-      "x-cdx": "cdx",
-      "x-chem3d": "c3d",
-      "x-cif": "cif",
-      "x-cmdf": "cmdf",
-      "x-cml": "cml",
-      "x-compass": "cpa",
-      "x-crossfire": "bsd",
-      "x-csml": [
-        "csml",
-        "csm"
-      ],
-      "x-ctx": "ctx",
-      "x-cxf": [
-        "cxf",
-        "cef"
-      ],
-      "x-embl-dl-nucleotide": [
-        "emb",
-        "embl"
-      ],
-      "x-gamess-input": [
-        "inp",
-        "gam",
-        "gamin"
-      ],
-      "x-gaussian-checkpoint": [
-        "fch",
-        "fchk"
-      ],
-      "x-gaussian-cube": "cub",
-      "x-gaussian-input": [
-        "gau",
-        "gjc",
-        "gjf"
-      ],
-      "x-gaussian-log": "gal",
-      "x-gcg8-sequence": "gcg",
-      "x-genbank": "gen",
-      "x-hin": "hin",
-      "x-isostar": [
-        "istr",
-        "ist"
-      ],
-      "x-jcamp-dx": [
-        "jdx",
-        "dx"
-      ],
-      "x-kinemage": "kin",
-      "x-macmolecule": "mcm",
-      "x-macromodel-input": "mmod",
-      "x-mdl-molfile": "mol",
-      "x-mdl-rdfile": "rd",
-      "x-mdl-rxnfile": "rxn",
-      "x-mdl-sdfile": "sd",
-      "x-mdl-tgf": "tgf",
-      "x-mmcif": "mcif",
-      "x-mol2": "mol2",
-      "x-molconn-Z": "b",
-      "x-mopac-graph": "gpt",
-      "x-mopac-input": [
-        "mop",
-        "mopcrt",
-        "zmt"
-      ],
-      "x-mopac-out": "moo",
-      "x-ncbi-asn1": "asn",
-      "x-ncbi-asn1-ascii": [
-        "prt",
-        "ent"
-      ],
-      "x-ncbi-asn1-binary": "val",
-      "x-rosdal": "ros",
-      "x-swissprot": "sw",
-      "x-vamas-iso14976": "vms",
-      "x-vmd": "vmd",
-      "x-xtel": "xtel",
-      "x-xyz": "xyz"
-    },
-    "font": {
-      "otf": "otf",
-      "woff": "woff",
-      "woff2": "woff2"
-    },
-    "image": {
-      "gif": "gif",
-      "ief": "ief",
-      "jpeg": [
-        "jpeg",
-        "jpg",
-        "jpe",
-        "jfif",
-        "jfif-tbnl",
-        "jif"
-      ],
-      "pcx": "pcx",
-      "png": "png",
-      "svg+xml": [
-        "svg",
-        "svgz"
-      ],
-      "tiff": [
-        "tiff",
-        "tif"
-      ],
-      "vnd.djvu": [
-        "djvu",
-        "djv"
-      ],
-      "vnd.wap.wbmp": "wbmp",
-      "x-canon-cr2": "cr2",
-      "x-canon-crw": "crw",
-      "x-cmu-raster": "ras",
-      "x-coreldraw": "cdr",
-      "x-coreldrawpattern": "pat",
-      "x-coreldrawtemplate": "cdt",
-      "x-corelphotopaint": "cpt",
-      "x-epson-erf": "erf",
-      "x-icon": "ico",
-      "x-jg": "art",
-      "x-jng": "jng",
-      "x-nikon-nef": "nef",
-      "x-olympus-orf": "orf",
-      "x-portable-anymap": "pnm",
-      "x-portable-bitmap": "pbm",
-      "x-portable-graymap": "pgm",
-      "x-portable-pixmap": "ppm",
-      "x-rgb": "rgb",
-      "x-xbitmap": "xbm",
-      "x-xpixmap": "xpm",
-      "x-xwindowdump": "xwd",
-      "bmp": "bmp",
-      "cgm": "cgm",
-      "g3fax": "g3",
-      "ktx": "ktx",
-      "prs.btif": "btif",
-      "sgi": "sgi",
-      "vnd.dece.graphic": [
-        "uvi",
-        "uvvi",
-        "uvg",
-        "uvvg"
-      ],
-      "vnd.dwg": "dwg",
-      "vnd.dxf": "dxf",
-      "vnd.fastbidsheet": "fbs",
-      "vnd.fpx": "fpx",
-      "vnd.fst": "fst",
-      "vnd.fujixerox.edmics-mmr": "mmr",
-      "vnd.fujixerox.edmics-rlc": "rlc",
-      "vnd.ms-modi": "mdi",
-      "vnd.ms-photo": "wdp",
-      "vnd.net-fpx": "npx",
-      "vnd.xiff": "xif",
-      "webp": "webp",
-      "x-3ds": "3ds",
-      "x-cmx": "cmx",
-      "x-freehand": [
-        "fh",
-        "fhc",
-        "fh4",
-        "fh5",
-        "fh7"
-      ],
-      "x-pict": [
-        "pic",
-        "pct"
-      ],
-      "x-tga": "tga",
-      "cis-cod": "cod",
-      "avif": "avifs",
-      "heic": [
-        "heif",
-        "heic"
-      ],
-      "pjpeg": [
-        "pjpg"
-      ],
-      "vnd.adobe.photoshop": "psd",
-      "x-adobe-dng": "dng",
-      "x-fuji-raf": "raf",
-      "x-icns": "icns",
-      "x-kodak-dcr": "dcr",
-      "x-kodak-k25": "k25",
-      "x-kodak-kdc": "kdc",
-      "x-minolta-mrw": "mrw",
-      "x-panasonic-raw": [
-        "raw",
-        "rw2",
-        "rwl"
-      ],
-      "x-pentax-pef": [
-        "pef",
-        "ptx"
-      ],
-      "x-sigma-x3f": "x3f",
-      "x-sony-arw": "arw",
-      "x-sony-sr2": "sr2",
-      "x-sony-srf": "srf"
-    },
-    "message": {
-      "rfc822": [
-        "eml",
-        "mime",
-        "mht",
-        "mhtml",
-        "nws"
-      ]
-    },
-    "model": {
-      "iges": [
-        "igs",
-        "iges"
-      ],
-      "mesh": [
-        "msh",
-        "mesh",
-        "silo"
-      ],
-      "vrml": [
-        "wrl",
-        "vrml"
-      ],
-      "x3d+vrml": [
-        "x3dv",
-        "x3dvz"
-      ],
-      "x3d+xml": "x3dz",
-      "x3d+binary": [
-        "x3db",
-        "x3dbz"
-      ],
-      "vnd.collada+xml": "dae",
-      "vnd.dwf": "dwf",
-      "vnd.gdl": "gdl",
-      "vnd.gtw": "gtw",
-      "vnd.mts": "mts",
-      "vnd.usdz+zip": "usdz",
-      "vnd.vtu": "vtu"
-    },
-    "text": {
-      "cache-manifest": [
-        "manifest",
-        "appcache"
-      ],
-      "calendar": [
-        "ics",
-        "icz",
-        "ifb"
-      ],
-      "css": "css",
-      "csv": "csv",
-      "h323": "323",
-      "html": [
-        "html",
-        "htm",
-        "shtml",
-        "stm"
-      ],
-      "iuls": "uls",
-      "plain": [
-        "txt",
-        "text",
-        "brf",
-        "conf",
-        "def",
-        "list",
-        "log",
-        "in",
-        "bas",
-        "diff",
-        "ksh"
-      ],
-      "richtext": "rtx",
-      "scriptlet": [
-        "sct",
-        "wsc"
-      ],
-      "texmacs": "tm",
-      "tab-separated-values": "tsv",
-      "vnd.sun.j2me.app-descriptor": "jad",
-      "vnd.wap.wml": "wml",
-      "vnd.wap.wmlscript": "wmls",
-      "x-bibtex": "bib",
-      "x-boo": "boo",
-      "x-c++hdr": [
-        "h++",
-        "hpp",
-        "hxx",
-        "hh"
-      ],
-      "x-c++src": [
-        "c++",
-        "cpp",
-        "cxx",
-        "cc"
-      ],
-      "x-component": "htc",
-      "x-dsrc": "d",
-      "x-diff": "patch",
-      "x-haskell": "hs",
-      "x-java": "java",
-      "x-literate-haskell": "lhs",
-      "x-moc": "moc",
-      "x-pascal": [
-        "p",
-        "pas",
-        "pp",
-        "inc"
-      ],
-      "x-pcs-gcd": "gcd",
-      "x-python": "py",
-      "x-scala": "scala",
-      "x-setext": "etx",
-      "x-tcl": [
-        "tcl",
-        "tk"
-      ],
-      "x-tex": [
-        "tex",
-        "ltx",
-        "sty",
-        "cls"
-      ],
-      "x-vcalendar": "vcs",
-      "x-vcard": "vcf",
-      "n3": "n3",
-      "prs.lines.tag": "dsc",
-      "sgml": [
-        "sgml",
-        "sgm"
-      ],
-      "troff": [
-        "t",
-        "tr",
-        "roff",
-        "man",
-        "me",
-        "ms"
-      ],
-      "turtle": "ttl",
-      "uri-list": [
-        "uri",
-        "uris",
-        "urls"
-      ],
-      "vcard": "vcard",
-      "vnd.curl": "curl",
-      "vnd.curl.dcurl": "dcurl",
-      "vnd.curl.scurl": "scurl",
-      "vnd.curl.mcurl": "mcurl",
-      "vnd.dvb.subtitle": "sub",
-      "vnd.fly": "fly",
-      "vnd.fmi.flexstor": "flx",
-      "vnd.graphviz": "gv",
-      "vnd.in3d.3dml": "3dml",
-      "vnd.in3d.spot": "spot",
-      "x-asm": [
-        "s",
-        "asm"
-      ],
-      "x-c": [
-        "c",
-        "h",
-        "dic"
-      ],
-      "x-fortran": [
-        "f",
-        "for",
-        "f77",
-        "f90"
-      ],
-      "x-opml": "opml",
-      "x-nfo": "nfo",
-      "x-sfv": "sfv",
-      "x-uuencode": "uu",
-      "webviewhtml": "htt",
-      "javascript": "js",
-      "json": "json",
-      "markdown": [
-        "md",
-        "markdown",
-        "mdown",
-        "markdn"
-      ],
-      "vnd.wap.si": "si",
-      "vnd.wap.sl": "sl"
-    },
-    "video": {
-      "avif": "avif",
-      "3gpp": "3gp",
-      "annodex": "axv",
-      "dl": "dl",
-      "dv": [
-        "dif",
-        "dv"
-      ],
-      "fli": "fli",
-      "gl": "gl",
-      "mpeg": [
-        "mpeg",
-        "mpg",
-        "mpe",
-        "m1v",
-        "m2v",
-        "mp2",
-        "mpa",
-        "mpv2"
-      ],
-      "mp4": [
-        "mp4",
-        "mp4v",
-        "mpg4"
-      ],
-      "quicktime": [
-        "qt",
-        "mov"
-      ],
-      "ogg": "ogv",
-      "vnd.mpegurl": [
-        "mxu",
-        "m4u"
-      ],
-      "x-flv": "flv",
-      "x-la-asf": [
-        "lsf",
-        "lsx"
-      ],
-      "x-mng": "mng",
-      "x-ms-asf": [
-        "asf",
-        "asx",
-        "asr"
-      ],
-      "x-ms-wm": "wm",
-      "x-ms-wmv": "wmv",
-      "x-ms-wmx": "wmx",
-      "x-ms-wvx": "wvx",
-      "x-msvideo": "avi",
-      "x-sgi-movie": "movie",
-      "x-matroska": [
-        "mpv",
-        "mkv",
-        "mk3d",
-        "mks"
-      ],
-      "3gpp2": "3g2",
-      "h261": "h261",
-      "h263": "h263",
-      "h264": "h264",
-      "jpeg": "jpgv",
-      "jpm": [
-        "jpm",
-        "jpgm"
-      ],
-      "mj2": [
-        "mj2",
-        "mjp2"
-      ],
-      "vnd.dece.hd": [
-        "uvh",
-        "uvvh"
-      ],
-      "vnd.dece.mobile": [
-        "uvm",
-        "uvvm"
-      ],
-      "vnd.dece.pd": [
-        "uvp",
-        "uvvp"
-      ],
-      "vnd.dece.sd": [
-        "uvs",
-        "uvvs"
-      ],
-      "vnd.dece.video": [
-        "uvv",
-        "uvvv"
-      ],
-      "vnd.dvb.file": "dvb",
-      "vnd.fvt": "fvt",
-      "vnd.ms-playready.media.pyv": "pyv",
-      "vnd.uvvu.mp4": [
-        "uvu",
-        "uvvu"
-      ],
-      "vnd.vivo": "viv",
-      "webm": "webm",
-      "x-f4v": "f4v",
-      "x-m4v": "m4v",
-      "x-ms-vob": "vob",
-      "x-smv": "smv",
-      "mp2t": "ts"
-    },
-    "x-conference": {
-      "x-cooltalk": "ice"
-    },
-    "x-world": {
-      "x-vrml": [
-        "vrm",
-        "flr",
-        "wrz",
-        "xaf",
-        "xof"
-      ]
-    }
-  };
-  var mimeTypes = (() => {
-    const mimeTypes2 = {};
-    for (const type of Object.keys(table)) {
-      for (const subtype of Object.keys(table[type])) {
-        const value = table[type][subtype];
-        if (typeof value == "string") {
-          mimeTypes2[value] = type + "/" + subtype;
-        } else {
-          for (let indexMimeType = 0; indexMimeType < value.length; indexMimeType++) {
-            mimeTypes2[value[indexMimeType]] = type + "/" + subtype;
-          }
-        }
-      }
-    }
-    return mimeTypes2;
-  })();
+  // node_modules/@zip.js/zip.js/lib/core/zip-fs.js
+  init_io();
+  init_zip_reader();
+  init_zip_entry();
+  init_options();
+  init_configuration();
+  init_codec_worker();
+  init_constants();
+  init_array();
+  init_compatible_streams();
+  init_error();
+  var EMPTY_RAW_PASSWORD = new Uint8Array(0);
 
   // node_modules/@zip.js/zip.js/lib/zip-fs-native.js
-  g(configure);
+  g(setDefaultConfiguration);
 
   // src/v100/alarm-vocabulary.mjs
   var ALARM_PRIORITIES = Object.freeze(["critical", "warning", "info"]);
@@ -61697,7 +62552,7 @@ function gltText(key) {
       this.name = "BundleError";
       this.code = code;
       this.path = path;
-      this.params = Object.fromEntries(Object.entries(params).sort(([a], [b]) => a.localeCompare(b)));
+      this.params = Object.fromEntries(Object.entries(params).sort(([a2], [b]) => a2.localeCompare(b)));
     }
     toJSON() {
       return { code: this.code, path: this.path, params: this.params };
@@ -61839,7 +62694,7 @@ function gltText(key) {
       names.set(entry.name, entry.index);
       folded.set(caseKey, entry.index);
     }
-    const byName = [...entries].sort((a, b) => a.name.localeCompare(b.name));
+    const byName = [...entries].sort((a2, b) => a2.name.localeCompare(b.name));
     for (let index = 1; index < byName.length; index += 1) {
       if (byName[index].name.startsWith(`${byName[index - 1].name}/`)) {
         failure("bundle.entry_overlap", `/entries/${byName[index].index}/path`, {
@@ -61898,7 +62753,7 @@ function gltText(key) {
       if (dataEnd > centralOffset) failure("bundle.entry_overlap", `/entries/${entry.index}/offset`, { offset });
       intervals.push({ start: offset, end: dataEnd, index: entry.index });
     }
-    intervals.sort((a, b) => a.start - b.start || a.index - b.index);
+    intervals.sort((a2, b) => a2.start - b.start || a2.index - b.index);
     if (intervals.length && intervals[0].start !== 0) {
       failure("bundle.entry_overlap", `/entries/${intervals[0].index}/offset`, { reason: "prepended_data" });
     }
@@ -62113,7 +62968,7 @@ function gltText(key) {
       sourcePaths.add(path);
       sources.push({ id, path, media_type: mediaType, compression, bytes, sha256: await sha256(bytes), size: bytes.length });
     }
-    sources.sort((a, b) => a.path < b.path ? -1 : a.path > b.path ? 1 : 0);
+    sources.sort((a2, b) => a2.path < b.path ? -1 : a2.path > b.path ? 1 : 0);
     const projectById = new Map(projectAssets.map((asset) => [asset?.id, asset]));
     if (projectAssets.length !== sources.length) {
       failure("bundle.manifest_mismatch", "/manifest/assets", { reason: "project_asset_closure" });
@@ -62201,13 +63056,27 @@ function gltText(key) {
   // src/v100/entity-bridge.mjs
   var ENTITY_ID_PATTERN = /^[a-z0-9_]+\.[a-z0-9_]+$/u;
   var ENTITY_IMPORT_LIMIT = 5e3;
-  function entityExportPayload(hassStates = {}) {
+  var ENTITY_NAME_PARTS = [{ type: "device" }, { type: "entity" }];
+  function formatEntityDisplayName(state, hass = null, entityId = "") {
+    const id = typeof state?.entity_id === "string" && state.entity_id ? state.entity_id : String(entityId || "");
+    if (state && typeof hass?.formatEntityName === "function") {
+      try {
+        const formatted = hass.formatEntityName(state, ENTITY_NAME_PARTS);
+        if (typeof formatted === "string" && formatted.trim()) return formatted.trim();
+      } catch {
+      }
+    }
+    const friendly = state?.attributes?.friendly_name;
+    if (typeof friendly === "string" && friendly.trim()) return friendly.trim();
+    return id;
+  }
+  function entityExportPayload(hassStates = {}, hass = null) {
     const entities = Object.values(hassStates).filter((state) => state && typeof state.entity_id === "string" && ENTITY_ID_PATTERN.test(state.entity_id)).map((state) => ({
       entity_id: state.entity_id,
-      name: typeof state.attributes?.friendly_name === "string" ? state.attributes.friendly_name : state.entity_id,
+      name: formatEntityDisplayName(state, hass, state.entity_id),
       domain: state.entity_id.split(".")[0],
       unit: typeof state.attributes?.unit_of_measurement === "string" ? state.attributes.unit_of_measurement : ""
-    })).sort((a, b) => a.entity_id.localeCompare(b.entity_id));
+    })).sort((a2, b) => a2.entity_id.localeCompare(b.entity_id));
     return { format: "glt-flow-card-entities", version: 1, count: entities.length, entities };
   }
   function normalizeEntityImport(data, options = {}) {
@@ -62231,7 +63100,7 @@ function gltText(key) {
       });
       if (entities.length >= limit) break;
     }
-    entities.sort((a, b) => a.entity_id.localeCompare(b.entity_id));
+    entities.sort((a2, b) => a2.entity_id.localeCompare(b.entity_id));
     return { format: "glt-flow-card-entities", version: 1, count: entities.length, rejected, entities };
   }
 
@@ -62258,83 +63127,83 @@ function gltText(key) {
     unknown: { label: "Unbekannt", severity: 40, className: "unknown" }
   };
   var DEFAULT_ALLOWED_SERVICE_DOMAINS = ["switch", "fan", "number", "select", "climate", "cover", "light", "input_boolean", "input_number", "input_select", "water_heater", "button", "script"];
-  var clone2 = (x2) => JSON.parse(JSON.stringify(x2 ?? null));
-  var arr = (x2) => Array.isArray(x2) ? x2 : [];
-  var lower = (x2) => String(x2 ?? "").toLowerCase();
-  var slug2 = (x2) => String(x2 || "item").normalize("NFKD").replace(/[^a-zA-Z0-9_-]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase() || "item";
+  var clone2 = (x) => JSON.parse(JSON.stringify(x ?? null));
+  var arr = (x) => Array.isArray(x) ? x : [];
+  var lower = (x) => String(x ?? "").toLowerCase();
+  var slug2 = (x) => String(x || "item").normalize("NFKD").replace(/[^a-zA-Z0-9_-]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase() || "item";
   function ensureV1(raw = {}) {
-    const c = clone2(raw) || {};
-    c.type ||= "custom:glt-flow-card";
-    c.schema_version = SCHEMA_VERSION;
-    c.project = { id: c.project?.id || slug2(c.title || "glt-project"), name: c.project?.name || c.title || "GLT Project", revision: Number(c.project?.revision || 0), ...c.project || {} };
-    c.security = { server_enforced: false, allow_browser_fallback: true, allowed_service_domains: DEFAULT_ALLOWED_SERVICE_DOMAINS, ...c.security || {} };
-    c.permissions = { designers: [], operators: [], viewers: [], confirm_controls: true, ...c.permissions || {} };
-    c.diagnostics = { stale_minutes: 10, check_units: true, show_unused_entities: true, ...c.diagnostics || {} };
-    c.semantic_model = { sites: [], buildings: [], floors: [], systems: [], ...c.semantic_model || {} };
-    c.layers = arr(c.layers).length ? c.layers : [{ id: "default", name: "Standard", visible: true, locked: false, order: 0 }];
-    c.schedules = arr(c.schedules);
-    c.energy = { enabled: true, meters: arr(c.energy?.meters), tariffs: arr(c.energy?.tariffs), co2_factor_g_per_kwh: c.energy?.co2_factor_g_per_kwh ?? 0, ...c.energy || {} };
-    c.work_orders = arr(c.work_orders);
-    c.reports = { enabled: true, definitions: arr(c.reports?.definitions), ...c.reports || {} };
-    c.remote_sites = arr(c.remote_sites);
-    c.plugins = arr(c.plugins);
-    c.equipment = arr(c.equipment).map((e) => ({ layer: "default", tags: [], fields: [], ...e }));
-    c.paths = arr(c.paths).map((p) => ({ layer: "default", auto_route: p.auto_route !== false, ...p }));
-    c.datapoints = arr(c.datapoints).map((d) => ({ layer: "default", tags: [], ...d }));
-    c.kpis = arr(c.kpis);
-    c.alarms = arr(c.alarms);
-    c.groups = arr(c.groups);
-    c.sites = arr(c.sites);
-    c.assets = arr(c.assets);
-    c.routing = { automatic: true, orthogonal: true, padding: 28, obstacle_avoidance: true, ...c.routing || {} };
-    c.historian = { aggregate: "none", deadband: 0, max_points: 4e3, ...c.historian || {} };
-    c.simulation = { enabled: false, states: {}, ...c.simulation || {} };
-    c.ui = { kiosk: false, widescreen: false, minimap: true, locale: "de", collision_avoidance: true, label_scale: "auto", auto_height: true, ...c.ui || {} };
-    return c;
+    const c2 = clone2(raw) || {};
+    c2.type ||= "custom:glt-flow-card";
+    c2.schema_version = SCHEMA_VERSION;
+    c2.project = { id: c2.project?.id || slug2(c2.title || "glt-project"), name: c2.project?.name || c2.title || "GLT Project", revision: Number(c2.project?.revision || 0), ...c2.project || {} };
+    c2.security = { server_enforced: false, allow_browser_fallback: true, allowed_service_domains: DEFAULT_ALLOWED_SERVICE_DOMAINS, ...c2.security || {} };
+    c2.permissions = { designers: [], operators: [], viewers: [], confirm_controls: true, ...c2.permissions || {} };
+    c2.diagnostics = { stale_minutes: 10, check_units: true, show_unused_entities: true, ...c2.diagnostics || {} };
+    c2.semantic_model = { sites: [], buildings: [], floors: [], systems: [], ...c2.semantic_model || {} };
+    c2.layers = arr(c2.layers).length ? c2.layers : [{ id: "default", name: "Standard", visible: true, locked: false, order: 0 }];
+    c2.schedules = arr(c2.schedules);
+    c2.energy = { enabled: true, meters: arr(c2.energy?.meters), tariffs: arr(c2.energy?.tariffs), co2_factor_g_per_kwh: c2.energy?.co2_factor_g_per_kwh ?? 0, ...c2.energy || {} };
+    c2.work_orders = arr(c2.work_orders);
+    c2.reports = { enabled: true, definitions: arr(c2.reports?.definitions), ...c2.reports || {} };
+    c2.remote_sites = arr(c2.remote_sites);
+    c2.plugins = arr(c2.plugins);
+    c2.equipment = arr(c2.equipment).map((e2) => ({ layer: "default", tags: [], fields: [], ...e2 }));
+    c2.paths = arr(c2.paths).map((p2) => ({ layer: "default", auto_route: p2.auto_route !== false, ...p2 }));
+    c2.datapoints = arr(c2.datapoints).map((d) => ({ layer: "default", tags: [], ...d }));
+    c2.kpis = arr(c2.kpis);
+    c2.alarms = arr(c2.alarms);
+    c2.groups = arr(c2.groups);
+    c2.sites = arr(c2.sites);
+    c2.assets = arr(c2.assets);
+    c2.routing = { automatic: true, orthogonal: true, padding: 28, obstacle_avoidance: true, ...c2.routing || {} };
+    c2.historian = { aggregate: "none", deadband: 0, max_points: 4e3, ...c2.historian || {} };
+    c2.simulation = { enabled: false, states: {}, ...c2.simulation || {} };
+    c2.ui = { kiosk: false, widescreen: false, minimap: true, locale: "de", collision_avoidance: true, label_scale: "auto", auto_height: true, ...c2.ui || {} };
+    return c2;
   }
   function stateObj(states, id) {
     if (!id) return null;
     if (typeof states === "function") return states(id);
     return states?.[id] || null;
   }
-  function isActiveValue(v2, active = null) {
-    const x2 = lower(v2);
-    if (active?.length) return active.map(lower).includes(x2);
-    return ["on", "true", "1", "open", "opening", "running", "active", "heat", "heating", "cool", "cooling", "manual", "local", "fault", "warning", "locked", "maintenance"].includes(x2);
+  function isActiveValue(v, active = null) {
+    const x = lower(v);
+    if (active?.length) return active.map(lower).includes(x);
+    return ["on", "true", "1", "open", "opening", "running", "active", "heat", "heating", "cool", "cooling", "manual", "local", "fault", "warning", "locked", "maintenance"].includes(x);
   }
   function testSignal(states, spec, nowMs = Date.now()) {
     if (!spec) return false;
     if (typeof spec === "boolean") return spec;
     if (typeof spec === "string") {
-      const s2 = stateObj(states, spec);
-      return s2 ? isActiveValue(s2.state) : false;
+      const s3 = stateObj(states, spec);
+      return s3 ? isActiveValue(s3.state) : false;
     }
-    const s = stateObj(states, spec.entity);
-    if (!s) return spec.missing_is_active === true;
+    const s2 = stateObj(states, spec.entity);
+    if (!s2) return spec.missing_is_active === true;
     if (spec.attribute) {
-      const value = s.attributes?.[spec.attribute];
+      const value = s2.attributes?.[spec.attribute];
       if (spec.equals !== void 0) return String(value) === String(spec.equals);
       if (spec.not_equals !== void 0) return String(value) !== String(spec.not_equals);
       return isActiveValue(value, spec.active_states);
     }
     if (spec.operator) {
-      const n = Number.parseFloat(s.state);
-      const v2 = Number(spec.value);
-      if (!Number.isFinite(n) || !Number.isFinite(v2)) return false;
-      if (spec.operator === ">") return n > v2;
-      if (spec.operator === ">=") return n >= v2;
-      if (spec.operator === "<") return n < v2;
-      if (spec.operator === "<=") return n <= v2;
-      if (spec.operator === "==") return n === v2;
-      if (spec.operator === "!=") return n !== v2;
+      const n2 = Number.parseFloat(s2.state);
+      const v = Number(spec.value);
+      if (!Number.isFinite(n2) || !Number.isFinite(v)) return false;
+      if (spec.operator === ">") return n2 > v;
+      if (spec.operator === ">=") return n2 >= v;
+      if (spec.operator === "<") return n2 < v;
+      if (spec.operator === "<=") return n2 <= v;
+      if (spec.operator === "==") return n2 === v;
+      if (spec.operator === "!=") return n2 !== v;
     }
-    if (spec.active_states?.length) return spec.active_states.map(lower).includes(lower(s.state));
-    if (spec.inactive_states?.length) return !spec.inactive_states.map(lower).includes(lower(s.state));
+    if (spec.active_states?.length) return spec.active_states.map(lower).includes(lower(s2.state));
+    if (spec.inactive_states?.length) return !spec.inactive_states.map(lower).includes(lower(s2.state));
     if (spec.max_age_minutes) {
-      const t = Date.parse(s.last_updated || s.last_changed || "");
-      return Number.isFinite(t) && nowMs - t > Number(spec.max_age_minutes) * 6e4;
+      const t2 = Date.parse(s2.last_updated || s2.last_changed || "");
+      return Number.isFinite(t2) && nowMs - t2 > Number(spec.max_age_minutes) * 6e4;
     }
-    return isActiveValue(s.state);
+    return isActiveValue(s2.state);
   }
   function deriveOperationalState(item, states, options = {}) {
     const nowMs = options.now ?? Date.now();
@@ -62367,7 +63236,7 @@ function gltText(key) {
       add("off", ["off", "0", "false", "closed", "stopped"].includes(raw));
     }
     if (!candidates.length) candidates.push({ code: "unknown", ...OPERATIONAL_STATES.unknown });
-    candidates.sort((a, b) => b.severity - a.severity);
+    candidates.sort((a2, b) => b.severity - a2.severity);
     const chosen = candidates[0];
     const updated = primary ? Date.parse(primary.last_updated || primary.last_changed || "") : NaN;
     return {
@@ -62376,13 +63245,13 @@ function gltText(key) {
       raw: primary?.state ?? null,
       age_minutes: Number.isFinite(updated) ? Math.max(0, (nowMs - updated) / 6e4) : null,
       quality: chosen.code === "comm_error" ? "bad" : ["stale", "invalid", "unknown"].includes(chosen.code) ? "uncertain" : "good",
-      all: candidates.map((x2) => x2.code)
+      all: candidates.map((x) => x.code)
     };
   }
-  var normalizeText = (s) => lower(s).normalize("NFKD").replace(/[^a-z0-9]+/g, " ");
-  var words = (s) => new Set(normalizeText(s).split(/\s+/).filter(Boolean));
-  function scoreEntityForSlot(entityId, state, slotSpec, equipment = {}) {
-    const name = state?.attributes?.friendly_name || entityId;
+  var normalizeText = (s2) => lower(s2).normalize("NFKD").replace(/[^a-z0-9]+/g, " ");
+  var words = (s2) => new Set(normalizeText(s2).split(/\s+/).filter(Boolean));
+  function scoreEntityForSlot(entityId, state, slotSpec, equipment = {}, options = {}) {
+    const name = formatEntityDisplayName(state, options.hass ?? null, entityId);
     const hay = words(`${entityId} ${name} ${equipment.name || ""}`);
     const slotWords = words(`${slotSpec.id} ${slotSpec.label}`);
     let score = 0;
@@ -62401,137 +63270,144 @@ function gltText(key) {
     if (slotSpec.id.includes("co2") && (dc === "carbon_dioxide" || normalizeText(name).includes("co2"))) score += 25;
     return score;
   }
-  function autoMapEquipment(equipment, hassStates = {}) {
+  function autoMapEquipment(equipment, hassStates = {}, options = {}) {
     const profile = profileForEquipment(equipment);
     const entries = Object.entries(hassStates || {});
+    const hass = options.hass ?? null;
     const suggestions = {};
-    for (const s of profile.slots || []) {
-      suggestions[s.id] = entries.map(([entity_id, st2]) => ({ entity_id, score: scoreEntityForSlot(entity_id, st2, s, equipment), name: st2?.attributes?.friendly_name || entity_id, unit: st2?.attributes?.unit_of_measurement || "" })).filter((x2) => x2.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
+    for (const s2 of profile.slots || []) {
+      suggestions[s2.id] = entries.map(([entity_id, st2]) => ({
+        entity_id,
+        score: scoreEntityForSlot(entity_id, st2, s2, equipment, options),
+        name: formatEntityDisplayName(st2, hass, entity_id),
+        unit: st2?.attributes?.unit_of_measurement || ""
+      })).filter((x) => x.score > 0).sort((a2, b) => b.score - a2.score).slice(0, 5);
     }
-    for (const c of profile.controls || []) {
-      suggestions[`control:${c.id}`] = entries.map(([entity_id, st2]) => {
+    for (const c2 of profile.controls || []) {
+      suggestions[`control:${c2.id}`] = entries.map(([entity_id, st2]) => {
         const domain = entity_id.split(".")[0];
-        let score = c.domains?.includes(domain) ? 50 : 0;
-        const t = normalizeText(`${entity_id} ${st2?.attributes?.friendly_name || ""} ${equipment.name || ""}`);
-        for (const w of words(`${c.id} ${c.label}`)) if (t.includes(w)) score += 15;
-        return { entity_id, score, name: st2?.attributes?.friendly_name || entity_id };
-      }).filter((x2) => x2.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
+        let score = c2.domains?.includes(domain) ? 50 : 0;
+        const name = formatEntityDisplayName(st2, hass, entity_id);
+        const t2 = normalizeText(`${entity_id} ${name} ${equipment.name || ""}`);
+        for (const w of words(`${c2.id} ${c2.label}`)) if (t2.includes(w)) score += 15;
+        return { entity_id, score, name };
+      }).filter((x) => x.score > 0).sort((a2, b) => b.score - a2.score).slice(0, 5);
     }
     return { profile: profile.id, suggestions };
   }
   function semanticPath(item, config2) {
     if (item?.semantic_path) return item.semantic_path;
-    const site = config2?.sites?.find((x2) => x2.id === item?.site)?.name || item?.site;
+    const site = config2?.sites?.find((x) => x.id === item?.site)?.name || item?.site;
     const parts2 = [site, item?.building, item?.floor, item?.system, item?.subsystem, item?.name || item?.id].filter(Boolean);
     return parts2.join(" / ");
   }
-  function rectFor(e, padding = 0) {
-    return { x1: Number(e.x || 0) - padding, y1: Number(e.y || 0) - padding, x2: Number(e.x || 0) + Number(e.width || 180) + padding, y2: Number(e.y || 0) + Number(e.height || 100) + padding };
+  function rectFor(e2, padding = 0) {
+    return { x1: Number(e2.x || 0) - padding, y1: Number(e2.y || 0) - padding, x2: Number(e2.x || 0) + Number(e2.width || 180) + padding, y2: Number(e2.y || 0) + Number(e2.height || 100) + padding };
   }
-  function segHitsRect(a, b, r) {
-    if (a[0] === b[0]) {
-      const x2 = a[0], y1 = Math.min(a[1], b[1]), y2 = Math.max(a[1], b[1]);
-      return x2 >= r.x1 && x2 <= r.x2 && y2 >= r.y1 && y1 <= r.y2;
+  function segHitsRect(a2, b, r2) {
+    if (a2[0] === b[0]) {
+      const x = a2[0], y1 = Math.min(a2[1], b[1]), y2 = Math.max(a2[1], b[1]);
+      return x >= r2.x1 && x <= r2.x2 && y2 >= r2.y1 && y1 <= r2.y2;
     }
-    if (a[1] === b[1]) {
-      const y = a[1], x1 = Math.min(a[0], b[0]), x2 = Math.max(a[0], b[0]);
-      return y >= r.y1 && y <= r.y2 && x2 >= r.x1 && x1 <= r.x2;
+    if (a2[1] === b[1]) {
+      const y = a2[1], x1 = Math.min(a2[0], b[0]), x2 = Math.max(a2[0], b[0]);
+      return y >= r2.y1 && y <= r2.y2 && x2 >= r2.x1 && x1 <= r2.x2;
     }
     return false;
   }
   function pathHits(points, obstacles) {
-    for (let i = 1; i < points.length; i++) if (obstacles.some((r) => segHitsRect(points[i - 1], points[i], r))) return true;
+    for (let i = 1; i < points.length; i++) if (obstacles.some((r2) => segHitsRect(points[i - 1], points[i], r2))) return true;
     return false;
   }
-  function endpoint(e, side) {
-    const x2 = Number(e.x || 0), y = Number(e.y || 0), w = Number(e.width || 180), h = Number(e.height || 100);
-    if (side === "left") return [x2, y + h / 2];
-    if (side === "right") return [x2 + w, y + h / 2];
-    if (side === "top") return [x2 + w / 2, y];
-    return [x2 + w / 2, y + h];
+  function endpoint(e2, side) {
+    const x = Number(e2.x || 0), y = Number(e2.y || 0), w = Number(e2.width || 180), h = Number(e2.height || 100);
+    if (side === "left") return [x, y + h / 2];
+    if (side === "right") return [x + w, y + h / 2];
+    if (side === "top") return [x + w / 2, y];
+    return [x + w / 2, y + h];
   }
   function smartRoute(config2, path, viewId = null) {
     const eq2 = arr(config2?.equipment);
-    const a = eq2.find((x2) => x2.id === path?.from_equipment), b = eq2.find((x2) => x2.id === path?.to_equipment);
-    if (!a || !b) return path?.points || [];
+    const a2 = eq2.find((x) => x.id === path?.from_equipment), b = eq2.find((x) => x.id === path?.to_equipment);
+    if (!a2 || !b) return path?.points || [];
     const padding = Number(config2?.routing?.padding ?? 28);
-    const aPorts = portsForEquipment(a), bPorts = portsForEquipment(b);
+    const aPorts = portsForEquipment(a2), bPorts = portsForEquipment(b);
     const medium = path.medium || "neutral";
-    const choose = (ports, fallback) => ports.find((p) => p.id === path?.[fallback === "right" ? "from_port" : "to_port"]) || ports.find((p) => p.medium === medium) || { side: fallback };
+    const choose = (ports, fallback) => ports.find((p2) => p2.id === path?.[fallback === "right" ? "from_port" : "to_port"]) || ports.find((p2) => p2.medium === medium) || { side: fallback };
     const ap = choose(aPorts, "right"), bp = choose(bPorts, "left");
-    const s = endpoint(a.positions?.[viewId] || a, ap.side || "right"), t = endpoint(b.positions?.[viewId] || b, bp.side || "left");
-    const obstacles = eq2.filter((x2) => x2.id !== a.id && x2.id !== b.id).map((x2) => rectFor(x2.positions?.[viewId] || x2, padding));
-    const midX = Math.round((s[0] + t[0]) / 2);
-    const midY = Math.round((s[1] + t[1]) / 2);
+    const s2 = endpoint(a2.positions?.[viewId] || a2, ap.side || "right"), t2 = endpoint(b.positions?.[viewId] || b, bp.side || "left");
+    const obstacles = eq2.filter((x) => x.id !== a2.id && x.id !== b.id).map((x) => rectFor(x.positions?.[viewId] || x, padding));
+    const midX = Math.round((s2[0] + t2[0]) / 2);
+    const midY = Math.round((s2[1] + t2[1]) / 2);
     const candidates = [
-      [s, [midX, s[1]], [midX, t[1]], t],
-      [s, [s[0], midY], [t[0], midY], t]
+      [s2, [midX, s2[1]], [midX, t2[1]], t2],
+      [s2, [s2[0], midY], [t2[0], midY], t2]
     ];
     for (let off = padding; off <= padding * 8; off += padding) {
-      candidates.push([s, [s[0] + off, s[1]], [s[0] + off, t[1]], t]);
-      candidates.push([s, [s[0] - off, s[1]], [s[0] - off, t[1]], t]);
-      candidates.push([s, [s[0], s[1] + off], [t[0], s[1] + off], t]);
-      candidates.push([s, [s[0], s[1] - off], [t[0], s[1] - off], t]);
+      candidates.push([s2, [s2[0] + off, s2[1]], [s2[0] + off, t2[1]], t2]);
+      candidates.push([s2, [s2[0] - off, s2[1]], [s2[0] - off, t2[1]], t2]);
+      candidates.push([s2, [s2[0], s2[1] + off], [t2[0], s2[1] + off], t2]);
+      candidates.push([s2, [s2[0], s2[1] - off], [t2[0], s2[1] - off], t2]);
     }
-    const clean2 = (pts) => pts.filter((p, i) => i === 0 || p[0] !== pts[i - 1][0] || p[1] !== pts[i - 1][1]).map(([x2, y]) => [Math.round(x2), Math.round(y)]);
+    const clean2 = (pts) => pts.filter((p2, i) => i === 0 || p2[0] !== pts[i - 1][0] || p2[1] !== pts[i - 1][1]).map(([x, y]) => [Math.round(x), Math.round(y)]);
     return clean2(candidates.find((pts) => !pathHits(pts, obstacles)) || candidates[0]);
   }
-  function alignObjects(config2, refs, mode2) {
-    const items = refs.map((r) => arr(config2[r.kind === "equipment" ? "equipment" : r.kind === "datapoint" ? "datapoints" : "paths"]).find((x2) => x2.id === r.id)).filter(Boolean).filter((x2) => Number.isFinite(Number(x2.x)) && Number.isFinite(Number(x2.y)));
+  function alignObjects(config2, refs, mode) {
+    const items = refs.map((r2) => arr(config2[r2.kind === "equipment" ? "equipment" : r2.kind === "datapoint" ? "datapoints" : "paths"]).find((x) => x.id === r2.id)).filter(Boolean).filter((x) => Number.isFinite(Number(x.x)) && Number.isFinite(Number(x.y)));
     if (items.length < 2) return config2;
-    if (mode2 === "left") {
-      const v2 = Math.min(...items.map((x2) => Number(x2.x)));
-      items.forEach((x2) => x2.x = v2);
+    if (mode === "left") {
+      const v = Math.min(...items.map((x) => Number(x.x)));
+      items.forEach((x) => x.x = v);
     }
-    if (mode2 === "right") {
-      const v2 = Math.max(...items.map((x2) => Number(x2.x) + Number(x2.width || 0)));
-      items.forEach((x2) => x2.x = v2 - Number(x2.width || 0));
+    if (mode === "right") {
+      const v = Math.max(...items.map((x) => Number(x.x) + Number(x.width || 0)));
+      items.forEach((x) => x.x = v - Number(x.width || 0));
     }
-    if (mode2 === "top") {
-      const v2 = Math.min(...items.map((x2) => Number(x2.y)));
-      items.forEach((x2) => x2.y = v2);
+    if (mode === "top") {
+      const v = Math.min(...items.map((x) => Number(x.y)));
+      items.forEach((x) => x.y = v);
     }
-    if (mode2 === "bottom") {
-      const v2 = Math.max(...items.map((x2) => Number(x2.y) + Number(x2.height || 0)));
-      items.forEach((x2) => x2.y = v2 - Number(x2.height || 0));
+    if (mode === "bottom") {
+      const v = Math.max(...items.map((x) => Number(x.y) + Number(x.height || 0)));
+      items.forEach((x) => x.y = v - Number(x.height || 0));
     }
-    if (mode2 === "center_h") {
-      const v2 = items.reduce((a, x2) => a + Number(x2.y) + Number(x2.height || 0) / 2, 0) / items.length;
-      items.forEach((x2) => x2.y = v2 - Number(x2.height || 0) / 2);
+    if (mode === "center_h") {
+      const v = items.reduce((a2, x) => a2 + Number(x.y) + Number(x.height || 0) / 2, 0) / items.length;
+      items.forEach((x) => x.y = v - Number(x.height || 0) / 2);
     }
-    if (mode2 === "center_v") {
-      const v2 = items.reduce((a, x2) => a + Number(x2.x) + Number(x2.width || 0) / 2, 0) / items.length;
-      items.forEach((x2) => x2.x = v2 - Number(x2.width || 0) / 2);
+    if (mode === "center_v") {
+      const v = items.reduce((a2, x) => a2 + Number(x.x) + Number(x.width || 0) / 2, 0) / items.length;
+      items.forEach((x) => x.x = v - Number(x.width || 0) / 2);
     }
-    if (mode2 === "distribute_h") {
-      const sorted = items.slice().sort((a, b) => a.x - b.x);
+    if (mode === "distribute_h") {
+      const sorted = items.slice().sort((a2, b) => a2.x - b.x);
       const min = sorted[0].x, max = sorted.at(-1).x;
-      sorted.forEach((x2, i) => x2.x = min + (max - min) * i / (sorted.length - 1));
+      sorted.forEach((x, i) => x.x = min + (max - min) * i / (sorted.length - 1));
     }
-    if (mode2 === "distribute_v") {
-      const sorted = items.slice().sort((a, b) => a.y - b.y);
+    if (mode === "distribute_v") {
+      const sorted = items.slice().sort((a2, b) => a2.y - b.y);
       const min = sorted[0].y, max = sorted.at(-1).y;
-      sorted.forEach((x2, i) => x2.y = min + (max - min) * i / (sorted.length - 1));
+      sorted.forEach((x, i) => x.y = min + (max - min) * i / (sorted.length - 1));
     }
     return config2;
   }
   function diagnoseConfig(config2, hassStates = {}, now = Date.now()) {
-    const c = ensureV1(config2), refs = /* @__PURE__ */ new Set();
-    const collect = (v2) => {
-      if (!v2) return;
-      if (typeof v2 === "string" && v2.includes(".")) refs.add(v2);
-      else if (Array.isArray(v2)) v2.forEach(collect);
-      else if (typeof v2 === "object") Object.entries(v2).forEach(([k2, x2]) => {
-        if (k2.includes("entity") || k2 === "flow") collect(x2);
+    const c2 = ensureV1(config2), refs = /* @__PURE__ */ new Set();
+    const collect = (v) => {
+      if (!v) return;
+      if (typeof v === "string" && v.includes(".")) refs.add(v);
+      else if (Array.isArray(v)) v.forEach(collect);
+      else if (typeof v === "object") Object.entries(v).forEach(([k2, x]) => {
+        if (k2.includes("entity") || k2 === "flow") collect(x);
       });
     };
-    collect(c.equipment);
-    collect(c.paths);
-    collect(c.datapoints);
-    collect(c.kpis);
-    collect(c.alarms);
-    collect(c.assets);
-    collect(c.energy);
+    collect(c2.equipment);
+    collect(c2.paths);
+    collect(c2.datapoints);
+    collect(c2.kpis);
+    collect(c2.alarms);
+    collect(c2.assets);
+    collect(c2.energy);
     const issues = [];
     for (const id of refs) {
       const st2 = hassStates[id];
@@ -62541,34 +63417,34 @@ function gltText(key) {
       }
       const raw = lower(st2.state);
       if (["unavailable", "unknown"].includes(raw)) issues.push({ entity_id: id, severity: "warning", code: raw, message: `Entity ist ${raw}` });
-      const t = Date.parse(st2.last_updated || st2.last_changed || "");
-      if (Number.isFinite(t) && now - t > c.diagnostics.stale_minutes * 6e4) issues.push({ entity_id: id, severity: "warning", code: "stale", message: `Seit ${Math.round((now - t) / 6e4)} min nicht aktualisiert` });
+      const t2 = Date.parse(st2.last_updated || st2.last_changed || "");
+      if (Number.isFinite(t2) && now - t2 > c2.diagnostics.stale_minutes * 6e4) issues.push({ entity_id: id, severity: "warning", code: "stale", message: `Seit ${Math.round((now - t2) / 6e4)} min nicht aktualisiert` });
     }
-    const unused = c.diagnostics.show_unused_entities ? Object.keys(hassStates).filter((id) => !refs.has(id)) : [];
+    const unused = c2.diagnostics.show_unused_entities ? Object.keys(hassStates).filter((id) => !refs.has(id)) : [];
     return { referenced: [...refs], issues, unused, score: refs.size ? Math.max(0, 100 - issues.length / refs.size * 100) : 100 };
   }
-  function legacyProjectDiff(a, b, path = "") {
+  function legacyProjectDiff(a2, b, path = "") {
     const out = [];
-    if (Object.is(a, b)) return out;
-    const ta = Array.isArray(a) ? "array" : typeof a, tb = Array.isArray(b) ? "array" : typeof b;
-    if (a === void 0) return [{ type: "added", path, after: clone2(b) }];
-    if (b === void 0) return [{ type: "removed", path, before: clone2(a) }];
-    if (ta !== tb || a === null || b === null || typeof a !== "object") return [{ type: "changed", path, before: clone2(a), after: clone2(b) }];
-    if (Array.isArray(a) && Array.isArray(b)) {
-      const keyable = [...a, ...b].every((x2) => x2 && typeof x2 === "object" && "id" in x2);
+    if (Object.is(a2, b)) return out;
+    const ta = Array.isArray(a2) ? "array" : typeof a2, tb = Array.isArray(b) ? "array" : typeof b;
+    if (a2 === void 0) return [{ type: "added", path, after: clone2(b) }];
+    if (b === void 0) return [{ type: "removed", path, before: clone2(a2) }];
+    if (ta !== tb || a2 === null || b === null || typeof a2 !== "object") return [{ type: "changed", path, before: clone2(a2), after: clone2(b) }];
+    if (Array.isArray(a2) && Array.isArray(b)) {
+      const keyable = [...a2, ...b].every((x) => x && typeof x === "object" && "id" in x);
       if (keyable) {
-        const am = new Map(a.map((x2) => [x2.id, x2])), bm = new Map(b.map((x2) => [x2.id, x2]));
+        const am = new Map(a2.map((x) => [x.id, x])), bm = new Map(b.map((x) => [x.id, x]));
         for (const id of /* @__PURE__ */ new Set([...am.keys(), ...bm.keys()])) out.push(...legacyProjectDiff(am.get(id), bm.get(id), `${path}[${id}]`));
         return out;
       }
     }
-    for (const k2 of /* @__PURE__ */ new Set([...Object.keys(a || {}), ...Object.keys(b || {})])) out.push(...legacyProjectDiff(a?.[k2], b?.[k2], path ? `${path}.${k2}` : k2));
+    for (const k2 of /* @__PURE__ */ new Set([...Object.keys(a2 || {}), ...Object.keys(b || {})])) out.push(...legacyProjectDiff(a2?.[k2], b?.[k2], path ? `${path}.${k2}` : k2));
     return out;
   }
-  function projectDiff(a, b, path = "") {
-    const fullProjects = path === "" && a?.type === "custom:glt-flow-card" && b?.type === "custom:glt-flow-card";
-    if (!fullProjects) return legacyProjectDiff(a, b, path);
-    return computeProjectDiff(a, b).operations.map((operation2) => ({
+  function projectDiff(a2, b, path = "") {
+    const fullProjects = path === "" && a2?.type === "custom:glt-flow-card" && b?.type === "custom:glt-flow-card";
+    if (!fullProjects) return legacyProjectDiff(a2, b, path);
+    return computeProjectDiff(a2, b).operations.map((operation2) => ({
       type: operation2.category === "add" ? "added" : operation2.category === "remove" ? "removed" : "changed",
       path: operation2.path,
       before: operation2.before,
@@ -62609,12 +63485,12 @@ function gltText(key) {
   }
 
   // src/v100/templates.mjs
-  var eq = (id, type, name, subtitle, x2, y, w, h, fields = []) => ({
+  var eq = (id, type, name, subtitle, x, y, w, h, fields = []) => ({
     id,
     type,
     name,
     subtitle,
-    x: x2,
+    x,
     y,
     width: w,
     height: h,
@@ -63190,14 +64066,14 @@ ${declare("dark")}
   }
 
   // src/v100/label-layout.mjs
-  function rectsOverlap(a, b, margin = 0) {
-    return a.x - margin < b.x + b.w && b.x - margin < a.x + a.w && a.y - margin < b.y + b.h && b.y - margin < a.y + a.h;
+  function rectsOverlap(a2, b, margin = 0) {
+    return a2.x - margin < b.x + b.w && b.x - margin < a2.x + a2.w && a2.y - margin < b.y + b.h && b.y - margin < a2.y + a2.h;
   }
   var DEFAULT_MAX_LABEL_SCALE = 1.15;
-  function labelScaleFactor(zoom, mode2 = "auto", options = {}) {
+  function labelScaleFactor(zoom, mode = "auto", options = {}) {
     const max = Number.isFinite(options.max) && options.max > 0 ? options.max : DEFAULT_MAX_LABEL_SCALE;
-    if (mode2 === false || mode2 === "fixed") return 1;
-    if (typeof mode2 === "number" && Number.isFinite(mode2)) return Math.min(max, Math.max(1, mode2));
+    if (mode === false || mode === "fixed") return 1;
+    if (typeof mode === "number" && Number.isFinite(mode)) return Math.min(max, Math.max(1, mode));
     const factor = Number(zoom) > 0 ? 1 / Number(zoom) : 1;
     return Math.min(max, Math.max(1, factor));
   }
@@ -63209,7 +64085,7 @@ ${declare("dark")}
         list.push({ dx, dy });
       }
     }
-    list.sort((a, b) => a.dx * a.dx + a.dy * a.dy - (b.dx * b.dx + b.dy * b.dy) || a.dy - b.dy || a.dx - b.dx);
+    list.sort((a2, b) => a2.dx * a2.dx + a2.dy * a2.dy - (b.dx * b.dx + b.dy * b.dy) || a2.dy - b.dy || a2.dx - b.dx);
     return list;
   }
   var overlapsAny = (rect, others, margin) => others.some((other) => rectsOverlap(rect, other, margin));
@@ -63278,29 +64154,29 @@ ${declare("dark")}
       console.warn("GLT Platform 1.0: base card/editor missing");
       return;
     }
-    const esc = (v2) => String(v2 ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
-    const clone3 = (x2) => JSON.parse(JSON.stringify(x2 ?? null));
-    const slug3 = (x2) => String(x2 || "item").normalize("NFKD").replace(/[^a-zA-Z0-9_-]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase() || "item";
+    const esc = (v) => String(v ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+    const clone3 = (x) => JSON.parse(JSON.stringify(x ?? null));
+    const slug3 = (x) => String(x || "item").normalize("NFKD").replace(/[^a-zA-Z0-9_-]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase() || "item";
     const download = (name, body, type = "application/octet-stream") => {
       const blob = body instanceof Blob ? body : new Blob([body], { type });
       const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = name;
-      a.click();
+      const a2 = document.createElement("a");
+      a2.href = url;
+      a2.download = name;
+      a2.click();
       setTimeout(() => URL.revokeObjectURL(url), 1e3);
     };
-    const entityId = (v2) => typeof v2 === "string" ? v2 : v2?.entity || "";
+    const entityId = (v) => typeof v === "string" ? v : v?.entity || "";
     const stateOf = (card2, id) => id ? card2?._hass?.states?.[id] || card2?._stateAt?.(id) : null;
-    const projectId = (c) => c?.project?.id || slug3(c?.title || "glt-project");
-    const currentRole = (c, hass) => {
+    const projectId = (c2) => c2?.project?.id || slug3(c2?.title || "glt-project");
+    const currentRole = (c2, hass) => {
       if (hass?.user?.is_admin) return "designer";
       const id = hass?.user?.id;
-      if (id && c?.permissions?.designers?.includes(id)) return "designer";
-      if (id && c?.permissions?.operators?.includes(id)) return "operator";
+      if (id && c2?.permissions?.designers?.includes(id)) return "designer";
+      if (id && c2?.permissions?.operators?.includes(id)) return "operator";
       return "viewer";
     };
-    const canOperate = (c, h) => ["operator", "designer"].includes(currentRole(c, h));
+    const canOperate = (c2, h) => ["operator", "designer"].includes(currentRole(c2, h));
     const NAV_KEYS = Object.freeze({
       alarms: "legacy.nav_alarms",
       automap: "legacy.nav_automap",
@@ -63318,19 +64194,19 @@ ${declare("dark")}
       trends: "legacy.nav_trends",
       entities: "legacy.nav_entities"
     });
-    const t = (config2, key) => {
+    const t2 = (config2, key) => {
       const catalogKey = NAV_KEYS[key];
       if (!catalogKey) return key;
       return text(catalogKey, config2?.ui?.locale === "en" ? "en" : "de");
     };
     const sdk = window.GLTFlowCardSDK || { symbols: /* @__PURE__ */ new Map(), profiles: /* @__PURE__ */ new Map(), panels: /* @__PURE__ */ new Map(), migrations: [], languages: /* @__PURE__ */ new Map() };
-    sdk.registerSymbol = (s) => sdk.symbols.set(s.id, s);
-    sdk.registerProfile = (p) => sdk.profiles.set(p.id, p);
-    sdk.registerPanel = (p) => sdk.panels.set(p.id, p);
+    sdk.registerSymbol = (s2) => sdk.symbols.set(s2.id, s2);
+    sdk.registerProfile = (p2) => sdk.profiles.set(p2.id, p2);
+    sdk.registerPanel = (p2) => sdk.panels.set(p2.id, p2);
     sdk.registerMigration = (m) => sdk.migrations.push(m);
     sdk.registerLanguage = (id, d) => sdk.languages.set(id, d);
-    for (const s of SYMBOL_VARIANTS) sdk.registerSymbol(s);
-    for (const p of COMPONENT_PROFILES) sdk.registerProfile(p);
+    for (const s2 of SYMBOL_VARIANTS) sdk.registerSymbol(s2);
+    for (const p2 of COMPONENT_PROFILES) sdk.registerProfile(p2);
     for (const id of ["de", "en"]) sdk.registerLanguage(id, Object.fromEntries(Object.entries(NAV_KEYS).map(([name, key]) => [name, text(key, id)])));
     sdk.text = text;
     sdk.defaultLanguage = "de";
@@ -63347,6 +64223,7 @@ ${declare("dark")}
     sdk.ensureV1 = ensureV1;
     sdk.factoryTemplates = factoryTemplates;
     sdk.entityExportPayload = entityExportPayload;
+    sdk.formatEntityDisplayName = formatEntityDisplayName;
     sdk.normalizeEntityImport = normalizeEntityImport;
     sdk.deriveOperationalState = deriveOperationalState;
     sdk.autoMapEquipment = autoMapEquipment;
@@ -63363,14 +64240,14 @@ ${declare("dark")}
   .glt-v1-notice{margin-top:10px;padding:10px 12px;border:1px solid currentColor;border-radius:10px;min-height:44px;display:flex;align-items:center;gap:8px}
   .glt-v1-modal{position:fixed;inset:0;z-index:12000;background:#020617bd;display:grid;place-items:center;padding:20px}.glt-v1-dialog{width:min(1080px,97vw);max-height:92vh;overflow:auto;border:1px solid var(--glt-border,var(--divider-color));border-radius:16px;background:var(--card-background-color,#fff);color:var(--primary-text-color);box-shadow:0 30px 90px #0008}.glt-v1-head{position:sticky;top:0;z-index:4;display:flex;justify-content:space-between;align-items:center;padding:13px 15px;border-bottom:1px solid var(--glt-border,var(--divider-color));background:var(--card-background-color,#fff)}.glt-v1-body{padding:14px}.glt-v1-close,.glt-v1-btn{border:1px solid var(--glt-border,var(--divider-color));border-radius:8px;background:transparent;color:var(--primary-text-color);padding:7px 9px;font-size:9px;font-weight:750;cursor:pointer}.glt-v1-close{border:0;font-size:15px}.glt-v1-btn.primary{color:#fff;background:#0b83cc;border-color:#1fb4ff}.glt-v1-btn.warn{color:#dc2626}.glt-v1-actions{display:flex;gap:6px;flex-wrap:wrap}.glt-v1-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}.glt-v1-card{border:1px solid var(--glt-border,var(--divider-color));border-radius:11px;padding:10px;background:color-mix(in srgb,var(--card-background-color) 96%,#64748b 4%)}.glt-v1-card b{display:block;font-size:11px}.glt-v1-card small{display:block;color:var(--secondary-text-color);margin-top:3px;font-size:8px}.glt-v1-table{width:100%;border-collapse:collapse;font-size:9px}.glt-v1-table th,.glt-v1-table td{padding:7px;border-bottom:1px solid var(--glt-border,var(--divider-color));text-align:left;vertical-align:top}.glt-v1-input,.glt-v1-select,.glt-v1-text{width:100%;padding:7px;border:1px solid var(--glt-border,var(--divider-color));border-radius:8px;background:var(--card-background-color);color:var(--primary-text-color);font-size:9px}.glt-v1-text{min-height:100px}.glt-v1-toolbar{display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:5px 8px;border-bottom:1px solid var(--b,var(--divider-color));background:color-mix(in srgb,var(--bg,var(--card-background-color)) 96%,#0ea5e9 4%)}.glt-v1-toolbar button{height:29px;border:1px solid var(--b,var(--divider-color));border-radius:7px;background:transparent;color:var(--mut,var(--secondary-text-color));font-size:8px;font-weight:760;padding:0 8px;cursor:pointer}.glt-v1-toolbar button:hover{color:var(--e,#0ea5e9);border-color:#0ea5e966}.glt-v1-minimap{position:absolute;right:12px;bottom:12px;width:180px;height:110px;border:1px solid var(--b);border-radius:9px;background:#07131fe6;z-index:50;overflow:hidden;pointer-events:none}.glt-v1-miniitem{position:absolute;background:#2aaeff66;border:1px solid #4bc6ff88;border-radius:2px}.glt-v1-layer-hidden{display:none!important}.glt-v1-layer-locked{pointer-events:none!important;opacity:.65}.glt-v1-breadcrumbs{display:flex;gap:5px;align-items:center;padding:5px 14px;font-size:9px;color:var(--secondary-text-color);border-bottom:1px solid var(--glt-border)}.glt-v1-breadcrumbs button{border:0;background:transparent;color:var(--glt-accent);cursor:pointer;font-size:9px}.glt-v1-quality.good{color:#22c55e}.glt-v1-quality.uncertain{color:#f59e0b}.glt-v1-quality.bad{color:#ef4444}
   body.glt-v1-kiosk .header,body.glt-v1-kiosk app-toolbar{display:none!important}@media(min-width:1800px){.glt-v1-dialog{width:min(1320px,96vw)}}`;
-    const normalizePoint = (p) => {
-      if (Array.isArray(p) && p.length >= 2) return [Number(p[0]) || 0, p[1]];
-      if (p && typeof p === "object") {
-        const t2 = p.t ?? p.ts ?? p.time ?? p.last_updated ?? p.last_changed;
-        const v2 = p.v ?? p.val ?? p.value ?? p.state;
-        if (t2 != null) {
-          const ms = typeof t2 === "number" ? t2 : Date.parse(t2);
-          if (Number.isFinite(ms)) return [ms, v2];
+    const normalizePoint = (p2) => {
+      if (Array.isArray(p2) && p2.length >= 2) return [Number(p2[0]) || 0, p2[1]];
+      if (p2 && typeof p2 === "object") {
+        const t3 = p2.t ?? p2.ts ?? p2.time ?? p2.last_updated ?? p2.last_changed;
+        const v = p2.v ?? p2.val ?? p2.value ?? p2.state;
+        if (t3 != null) {
+          const ms = typeof t3 === "number" ? t3 : Date.parse(t3);
+          if (Number.isFinite(ms)) return [ms, v];
         }
       }
       return null;
@@ -63394,12 +64271,12 @@ ${declare("dark")}
         (cfg.datapoints || []).forEach((d) => add(d.entity));
         (cfg.equipment || []).forEach((eq2) => {
           add(eq2.entity);
-          (eq2.fields || []).forEach((f) => add(f.entity));
+          (eq2.fields || []).forEach((f2) => add(f2.entity));
         });
         (cfg.kpis || []).forEach((k2) => add(k2.entity));
-        (cfg.paths || []).forEach((p) => {
-          add(p.temperature);
-          add(p.flow);
+        (cfg.paths || []).forEach((p2) => {
+          add(p2.temperature);
+          add(p2.flow);
         });
         const entityIds = [...ids];
         let series = [];
@@ -63416,11 +64293,11 @@ ${declare("dark")}
           source = loaded.source || "unavailable";
         }
         const map = /* @__PURE__ */ new Map();
-        for (const s of series || []) {
-          const key = s.entity_id || s.entity || s.id;
+        for (const s2 of series || []) {
+          const key = s2.entity_id || s2.entity || s2.id;
           if (!key) continue;
-          const points = (s.points || s.values || []).map(normalizePoint).filter((p) => p && Number.isFinite(Number(p[1])));
-          if (points.length) map.set(key, points.sort((a, b) => a[0] - b[0]));
+          const points = (s2.points || s2.values || []).map(normalizePoint).filter((p2) => p2 && Number.isFinite(Number(p2[1])));
+          if (points.length) map.set(key, points.sort((a2, b) => a2[0] - b[0]));
         }
         this._history = map;
         this._historyRange = { start: start.getTime(), end: end.getTime() };
@@ -63518,12 +64395,12 @@ ${declare("dark")}
       return SYMBOL_GEOMETRY.get(base) || null;
     }
     function symbolSvg(geometry) {
-      const parts2 = geometry.map((p) => {
-        if (p[0] === "line") return `<line x1="${p[1]}" y1="${p[2]}" x2="${p[3]}" y2="${p[4]}" class="${symClass(p[5])}"/>`;
-        if (p[0] === "rect") return `<rect x="${p[1]}" y="${p[2]}" width="${p[3]}" height="${p[4]}" rx="${p[5] || 0}" class="${symClass(p[6])}"/>`;
-        if (p[0] === "circle") return `<circle cx="${p[1]}" cy="${p[2]}" r="${p[3]}" class="${symClass(p[4])}"/>`;
-        if (p[0] === "path") return `<path d="${p[1]}" class="${symClass(p[2])}"/>`;
-        if (p[0] === "text") return `<text x="${p[1]}" y="${p[2]}" class="${symClass(p[4])}">${esc(p[3])}</text>`;
+      const parts2 = geometry.map((p2) => {
+        if (p2[0] === "line") return `<line x1="${p2[1]}" y1="${p2[2]}" x2="${p2[3]}" y2="${p2[4]}" class="${symClass(p2[5])}"/>`;
+        if (p2[0] === "rect") return `<rect x="${p2[1]}" y="${p2[2]}" width="${p2[3]}" height="${p2[4]}" rx="${p2[5] || 0}" class="${symClass(p2[6])}"/>`;
+        if (p2[0] === "circle") return `<circle cx="${p2[1]}" cy="${p2[2]}" r="${p2[3]}" class="${symClass(p2[4])}"/>`;
+        if (p2[0] === "path") return `<path d="${p2[1]}" class="${symClass(p2[2])}"/>`;
+        if (p2[0] === "text") return `<text x="${p2[1]}" y="${p2[2]}" class="${symClass(p2[4])}">${esc(p2[3])}</text>`;
         return "";
       }).join("");
       return `<svg class="glt-sym" viewBox="0 0 64 64" aria-hidden="true">${parts2}</svg>`;
@@ -63599,23 +64476,23 @@ ${declare("dark")}
         if (previous?.isConnected) previous.focus({ preventScroll: true });
       };
       m.querySelector(".glt-v1-close").onclick = () => m.remove();
-      m.onclick = (e) => {
-        if (e.target === m) m.remove();
+      m.onclick = (e2) => {
+        if (e2.target === m) m.remove();
       };
-      m.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") {
-          e.preventDefault();
-          e.stopPropagation();
+      m.addEventListener("keydown", (e2) => {
+        if (e2.key === "Escape") {
+          e2.preventDefault();
+          e2.stopPropagation();
           m.remove();
         }
-        if (e.key !== "Tab") return;
-        const nodes = [...m.querySelectorAll('button:not(:disabled),a[href],input:not(:disabled),select:not(:disabled),textarea:not(:disabled),[tabindex="0"]')].filter((n) => n.getClientRects().length);
+        if (e2.key !== "Tab") return;
+        const nodes = [...m.querySelectorAll('button:not(:disabled),a[href],input:not(:disabled),select:not(:disabled),textarea:not(:disabled),[tabindex="0"]')].filter((n2) => n2.getClientRects().length);
         const first = nodes[0], last = nodes.at(-1);
-        if (e.shiftKey && document.activeElement === first) {
-          e.preventDefault();
+        if (e2.shiftKey && document.activeElement === first) {
+          e2.preventDefault();
           last?.focus();
-        } else if (!e.shiftKey && document.activeElement === last) {
-          e.preventDefault();
+        } else if (!e2.shiftKey && document.activeElement === last) {
+          e2.preventDefault();
           first?.focus();
         }
       });
@@ -63657,14 +64534,14 @@ ${declare("dark")}
     async function audit(owner, action, detail = {}) {
       try {
         await ws(owner, "audit/add", { event: { action, detail, at: (/* @__PURE__ */ new Date()).toISOString() } });
-      } catch (_e2) {
+      } catch (_e) {
       }
     }
     async function registryMeta(owner, id) {
       if (!id || !owner?._hass?.callWS) return null;
       try {
         return await owner._hass.callWS({ type: "config/entity_registry/get", entity_id: id });
-      } catch (_e2) {
+      } catch (_e) {
         return null;
       }
     }
@@ -63682,7 +64559,7 @@ ${declare("dark")}
         for (const row of res?.states || []) byId[String(row.alarm_id)] = row;
         card2._alarmState = byId;
         return { states: res?.states || [], history: res?.history || [], byId };
-      } catch (_e2) {
+      } catch (_e) {
         card2._alarmState = card2._alarmState || {};
         return { states: [], history: [], byId: card2._alarmState, unavailable: true };
       }
@@ -63739,24 +64616,24 @@ ${declare("dark")}
         };
       }
     }
-    function alarmRow(cfg, a, row) {
+    function alarmRow(cfg, a2, row) {
       const active = Boolean(row && row.active);
       const suppression = row && row.suppression;
       const delivery = row && row.last_delivery;
-      const priority = esc(String(row && row.priority || a.priority || a.severity || "warning"));
+      const priority = esc(String(row && row.priority || a2.priority || a2.severity || "warning"));
       const shape = active ? "◆" : "○";
       const state = suppression ? `unterdrückt` : active ? "aktiv" : "normal";
       const why = suppression ? `${esc(String(suppression.reason || ""))}${suppression.by ? ` · ${esc(String(suppression.by))}` : ""}${suppression.until ? ` · bis ${esc(String(suppression.until))}` : ""}` : "";
       const failed = delivery && delivery.outcome && delivery.outcome !== "delivered";
-      return `<tr data-alarm="${esc(a.id)}"><td><span data-priority-shape>${shape}</span> <span data-state>${esc(state)}</span></td><td data-priority>${priority}</td><td>${esc(a.name || entityId(a.entity))}</td><td data-suppression>${why}</td><td>${failed ? `<span data-delivery-failed>Zustellung fehlgeschlagen: ${esc(String(delivery.error || delivery.outcome))}</span>` : ""}</td><td>${active && !suppression ? `<button class="glt-v1-btn" data-ack="${esc(a.id)}">Quittieren</button> <button class="glt-v1-btn" data-shelve="${esc(a.id)}">Shelve</button>` : ""}</td></tr>`;
+      return `<tr data-alarm="${esc(a2.id)}"><td><span data-priority-shape>${shape}</span> <span data-state>${esc(state)}</span></td><td data-priority>${priority}</td><td>${esc(a2.name || entityId(a2.entity))}</td><td data-suppression>${why}</td><td>${failed ? `<span data-delivery-failed>Zustellung fehlgeschlagen: ${esc(String(delivery.error || delivery.outcome))}</span>` : ""}</td><td>${active && !suppression ? `<button class="glt-v1-btn" data-ack="${esc(a2.id)}">Quittieren</button> <button class="glt-v1-btn" data-shelve="${esc(a2.id)}">Shelve</button>` : ""}</td></tr>`;
     }
     async function alarmsPanel(card2) {
       const cfg = ensureV1(card2._config);
-      const m = modal(card2, t(cfg, "alarms"), loadingMarkup());
+      const m = modal(card2, t2(cfg, "alarms"), loadingMarkup());
       m.querySelector(".glt-v1-body").setAttribute("aria-busy", "true");
       const loaded = await loadAlarms(card2);
       if (!m.isConnected) return;
-      const rows = cfg.alarms.map((a) => alarmRow(cfg, a, loaded.byId[String(a.id)]));
+      const rows = cfg.alarms.map((a2) => alarmRow(cfg, a2, loaded.byId[String(a2.id)]));
       m.querySelector(".glt-v1-body").removeAttribute("aria-busy");
       m.querySelector(".glt-v1-body").innerHTML = `<div class="glt-v1-actions" style="margin-bottom:10px"><button class="glt-v1-btn" data-refresh>Aktualisieren</button></div>${loaded.unavailable ? `<p data-unavailable role="status">${gltText("legacy.alarm_state_unavailable")}</p>` : ""}<table class="glt-v1-table"><thead><tr><th>Status</th><th>Priorität</th><th>Meldung</th><th>Unterdrückung</th><th>Zustellung</th><th>Aktion</th></tr></thead><tbody>${rows.join("") || '<tr><td colspan="6">Keine Alarme konfiguriert.</td></tr>'}</tbody></table>`;
       m.querySelector("[data-refresh]").onclick = () => {
@@ -63790,10 +64667,10 @@ ${declare("dark")}
     }
     function operationsPanel(card2) {
       const cfg = ensureV1(card2._config);
-      const items = cfg.equipment.map((i) => ({ i, s: deriveOperationalState(i, card2._hass?.states, { stale_minutes: cfg.diagnostics.stale_minutes }) })).sort((a, b) => b.s.severity - a.s.severity);
-      const m = modal(card2, t(cfg, "operations"), `<div class="glt-v1-grid">${items.map(({ i, s }) => `<div class="glt-v1-card"><b>${esc(i.name || i.id)}</b><small>${esc(s.label)} · ${esc(s.quality)}</small><div class="glt-v1-actions"><button class="glt-v1-btn" data-open="${esc(i.id)}">Bedienen</button></div></div>`).join("")}</div>`);
+      const items = cfg.equipment.map((i) => ({ i, s: deriveOperationalState(i, card2._hass?.states, { stale_minutes: cfg.diagnostics.stale_minutes }) })).sort((a2, b) => b.s.severity - a2.s.severity);
+      const m = modal(card2, t2(cfg, "operations"), `<div class="glt-v1-grid">${items.map(({ i, s: s2 }) => `<div class="glt-v1-card"><b>${esc(i.name || i.id)}</b><small>${esc(s2.label)} · ${esc(s2.quality)}</small><div class="glt-v1-actions"><button class="glt-v1-btn" data-open="${esc(i.id)}">Bedienen</button></div></div>`).join("")}</div>`);
       m.querySelectorAll("[data-open]").forEach((b) => b.onclick = () => {
-        const i = cfg.equipment.find((x2) => x2.id === b.dataset.open);
+        const i = cfg.equipment.find((x) => x.id === b.dataset.open);
         m.remove();
         openOperations(card2, i);
       });
@@ -63807,7 +64684,7 @@ ${declare("dark")}
       wrap.dataset.gltV1Runtime = "1";
       wrap.className = group ? "" : "glt-v1-actions";
       const cls = group ? "glt-menu-item" : "glt4-pill glt-v1-btn";
-      wrap.innerHTML = `<button class="${cls}" role="menuitem" data-ops><ha-icon icon="mdi:tune-vertical"></ha-icon>${t(card2._config, "operations")}</button><button class="${cls}" role="menuitem" data-alarm><ha-icon icon="mdi:bell-ring-outline"></ha-icon>${t(card2._config, "alarms")}</button><button class="${cls}" role="menuitem" data-trend><ha-icon icon="mdi:chart-multiple"></ha-icon>${t(card2._config, "trends")}</button>`;
+      wrap.innerHTML = `<button class="${cls}" role="menuitem" data-ops><ha-icon icon="mdi:tune-vertical"></ha-icon>${t2(card2._config, "operations")}</button><button class="${cls}" role="menuitem" data-alarm><ha-icon icon="mdi:bell-ring-outline"></ha-icon>${t2(card2._config, "alarms")}</button><button class="${cls}" role="menuitem" data-trend><ha-icon icon="mdi:chart-multiple"></ha-icon>${t2(card2._config, "trends")}</button>`;
       wrap.querySelector("[data-ops]").onclick = () => operationsPanel(card2);
       wrap.querySelector("[data-alarm]").onclick = () => alarmsPanel(card2);
       wrap.querySelector("[data-trend]").onclick = () => trendsPanel(card2);
@@ -63839,7 +64716,7 @@ ${declare("dark")}
     async function trendsPanel(card2) {
       const cfg = ensureV1(card2._config);
       const entities = cfg.datapoints.map((d) => entityId(d.entity)).filter(Boolean).slice(0, 20);
-      const m = modal(card2, t(cfg, "trends"), `<div data-trend-host aria-busy="true">${loadingMarkup()}</div>`);
+      const m = modal(card2, t2(cfg, "trends"), `<div data-trend-host aria-busy="true">${loadingMarkup()}</div>`);
       const host = m.querySelector("[data-trend-host]");
       const loaded = await loadHistory(card2, { contract: "statistics", entity_ids: entities, period: "day" });
       if (!m.isConnected) return;
@@ -63847,7 +64724,7 @@ ${declare("dark")}
       host.removeAttribute("aria-busy");
       const badge = document.createElement("glt-flow-card-coverage-badge");
       const chart = document.createElement("glt-flow-card-trend-chart");
-      const table2 = document.createElement("glt-flow-card-trend-table");
+      const table = document.createElement("glt-flow-card-trend-table");
       const selector = document.createElement("select");
       selector.className = "glt-v1-select";
       selector.setAttribute("aria-label", cfg.ui?.locale === "en" ? "Measurement" : "Messreihe");
@@ -63857,7 +64734,7 @@ ${declare("dark")}
         option2.textContent = entry.label || entry.entity_id || String(index + 1);
         selector.append(option2);
       });
-      host.append(selector, chart, table2);
+      host.append(selector, chart, table);
       if (loaded.source === "unavailable") {
         const message = document.createElement("p");
         message.setAttribute("role", "status");
@@ -63875,7 +64752,7 @@ ${declare("dark")}
         const entry = loaded.series[Number(selector.value)];
         const selected = { ...props, series: entry ? [entry] : [], coverage: entry?.coverage ?? props.coverage, gaps: entry?.gaps ?? props.gaps };
         chart.props = selected;
-        table2.props = selected;
+        table.props = selected;
       };
       selector.onchange = renderSeries;
       renderSeries();
@@ -63967,7 +64844,7 @@ ${declare("dark")}
         obstacles: [
           ...equipment.map((box) => insetBox(box, 10)),
           ...slots,
-          ...placedPipes.map((p) => ({ x: p.x, y: p.y, w: p.w, h: p.h }))
+          ...placedPipes.map((p2) => ({ x: p2.x, y: p2.y, w: p2.w, h: p2.h }))
         ],
         step: 12,
         margin: 4,
@@ -64022,7 +64899,7 @@ ${declare("dark")}
     const oldCardRender = Card.prototype._render;
     Card.prototype._render = function() {
       this._config = ensureV1(this._config);
-      const r = oldCardRender.call(this);
+      const r2 = oldCardRender.call(this);
       addStyle(this.shadowRoot);
       runtimeButtons(this);
       refreshAlarmState(this);
@@ -64030,7 +64907,7 @@ ${declare("dark")}
       canvasClarity(this);
       scheduleClarityRerun(this);
       if (this._config.ui?.kiosk) document.body.classList.add("glt-v1-kiosk");
-      return r;
+      return r2;
     };
     function editorRoot(editor) {
       return editor.shadowRoot;
@@ -64051,13 +64928,13 @@ ${declare("dark")}
       return editor._sel ? [{ kind: editor._sel.k, id: editor._sel.id }] : [];
     }
     function selectedEquipment(editor) {
-      const refs = selectedRefs(editor).filter((r) => r.kind === "equipment");
-      return refs.map((r) => editor._config.equipment.find((x2) => x2.id === r.id)).filter(Boolean);
+      const refs = selectedRefs(editor).filter((r2) => r2.kind === "equipment");
+      return refs.map((r2) => editor._config.equipment.find((x) => x.id === r2.id)).filter(Boolean);
     }
     const groupText = (group) => group && SYMBOL_GROUPS[group] ? labelText(SYMBOL_GROUPS[group]) : group || "";
     function showSymbolLibrary(editor) {
       const stats = symbolCatalogStats(), current = selectedEquipment(editor)[0];
-      const m = editorModal(editor, `${t(editor._config, "symbols")} · ${stats.variants} Varianten`, `<div class="glt-v1-actions"><select class="glt-v1-select" data-style>${VISUAL_STYLES.map((s) => `<option value="${s.id}">${s.label}</option>`).join("")}</select><input class="glt-v1-input" data-q placeholder="Pumpe, Ventil, RLT…"><label class="glt-v1-btn" style="cursor:pointer">↑ ${gltText("legacy.own_image")}<input type="file" accept="image/*" data-image hidden></label></div><div class="glt-v1-grid" data-grid style="margin-top:10px"></div>`);
+      const m = editorModal(editor, `${t2(editor._config, "symbols")} · ${stats.variants} Varianten`, `<div class="glt-v1-actions"><select class="glt-v1-select" data-style>${VISUAL_STYLES.map((s2) => `<option value="${s2.id}">${s2.label}</option>`).join("")}</select><input class="glt-v1-input" data-q placeholder="Pumpe, Ventil, RLT…"><label class="glt-v1-btn" style="cursor:pointer">↑ ${gltText("legacy.own_image")}<input type="file" accept="image/*" data-image hidden></label></div><div class="glt-v1-grid" data-grid style="margin-top:10px"></div>`);
       m.querySelector("[data-image]")?.addEventListener("change", async (ev) => {
         const file = ev.target.files?.[0];
         if (!file || !current) return;
@@ -64079,22 +64956,22 @@ ${declare("dark")}
       });
       const render = () => {
         const q2 = m.querySelector("[data-q]").value.toLowerCase(), style = m.querySelector("[data-style]").value;
-        const data = SYMBOL_VARIANTS.filter((s) => s.style === style && (!q2 || `${s.label} ${s.category} ${s.group || ""}`.toLowerCase().includes(q2)));
+        const data = SYMBOL_VARIANTS.filter((s2) => s2.style === style && (!q2 || `${s2.label} ${s2.category} ${s2.group || ""}`.toLowerCase().includes(q2)));
         const grid = m.querySelector("[data-grid]");
         grid.className = `glt-v1-grid glt-style-${style}`;
-        grid.innerHTML = data.map((s) => {
-          const geometry = SYMBOL_GEOMETRY.get(s.base_symbol);
+        grid.innerHTML = data.map((s2) => {
+          const geometry = SYMBOL_GEOMETRY.get(s2.base_symbol);
           const preview = geometry ? `<div style="width:44px;height:44px;margin-bottom:6px">${symbolSvg(geometry)}</div>` : "";
-          return `<div class="glt-v1-card" style="display:flex;gap:9px;align-items:center">${preview}<div style="min-width:0;flex:1"><b>${esc(s.label)}</b><small>${esc(s.category)} · ${esc(groupText(s.group))}</small></div>${current ? `<button class="glt-v1-btn" data-use="${esc(s.id)}">Übernehmen</button>` : ""}</div>`;
+          return `<div class="glt-v1-card" style="display:flex;gap:9px;align-items:center">${preview}<div style="min-width:0;flex:1"><b>${esc(s2.label)}</b><small>${esc(s2.category)} · ${esc(groupText(s2.group))}</small></div>${current ? `<button class="glt-v1-btn" data-use="${esc(s2.id)}">Übernehmen</button>` : ""}</div>`;
         }).join("");
         m.querySelectorAll("[data-use]").forEach((b) => b.onclick = () => {
-          const s = SYMBOL_VARIANTS.find((x2) => x2.id === b.dataset.use);
+          const s2 = SYMBOL_VARIANTS.find((x) => x.id === b.dataset.use);
           editor._remember?.();
-          current.symbol = s.base_symbol;
-          current.symbol_variant = s.id;
-          current.profile = s.profile;
+          current.symbol = s2.base_symbol;
+          current.symbol_variant = s2.id;
+          current.profile = s2.profile;
           editor._config.appearance = editor._config.appearance || {};
-          editor._config.appearance.mode = s.style;
+          editor._config.appearance.mode = s2.style;
           emit(editor);
           m.remove();
         });
@@ -64105,13 +64982,13 @@ ${declare("dark")}
     }
     function showSemantics(editor) {
       const items = editor._config.equipment || [];
-      const m = editorModal(editor, t(editor._config, "semantics"), `<p style="font-size:9px;color:var(--mut)">Standort → Gebäude → Etage → System → Teilanlage → Aggregat → Datenpunkt</p><table class="glt-v1-table"><thead><tr><th>Aggregat</th><th>Site</th><th>Gebäude</th><th>Etage</th><th>System</th><th>Tags</th></tr></thead><tbody>${items.map((i, n) => `<tr data-i="${n}"><td>${esc(i.name || i.id)}</td><td><input class="glt-v1-input" data-f="site" value="${esc(i.site || "")}"></td><td><input class="glt-v1-input" data-f="building" value="${esc(i.building || "")}"></td><td><input class="glt-v1-input" data-f="floor" value="${esc(i.floor || "")}"></td><td><input class="glt-v1-input" data-f="system" value="${esc(i.system || "")}"></td><td><input class="glt-v1-input" data-f="tags" value="${esc((i.tags || []).join(", "))}"></td></tr>`).join("")}</tbody></table><div class="glt-v1-actions"><button class="glt-v1-btn primary" data-save>Übernehmen</button></div>`);
+      const m = editorModal(editor, t2(editor._config, "semantics"), `<p style="font-size:9px;color:var(--mut)">Standort → Gebäude → Etage → System → Teilanlage → Aggregat → Datenpunkt</p><table class="glt-v1-table"><thead><tr><th>Aggregat</th><th>Site</th><th>Gebäude</th><th>Etage</th><th>System</th><th>Tags</th></tr></thead><tbody>${items.map((i, n2) => `<tr data-i="${n2}"><td>${esc(i.name || i.id)}</td><td><input class="glt-v1-input" data-f="site" value="${esc(i.site || "")}"></td><td><input class="glt-v1-input" data-f="building" value="${esc(i.building || "")}"></td><td><input class="glt-v1-input" data-f="floor" value="${esc(i.floor || "")}"></td><td><input class="glt-v1-input" data-f="system" value="${esc(i.system || "")}"></td><td><input class="glt-v1-input" data-f="tags" value="${esc((i.tags || []).join(", "))}"></td></tr>`).join("")}</tbody></table><div class="glt-v1-actions"><button class="glt-v1-btn primary" data-save>Übernehmen</button></div>`);
       m.querySelector("[data-save]").onclick = () => {
         editor._remember?.();
-        m.querySelectorAll("[data-i]").forEach((r) => {
-          const i = items[+r.dataset.i];
-          r.querySelectorAll("[data-f]").forEach((inp) => {
-            if (inp.dataset.f === "tags") i.tags = inp.value.split(",").map((x2) => x2.trim()).filter(Boolean);
+        m.querySelectorAll("[data-i]").forEach((r2) => {
+          const i = items[+r2.dataset.i];
+          r2.querySelectorAll("[data-f]").forEach((inp) => {
+            if (inp.dataset.f === "tags") i.tags = inp.value.split(",").map((x) => x.trim()).filter(Boolean);
             else i[inp.dataset.f] = inp.value || void 0;
           });
           i.semantic_path = semanticPath(i, editor._config);
@@ -64123,23 +65000,23 @@ ${declare("dark")}
     function showAutoMapping(editor) {
       const item = selectedEquipment(editor)[0];
       if (!item) return notice(editor, gltText("legacy.select_equipment_first"));
-      const result2 = autoMapEquipment(item, editor._hass?.states || {}), profile = profileForEquipment(item);
-      const rows = (profile.slots || []).map((s) => {
-        const opts = result2.suggestions[s.id] || [];
-        return `<tr data-slot="${esc(s.id)}"><td>${esc(s.label)}</td><td><select class="glt-v1-select">${opts.map((o) => `<option value="${esc(o.entity_id)}">${esc(o.name)} · ${o.score} · ${esc(o.unit)}</option>`).join("")}</select></td></tr>`;
+      const result2 = autoMapEquipment(item, editor._hass?.states || {}, { hass: editor._hass }), profile = profileForEquipment(item);
+      const rows = (profile.slots || []).map((s2) => {
+        const opts = result2.suggestions[s2.id] || [];
+        return `<tr data-slot="${esc(s2.id)}"><td>${esc(s2.label)}</td><td><select class="glt-v1-select">${opts.map((o2) => `<option value="${esc(o2.entity_id)}">${esc(o2.name)} · ${o2.score} · ${esc(o2.unit)}</option>`).join("")}</select></td></tr>`;
       }).join("");
-      const m = editorModal(editor, `${t(editor._config, "automap")} · ${profile.label}`, `<table class="glt-v1-table"><thead><tr><th>Slot</th><th>Vorschlag</th></tr></thead><tbody>${rows || '<tr><td colspan="2">Keine Slots.</td></tr>'}</tbody></table><button class="glt-v1-btn primary" data-apply>Bestätigen und zuordnen</button>`);
+      const m = editorModal(editor, `${t2(editor._config, "automap")} · ${profile.label}`, `<table class="glt-v1-table"><thead><tr><th>Slot</th><th>Vorschlag</th></tr></thead><tbody>${rows || '<tr><td colspan="2">Keine Slots.</td></tr>'}</tbody></table><button class="glt-v1-btn primary" data-apply>Bestätigen und zuordnen</button>`);
       m.querySelector("[data-apply]").onclick = () => {
         editor._remember?.();
         item.bindings = item.bindings || {};
-        m.querySelectorAll("[data-slot]").forEach((r) => item.bindings[r.dataset.slot] = r.querySelector("select").value);
+        m.querySelectorAll("[data-slot]").forEach((r2) => item.bindings[r2.dataset.slot] = r2.querySelector("select").value);
         emit(editor);
         m.remove();
       };
     }
     function showCAD(editor) {
       const refs = selectedRefs(editor), cfg = editor._config;
-      const m = editorModal(editor, t(cfg, "cad"), `<div class="glt-v1-grid"><div class="glt-v1-card"><b>Ausrichten</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-a="left">Links</button><button class="glt-v1-btn" data-a="right">Rechts</button><button class="glt-v1-btn" data-a="top">Oben</button><button class="glt-v1-btn" data-a="bottom">Unten</button><button class="glt-v1-btn" data-a="center_v">Mitte X</button><button class="glt-v1-btn" data-a="center_h">Mitte Y</button></div></div><div class="glt-v1-card"><b>Verteilen</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-a="distribute_h">Horizontal</button><button class="glt-v1-btn" data-a="distribute_v">Vertikal</button></div></div><div class="glt-v1-card"><b>Layer</b><button class="glt-v1-btn" data-layer>Layer verwalten</button></div><div class="glt-v1-card"><b>Routing</b><button class="glt-v1-btn" data-route>Alle Auto-Routen neu berechnen</button></div><div class="glt-v1-card"><b>Zwischenablage</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-copy>Copy</button><button class="glt-v1-btn" data-paste>Paste</button></div></div></div>`);
+      const m = editorModal(editor, t2(cfg, "cad"), `<div class="glt-v1-grid"><div class="glt-v1-card"><b>Ausrichten</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-a="left">Links</button><button class="glt-v1-btn" data-a="right">Rechts</button><button class="glt-v1-btn" data-a="top">Oben</button><button class="glt-v1-btn" data-a="bottom">Unten</button><button class="glt-v1-btn" data-a="center_v">Mitte X</button><button class="glt-v1-btn" data-a="center_h">Mitte Y</button></div></div><div class="glt-v1-card"><b>Verteilen</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-a="distribute_h">Horizontal</button><button class="glt-v1-btn" data-a="distribute_v">Vertikal</button></div></div><div class="glt-v1-card"><b>Layer</b><button class="glt-v1-btn" data-layer>Layer verwalten</button></div><div class="glt-v1-card"><b>Routing</b><button class="glt-v1-btn" data-route>Alle Auto-Routen neu berechnen</button></div><div class="glt-v1-card"><b>Zwischenablage</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-copy>Copy</button><button class="glt-v1-btn" data-paste>Paste</button></div></div></div>`);
       m.querySelectorAll("[data-a]").forEach((b) => b.onclick = () => {
         editor._remember?.();
         alignObjects(cfg, refs, b.dataset.a);
@@ -64148,26 +65025,26 @@ ${declare("dark")}
       });
       m.querySelector("[data-route]").onclick = () => {
         editor._remember?.();
-        cfg.paths.forEach((p) => {
-          if (p.from_equipment && p.to_equipment && p.auto_route !== false) p.points = smartRoute(cfg, p, editor._viewId);
+        cfg.paths.forEach((p2) => {
+          if (p2.from_equipment && p2.to_equipment && p2.auto_route !== false) p2.points = smartRoute(cfg, p2, editor._viewId);
         });
         emit(editor);
         m.remove();
       };
       m.querySelector("[data-copy]").onclick = () => {
-        editor._gltV1Clipboard = refs.map((r) => {
-          const list = r.kind === "equipment" ? cfg.equipment : r.kind === "datapoint" ? cfg.datapoints : r.kind === "path" ? cfg.paths : cfg.kpis;
-          return { kind: r.kind, obj: clone3(list.find((x2) => x2.id === r.id)) };
-        }).filter((x2) => x2.obj);
+        editor._gltV1Clipboard = refs.map((r2) => {
+          const list = r2.kind === "equipment" ? cfg.equipment : r2.kind === "datapoint" ? cfg.datapoints : r2.kind === "path" ? cfg.paths : cfg.kpis;
+          return { kind: r2.kind, obj: clone3(list.find((x) => x.id === r2.id)) };
+        }).filter((x) => x.obj);
       };
       m.querySelector("[data-paste]").onclick = () => {
         editor._remember?.();
-        for (const c of editor._gltV1Clipboard || []) {
-          const o = clone3(c.obj);
-          o.id = `${o.id || c.kind}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 5)}`;
-          if (Number.isFinite(o.x)) o.x += 40;
-          if (Number.isFinite(o.y)) o.y += 40;
-          (c.kind === "equipment" ? cfg.equipment : c.kind === "datapoint" ? cfg.datapoints : c.kind === "path" ? cfg.paths : cfg.kpis).push(o);
+        for (const c2 of editor._gltV1Clipboard || []) {
+          const o2 = clone3(c2.obj);
+          o2.id = `${o2.id || c2.kind}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 5)}`;
+          if (Number.isFinite(o2.x)) o2.x += 40;
+          if (Number.isFinite(o2.y)) o2.y += 40;
+          (c2.kind === "equipment" ? cfg.equipment : c2.kind === "datapoint" ? cfg.datapoints : c2.kind === "path" ? cfg.paths : cfg.kpis).push(o2);
         }
         emit(editor);
         m.remove();
@@ -64178,17 +65055,17 @@ ${declare("dark")}
       };
     }
     function showLayers(editor) {
-      const cfg = editor._config, m = editorModal(editor, "Layer", `<table class="glt-v1-table"><thead><tr><th>Name</th><th>Sichtbar</th><th>Gesperrt</th></tr></thead><tbody>${cfg.layers.map((l, i) => `<tr data-l="${i}"><td><input class="glt-v1-input" data-name value="${esc(l.name || l.id)}"></td><td><input type="checkbox" data-vis ${l.visible !== false ? "checked" : ""}></td><td><input type="checkbox" data-lock ${l.locked ? "checked" : ""}></td></tr>`).join("")}</tbody></table><div class="glt-v1-actions"><button class="glt-v1-btn" data-add>Layer hinzufügen</button><button class="glt-v1-btn primary" data-save>Übernehmen</button></div>`);
+      const cfg = editor._config, m = editorModal(editor, "Layer", `<table class="glt-v1-table"><thead><tr><th>Name</th><th>Sichtbar</th><th>Gesperrt</th></tr></thead><tbody>${cfg.layers.map((l2, i) => `<tr data-l="${i}"><td><input class="glt-v1-input" data-name value="${esc(l2.name || l2.id)}"></td><td><input type="checkbox" data-vis ${l2.visible !== false ? "checked" : ""}></td><td><input type="checkbox" data-lock ${l2.locked ? "checked" : ""}></td></tr>`).join("")}</tbody></table><div class="glt-v1-actions"><button class="glt-v1-btn" data-add>Layer hinzufügen</button><button class="glt-v1-btn primary" data-save>Übernehmen</button></div>`);
       m.querySelector("[data-add]").onclick = async () => {
         const name = await askText(editor, gltText("legacy.prompt_layer_name"), "Layer");
         if (name) cfg.layers.push({ id: slug3(name), name, visible: true, locked: false, order: cfg.layers.length }), m.remove(), showLayers(editor);
       };
       m.querySelector("[data-save]").onclick = () => {
-        m.querySelectorAll("[data-l]").forEach((r) => {
-          const l = cfg.layers[+r.dataset.l];
-          l.name = r.querySelector("[data-name]").value;
-          l.visible = r.querySelector("[data-vis]").checked;
-          l.locked = r.querySelector("[data-lock]").checked;
+        m.querySelectorAll("[data-l]").forEach((r2) => {
+          const l2 = cfg.layers[+r2.dataset.l];
+          l2.name = r2.querySelector("[data-name]").value;
+          l2.visible = r2.querySelector("[data-vis]").checked;
+          l2.locked = r2.querySelector("[data-lock]").checked;
         });
         emit(editor);
         m.remove();
@@ -64196,11 +65073,11 @@ ${declare("dark")}
     }
     function showDiagnostics(editor) {
       const d = diagnoseConfig(editor._config, editor._hass?.states || {});
-      editorModal(editor, `${t(editor._config, "diagnostics")} · ${d.score.toFixed(0)} %`, `<div class="glt-v1-grid"><div class="glt-v1-card"><b>${d.referenced.length}</b><small>verwendete Entities</small></div><div class="glt-v1-card"><b>${d.issues.length}</b><small>Probleme</small></div><div class="glt-v1-card"><b>${d.unused.length}</b><small>nicht verwendete HA-Entities</small></div></div><table class="glt-v1-table"><thead><tr><th>Entity</th><th>Typ</th><th>Meldung</th></tr></thead><tbody>${d.issues.map((i) => `<tr><td>${esc(i.entity_id)}</td><td>${esc(i.severity)}</td><td>${esc(i.message)}</td></tr>`).join("") || '<tr><td colspan="3">Keine Probleme erkannt.</td></tr>'}</tbody></table>`);
+      editorModal(editor, `${t2(editor._config, "diagnostics")} · ${d.score.toFixed(0)} %`, `<div class="glt-v1-grid"><div class="glt-v1-card"><b>${d.referenced.length}</b><small>verwendete Entities</small></div><div class="glt-v1-card"><b>${d.issues.length}</b><small>Probleme</small></div><div class="glt-v1-card"><b>${d.unused.length}</b><small>nicht verwendete HA-Entities</small></div></div><table class="glt-v1-table"><thead><tr><th>Entity</th><th>Typ</th><th>Meldung</th></tr></thead><tbody>${d.issues.map((i) => `<tr><td>${esc(i.entity_id)}</td><td>${esc(i.severity)}</td><td>${esc(i.message)}</td></tr>`).join("") || '<tr><td colspan="3">Keine Probleme erkannt.</td></tr>'}</tbody></table>`);
     }
     function showSimulation(editor) {
       const cfg = editor._config, item = selectedEquipment(editor)[0];
-      const m = editorModal(editor, t(cfg, "simulation"), `<label><input type="checkbox" data-enabled ${cfg.simulation.enabled ? "checked" : ""}> Simulationsmodus aktiv</label>${item ? `<div class="glt-v1-card" style="margin-top:10px"><b>${esc(item.name || item.id)}</b><select class="glt-v1-select" data-state>${["off", "running", "auto", "manual", "local", "warning", "fault", "maintenance", "comm_error"].map((x2) => `<option value="${x2}">${x2}</option>`).join("")}</select><input class="glt-v1-input" data-value placeholder=gltText("legacy.simulated_value")></div>` : ""}<button class="glt-v1-btn primary" data-save>Übernehmen</button>`);
+      const m = editorModal(editor, t2(cfg, "simulation"), `<label><input type="checkbox" data-enabled ${cfg.simulation.enabled ? "checked" : ""}> Simulationsmodus aktiv</label>${item ? `<div class="glt-v1-card" style="margin-top:10px"><b>${esc(item.name || item.id)}</b><select class="glt-v1-select" data-state>${["off", "running", "auto", "manual", "local", "warning", "fault", "maintenance", "comm_error"].map((x) => `<option value="${x}">${x}</option>`).join("")}</select><input class="glt-v1-input" data-value placeholder="${esc(gltText("legacy.simulated_value"))}"></div>` : ""}<button class="glt-v1-btn primary" data-save>Übernehmen</button>`);
       m.querySelector("[data-save]").onclick = () => {
         cfg.simulation.enabled = m.querySelector("[data-enabled]").checked;
         if (item) {
@@ -64211,9 +65088,9 @@ ${declare("dark")}
       };
     }
     function showSchedules(editor) {
-      const cfg = editor._config, m = editorModal(editor, t(cfg, "schedule"), `<table class="glt-v1-table"><thead><tr><th>Name</th><th>Tage</th><th>Zeit</th><th>Service</th><th>Entity</th><th></th></tr></thead><tbody data-body>${cfg.schedules.map((s, i) => scheduleRow(s, i)).join("")}</tbody></table><div class="glt-v1-actions"><button class="glt-v1-btn" data-add>Hinzufügen</button><button class="glt-v1-btn primary" data-save>Speichern</button></div>`);
-      function scheduleRow(s = {}, i = "new") {
-        return `<tr data-s="${i}"><td><input class="glt-v1-input" data-name value="${esc(s.name || "")}"></td><td><input class="glt-v1-input" data-days value="${esc((s.days || [0, 1, 2, 3, 4]).join(","))}"></td><td><input class="glt-v1-input" data-time value="${esc(s.time || "08:00")}"></td><td><input class="glt-v1-input" data-service value="${esc(s.service || "switch.turn_on")}"></td><td><input class="glt-v1-input" data-entity value="${esc(s.entity_id || "")}"></td><td><button class="glt-v1-btn warn" data-rm>✕</button></td></tr>`;
+      const cfg = editor._config, m = editorModal(editor, t2(cfg, "schedule"), `<table class="glt-v1-table"><thead><tr><th>Name</th><th>Tage</th><th>Zeit</th><th>Service</th><th>Entity</th><th></th></tr></thead><tbody data-body>${cfg.schedules.map((s2, i) => scheduleRow(s2, i)).join("")}</tbody></table><div class="glt-v1-actions"><button class="glt-v1-btn" data-add>Hinzufügen</button><button class="glt-v1-btn primary" data-save>Speichern</button></div>`);
+      function scheduleRow(s2 = {}, i = "new") {
+        return `<tr data-s="${i}"><td><input class="glt-v1-input" data-name value="${esc(s2.name || "")}"></td><td><input class="glt-v1-input" data-days value="${esc((s2.days || [0, 1, 2, 3, 4]).join(","))}"></td><td><input class="glt-v1-input" data-time value="${esc(s2.time || "08:00")}"></td><td><input class="glt-v1-input" data-service value="${esc(s2.service || "switch.turn_on")}"></td><td><input class="glt-v1-input" data-entity value="${esc(s2.entity_id || "")}"></td><td><button class="glt-v1-btn warn" data-rm>✕</button></td></tr>`;
       }
       const bind = () => m.querySelectorAll("[data-rm]").forEach((b) => b.onclick = () => b.closest("tr").remove());
       bind();
@@ -64223,26 +65100,26 @@ ${declare("dark")}
       };
       m.querySelector("[data-save]").onclick = () => {
         editor._remember?.();
-        cfg.schedules = [...m.querySelectorAll("[data-s]")].map((r, i) => ({ id: cfg.schedules[i]?.id || `schedule_${Date.now()}_${i}`, name: r.querySelector("[data-name]").value || `Zeitprogramm ${i + 1}`, days: r.querySelector("[data-days]").value.split(",").map(Number).filter(Number.isFinite), time: r.querySelector("[data-time]").value, service: r.querySelector("[data-service]").value, entity_id: r.querySelector("[data-entity]").value, enabled: true }));
+        cfg.schedules = [...m.querySelectorAll("[data-s]")].map((r2, i) => ({ id: cfg.schedules[i]?.id || `schedule_${Date.now()}_${i}`, name: r2.querySelector("[data-name]").value || `Zeitprogramm ${i + 1}`, days: r2.querySelector("[data-days]").value.split(",").map(Number).filter(Number.isFinite), time: r2.querySelector("[data-time]").value, service: r2.querySelector("[data-service]").value, entity_id: r2.querySelector("[data-entity]").value, enabled: true }));
         emit(editor);
         m.remove();
       };
     }
     function showEnergy(editor) {
-      const cfg = editor._config, m = editorModal(editor, t(cfg, "energy"), `<table class="glt-v1-table"><thead><tr><th>Name</th><th>Art</th><th>Entity</th><th>Preis/Einheit</th></tr></thead><tbody data-b>${cfg.energy.meters.map((x2, i) => `<tr data-e="${i}"><td><input class="glt-v1-input" data-name value="${esc(x2.name || "")}"></td><td><select class="glt-v1-select" data-kind>${["electricity", "heat", "cooling", "water", "gas", "pv", "battery"].map((k2) => `<option ${x2.kind === k2 ? "selected" : ""}>${k2}</option>`).join("")}</select></td><td><input class="glt-v1-input" data-entity value="${esc(x2.entity || "")}"></td><td><input class="glt-v1-input" data-price value="${esc(x2.price_per_unit ?? "")}"></td></tr>`).join("")}</tbody></table><div class="glt-v1-actions"><button class="glt-v1-btn" data-add>Zähler hinzufügen</button><button class="glt-v1-btn primary" data-save>Speichern</button></div>`);
+      const cfg = editor._config, m = editorModal(editor, t2(cfg, "energy"), `<table class="glt-v1-table"><thead><tr><th>Name</th><th>Art</th><th>Entity</th><th>Preis/Einheit</th></tr></thead><tbody data-b>${cfg.energy.meters.map((x, i) => `<tr data-e="${i}"><td><input class="glt-v1-input" data-name value="${esc(x.name || "")}"></td><td><select class="glt-v1-select" data-kind>${["electricity", "heat", "cooling", "water", "gas", "pv", "battery"].map((k2) => `<option ${x.kind === k2 ? "selected" : ""}>${k2}</option>`).join("")}</select></td><td><input class="glt-v1-input" data-entity value="${esc(x.entity || "")}"></td><td><input class="glt-v1-input" data-price value="${esc(x.price_per_unit ?? "")}"></td></tr>`).join("")}</tbody></table><div class="glt-v1-actions"><button class="glt-v1-btn" data-add>Zähler hinzufügen</button><button class="glt-v1-btn primary" data-save>Speichern</button></div>`);
       m.querySelector("[data-add]").onclick = () => {
         cfg.energy.meters.push({ id: `meter_${Date.now()}`, name: gltText("legacy.meter"), kind: "electricity", entity: "" });
         m.remove();
         showEnergy(editor);
       };
       m.querySelector("[data-save]").onclick = () => {
-        m.querySelectorAll("[data-e]").forEach((r, i) => Object.assign(cfg.energy.meters[i], { name: r.querySelector("[data-name]").value, kind: r.querySelector("[data-kind]").value, entity: r.querySelector("[data-entity]").value, price_per_unit: Number(r.querySelector("[data-price]").value) || void 0 }));
+        m.querySelectorAll("[data-e]").forEach((r2, i) => Object.assign(cfg.energy.meters[i], { name: r2.querySelector("[data-name]").value, kind: r2.querySelector("[data-kind]").value, entity: r2.querySelector("[data-entity]").value, price_per_unit: Number(r2.querySelector("[data-price]").value) || void 0 }));
         emit(editor);
         m.remove();
       };
     }
     function showMaintenance(editor) {
-      const cfg = editor._config, m = editorModal(editor, t(cfg, "maintenance"), `<div class="glt-v1-actions"><button class="glt-v1-btn" data-new>Arbeitsauftrag</button></div><table class="glt-v1-table"><thead><tr><th>Status</th><th>Asset</th><th>Aufgabe</th><th>Fällig</th><th>Techniker</th></tr></thead><tbody>${cfg.work_orders.map((w) => `<tr><td>${esc(w.status || "open")}</td><td>${esc(w.asset_id || "")}</td><td>${esc(w.title || "")}</td><td>${esc(w.due || "")}</td><td>${esc(w.assignee || "")}</td></tr>`).join("") || '<tr><td colspan="5">${gltText("legacy.no_work_orders")}</td></tr>'}</tbody></table>`);
+      const cfg = editor._config, m = editorModal(editor, t2(cfg, "maintenance"), `<div class="glt-v1-actions"><button class="glt-v1-btn" data-new>Arbeitsauftrag</button></div><table class="glt-v1-table"><thead><tr><th>Status</th><th>Asset</th><th>Aufgabe</th><th>Fällig</th><th>Techniker</th></tr></thead><tbody>${cfg.work_orders.map((w) => `<tr><td>${esc(w.status || "open")}</td><td>${esc(w.asset_id || "")}</td><td>${esc(w.title || "")}</td><td>${esc(w.due || "")}</td><td>${esc(w.assignee || "")}</td></tr>`).join("") || `<tr><td colspan="5">${esc(gltText("legacy.no_work_orders"))}</td></tr>`}</tbody></table>`);
       m.querySelector("[data-new]").onclick = async () => {
         const title = await askText(editor, gltText("legacy.prompt_task"), gltText("legacy.perform_maintenance"));
         if (!title) return;
@@ -64254,7 +65131,7 @@ ${declare("dark")}
     }
     function showProjectV1(editor) {
       const cfg = editor._config;
-      const m = editorModal(editor, t(cfg, "project"), `<div class="glt-v1-grid"><div class="glt-v1-card"><b>Schema</b><strong>v${cfg.schema_version}</strong><small>Revision ${cfg.project.revision || 0}</small></div><div class="glt-v1-card"><b>.gltproject</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-export>Export</button><button class="glt-v1-btn" data-import>Import</button></div></div><div class="glt-v1-card"><b>Projekt-Lock</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-lock>Lock</button><button class="glt-v1-btn" data-unlock>Unlock</button></div></div><div class="glt-v1-card"><b>Vergleich</b><button class="glt-v1-btn" data-diff>Mit YAML/JSON vergleichen</button></div></div><input type="file" data-file accept=".gltproject" style="display:none">`);
+      const m = editorModal(editor, t2(cfg, "project"), `<div class="glt-v1-grid"><div class="glt-v1-card"><b>Schema</b><strong>v${cfg.schema_version}</strong><small>Revision ${cfg.project.revision || 0}</small></div><div class="glt-v1-card"><b>.gltproject</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-export>Export</button><button class="glt-v1-btn" data-import>Import</button></div></div><div class="glt-v1-card"><b>Projekt-Lock</b><div class="glt-v1-actions"><button class="glt-v1-btn" data-lock>Lock</button><button class="glt-v1-btn" data-unlock>Unlock</button></div></div><div class="glt-v1-card"><b>Vergleich</b><button class="glt-v1-btn" data-diff>Mit YAML/JSON vergleichen</button></div></div><input type="file" data-file accept=".gltproject" style="display:none">`);
       m.querySelector("[data-export]").onclick = async () => {
         try {
           download(`${slug3(cfg.project.name)}.gltproject`, await makeProjectBundle(cfg), "application/zip");
@@ -64263,11 +65140,11 @@ ${declare("dark")}
         }
       };
       m.querySelector("[data-import]").onclick = () => m.querySelector("[data-file]").click();
-      m.querySelector("[data-file]").onchange = async (e) => {
-        const f = e.target.files?.[0];
-        if (!f) return;
+      m.querySelector("[data-file]").onchange = async (e2) => {
+        const f2 = e2.target.files?.[0];
+        if (!f2) return;
         try {
-          const next = await readProjectBundle(await f.arrayBuffer());
+          const next = await readProjectBundle(await f2.arrayBuffer());
           editor.setConfig(next);
           emit(editor);
           m.remove();
@@ -64297,20 +65174,20 @@ ${declare("dark")}
         try {
           const other = JSON.parse(txt), d = projectDiff(other, cfg);
           m.remove();
-          editorModal(editor, "Projektvergleich", `<table class="glt-v1-table"><tbody>${d.slice(0, 500).map((x2) => `<tr><td>${esc(x2.type)}</td><td><code>${esc(x2.path)}</code></td><td>${esc(JSON.stringify(x2.before))}</td><td>${esc(JSON.stringify(x2.after))}</td></tr>`).join("")}</tbody></table>`);
+          editorModal(editor, "Projektvergleich", `<table class="glt-v1-table"><tbody>${d.slice(0, 500).map((x) => `<tr><td>${esc(x.type)}</td><td><code>${esc(x.path)}</code></td><td>${esc(JSON.stringify(x.before))}</td><td>${esc(JSON.stringify(x.after))}</td></tr>`).join("")}</tbody></table>`);
         } catch (err) {
           notice(editor, err.message);
         }
       };
     }
     function applyLayers(editor) {
-      const cfg = editor._config, layers = new Map(cfg.layers.map((l) => [l.id, l]));
-      editor.shadowRoot.querySelectorAll("[data-k][data-id]").forEach((n) => {
-        const kind = n.dataset.k, id = n.dataset.id;
+      const cfg = editor._config, layers = new Map(cfg.layers.map((l2) => [l2.id, l2]));
+      editor.shadowRoot.querySelectorAll("[data-k][data-id]").forEach((n2) => {
+        const kind = n2.dataset.k, id = n2.dataset.id;
         const list = kind === "equipment" ? cfg.equipment : kind === "datapoint" ? cfg.datapoints : kind === "path" ? cfg.paths : [];
-        const obj = list.find((x2) => x2.id === id), l = layers.get(obj?.layer || "default");
-        n.classList.toggle("glt-v1-layer-hidden", l?.visible === false);
-        n.classList.toggle("glt-v1-layer-locked", l?.locked === true);
+        const obj = list.find((x) => x.id === id), l2 = layers.get(obj?.layer || "default");
+        n2.classList.toggle("glt-v1-layer-hidden", l2?.visible === false);
+        n2.classList.toggle("glt-v1-layer-locked", l2?.locked === true);
       });
     }
     function minimap(editor) {
@@ -64324,13 +65201,13 @@ ${declare("dark")}
       const m = document.createElement("div");
       m.className = "glt-v1-minimap";
       const cw = editor._config.canvas?.width || 1600, ch = editor._config.canvas?.height || 900;
-      for (const e of editor._config.equipment || []) {
+      for (const e2 of editor._config.equipment || []) {
         const d = document.createElement("div");
         d.className = "glt-v1-miniitem";
-        d.style.left = `${(e.x || 0) / cw * 180}px`;
-        d.style.top = `${(e.y || 0) / ch * 110}px`;
-        d.style.width = `${Math.max(3, (e.width || 180) / cw * 180)}px`;
-        d.style.height = `${Math.max(3, (e.height || 100) / ch * 110)}px`;
+        d.style.left = `${(e2.x || 0) / cw * 180}px`;
+        d.style.top = `${(e2.y || 0) / ch * 110}px`;
+        d.style.width = `${Math.max(3, (e2.width || 180) / cw * 180)}px`;
+        d.style.height = `${Math.max(3, (e2.height || 100) / ch * 110)}px`;
         m.appendChild(d);
       }
       host.style.position = host.style.position || "relative";
@@ -64356,7 +65233,7 @@ ${declare("dark")}
         list.id = "glt-entities";
         root.appendChild(list);
       }
-      list.innerHTML = catalog.slice(0, 2e3).map((e) => `<option value="${esc(e.entity_id)}">${esc(e.name)}</option>`).join("");
+      list.innerHTML = catalog.slice(0, 2e3).map((e2) => `<option value="${esc(e2.entity_id)}">${esc(e2.name)}</option>`).join("");
       root.querySelectorAll("ha-entity-picker[data-ep]").forEach((picker) => {
         const input = document.createElement("input");
         input.type = "text";
@@ -64384,14 +65261,14 @@ ${declare("dark")}
         own = [];
       }
       const ownRows = own.filter((tp) => tp && tp.config).map((tp, i) => `<div class="glt-v1-card"><b>${esc(tp.name || tp.id || gltText("legacy.templates_own"))}</b><small>${esc(tp.description || "")}</small><button class="glt-v1-btn" data-otpl="${i}">${gltText("legacy.templates_load")}</button></div>`).join("");
-      const m = editorModal(editor, `${t(editor._config, "templates")}`, `
+      const m = editorModal(editor, `${t2(editor._config, "templates")}`, `
       <div class="glt-v1-notice">${gltText("legacy.templates_hint")}</div>
       <h4 style="margin:12px 0 6px;font-size:11px">${gltText("legacy.templates_factory")}</h4>
       <div class="glt-v1-grid">${factory.map((tp) => `<div class="glt-v1-card"><b>${esc(tp.name)}</b><small>${esc(tp.description)}</small><button class="glt-v1-btn" data-tpl="${esc(tp.id)}">${gltText("legacy.templates_load")}</button></div>`).join("")}</div>
       <h4 style="margin:14px 0 6px;font-size:11px">${gltText("legacy.templates_own")}</h4>
       ${ownRows ? `<div class="glt-v1-grid">${ownRows}</div>` : `<small style="color:var(--secondary-text-color)">${gltText("legacy.templates_none")}</small>`}`);
       m.querySelectorAll("[data-tpl]").forEach((b) => b.onclick = () => {
-        const tp = factory.find((x2) => x2.id === b.dataset.tpl);
+        const tp = factory.find((x) => x.id === b.dataset.tpl);
         if (!tp) return;
         applyTemplate(editor, tp.config);
         m.remove();
@@ -64407,8 +65284,8 @@ ${declare("dark")}
       const hass = sdk.currentHass?.();
       const hasStates = !!(hass?.states && Object.keys(hass.states).length);
       const imported = entityCatalog(editor);
-      const row = (e) => `<tr><td>${esc(e.entity_id)}</td><td>${esc(e.name)}</td><td>${esc(e.unit || "")}</td></tr>`;
-      const m = editorModal(editor, `${t(editor._config, "entities")}`, `
+      const row = (e2) => `<tr><td>${esc(e2.entity_id)}</td><td>${esc(e2.name)}</td><td>${esc(e2.unit || "")}</td></tr>`;
+      const m = editorModal(editor, `${t2(editor._config, "entities")}`, `
       <div class="glt-v1-actions">
         <button class="glt-v1-btn primary" data-exp ${hasStates ? "" : "disabled"}>⇩ ${gltText("legacy.entities_export")}</button>
         <label class="glt-v1-btn" style="display:inline-flex;align-items:center;cursor:pointer">⇧ ${gltText("legacy.entities_import")}<input type="file" accept=".json,application/json" data-imp hidden></label>
@@ -64417,7 +65294,7 @@ ${declare("dark")}
       <div style="margin-top:10px;font-size:10px">${gltText("legacy.entities_imported")}: <b data-count>${imported.length}</b>${hasStates ? "" : ` · <span style="color:var(--secondary-text-color)">${gltText("legacy.entities_offline")}</span>`}</div>
       <div style="max-height:320px;overflow:auto;margin-top:8px"><table class="glt-v1-table"><tbody data-rows>${imported.slice(0, 200).map(row).join("")}</tbody></table></div>`);
       m.querySelector("[data-exp]")?.addEventListener("click", () => {
-        const payload = entityExportPayload(hass?.states || {});
+        const payload = entityExportPayload(hass?.states || {}, hass);
         const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
         const link = document.createElement("a");
         link.href = URL.createObjectURL(blob);
@@ -64451,7 +65328,7 @@ ${declare("dark")}
       bar.className = "glt-v1-toolbar";
       bar.dataset.gltV1Toolbar = "1";
       const buttons = [["symbols", "🧩"], ["templates", "▤"], ["semantics", "⌘"], ["automap", "↯"], ["cad", "⌗"], ["diagnostics", "✓"], ["simulation", "◉"], ["schedule", "◷"], ["energy", "⚡"], ["entities", "⇋"], ["maintenance", "🔧"], ["project", "▣"]];
-      bar.innerHTML = buttons.map(([k2, ic]) => `<button data-v1="${k2}">${ic} ${esc(t(editor._config, k2))}</button>`).join("");
+      bar.innerHTML = buttons.map(([k2, ic]) => `<button data-v1="${k2}">${ic} ${esc(t2(editor._config, k2))}</button>`).join("");
       base.after(bar);
       const act = { symbols: showSymbolLibrary, templates: showTemplates, entities: showEntities, semantics: showSemantics, automap: showAutoMapping, cad: showCAD, diagnostics: showDiagnostics, simulation: showSimulation, schedule: showSchedules, energy: showEnergy, maintenance: showMaintenance, project: showProjectV1 };
       bar.querySelectorAll("[data-v1]").forEach((b) => b.onclick = () => act[b.dataset.v1]?.(editor));
@@ -64459,13 +65336,13 @@ ${declare("dark")}
     const oldEditorRender = Editor2.prototype._render;
     Editor2.prototype._render = function() {
       this._config = ensureV1(this._config);
-      const r = oldEditorRender.call(this);
+      const r2 = oldEditorRender.call(this);
       addStyle(this.shadowRoot);
       editorToolbar(this);
       applyLayers(this);
       minimap(this);
       wireEntityFields(this);
-      return r;
+      return r2;
     };
     const oldSeries = Card.prototype._seriesFor;
     if (oldSeries) Card.prototype._seriesFor = function(point) {
@@ -65715,7 +66592,7 @@ ${declare("dark")}
   }
   function groupMembers(key) {
     const prefix = `${key}_`;
-    return Object.keys(KEYS).filter((local) => local.startsWith(prefix)).sort((a, b) => Number(a.slice(prefix.length)) - Number(b.slice(prefix.length)));
+    return Object.keys(KEYS).filter((local) => local.startsWith(prefix)).sort((a2, b) => Number(a2.slice(prefix.length)) - Number(b.slice(prefix.length)));
   }
   function tableMembers(key) {
     const prefix = `${key}.`;
@@ -65894,32 +66771,32 @@ ${declare("dark")}
     _paint() {
       if (!this.isConnected || !this._state) return;
       this._build();
-      const t = this._copy;
+      const t2 = this._copy;
       const state = this._state;
       const shared = state.mode === "shared";
       const affordances = authorityAffordances(state);
-      this._row.setAttribute("aria-label", t("authorityBar"));
-      const chips = [chip("◆", shared ? t("modeShared") : t("modeLocal"), shared ? "shared" : "local")];
+      this._row.setAttribute("aria-label", t2("authorityBar"));
+      const chips = [chip("◆", shared ? t2("modeShared") : t2("modeLocal"), shared ? "shared" : "local")];
       if (shared) {
         const companion = COMPANION_STATE[state.authority] || "unavailable";
-        chips.push(chip("●", t("companionStates")[companion], companion));
+        chips.push(chip("●", t2("companionStates")[companion], companion));
         const role = state.role || "none";
-        chips.push(chip("◎", `${t("myRole")}: ${t("roleNames")[role]}`, role));
+        chips.push(chip("◎", `${t2("myRole")}: ${t2("roleNames")[role]}`, role));
         const lease = leaseChipState(state, affordances);
-        chips.push(chip("✎", `${t("editing")}: ${t("leaseStates")[lease]}`, lease));
+        chips.push(chip("✎", `${t2("editing")}: ${t2("leaseStates")[lease]}`, lease));
       }
       const revision2 = state.revision === null || state.revision === void 0 ? "—" : String(state.revision);
       const expected = state.expectedRevision === null || state.expectedRevision === void 0 ? null : String(state.expectedRevision);
-      chips.push(chip("#", expected ? `${t("currentRevision")} ${revision2} · ${t("expectedRevision")} ${expected}` : `${t("currentRevision")} ${revision2}`, "revision"));
+      chips.push(chip("#", expected ? `${t2("currentRevision")} ${revision2} · ${t2("expectedRevision")} ${expected}` : `${t2("currentRevision")} ${revision2}`, "revision"));
       this._row.replaceChildren(...chips);
       const reason = shared && !sharedWritable(state) ? state.readOnlyReason : null;
       const blocking = Boolean(reason) && BANNER_REASONS.has(reason);
       this._banner.hidden = !blocking;
-      this._banner.textContent = blocking ? t("readOnlyReasons")[reason] : "";
+      this._banner.textContent = blocking ? t2("readOnlyReasons")[reason] : "";
       const announcement = state.announcement;
       if (!announcement || announcement.code === this._announced) return;
       this._announced = announcement.code;
-      const text5 = t("announcements")[announcement.code] || t("readOnlyReasons")[announcement.code] || t("errorCodes")[announcement.code] || "";
+      const text5 = t2("announcements")[announcement.code] || t2("readOnlyReasons")[announcement.code] || t2("errorCodes")[announcement.code] || "";
       if (!text5) return;
       const assertive = announcement.level === "assertive";
       (assertive ? this._assertive : this._polite).textContent = text5;
@@ -66023,24 +66900,24 @@ ${declare("dark")}
   };
   var GltLeaseControl = class extends GltSurfaceElement {
     render() {
-      const t = this._copy;
+      const t2 = this._copy;
       const { authority, collaboration, affordances, onAcquire, onRenew, onRelease, onDiscard } = this._props;
       if (!authority || !collaboration) return [];
       const section = element("section", "glt-safe-section");
-      section.append(element("h4", "", t("leaseHeading")));
+      section.append(element("h4", "", t2("leaseHeading")));
       const lease = collaboration.lease || authority.lease;
       const chipState = leaseChipState(authority, affordances);
       const summary = element("div", "glt-safe-authority");
-      summary.append(chip("✎", t("leaseStates")[chipState], chipState));
+      summary.append(chip("✎", t2("leaseStates")[chipState], chipState));
       if (lease?.expiresAt !== void 0 && lease?.state === "held-self") {
         const remaining = Math.max(0, Math.round(lease.expiresAt - authority.observedAt));
-        summary.append(chip("⏱", t("leaseExpiresIn", { seconds: remaining }), "revision"));
+        summary.append(chip("⏱", t2("leaseExpiresIn", { seconds: remaining }), "revision"));
       }
       const candidate = collaboration.candidate;
       const candidateState = !candidate ? "none" : candidate.preserved ? "preserved" : "dirty";
-      summary.append(chip("✱", t("candidateStates")[candidateState], candidateState));
+      summary.append(chip("✱", t2("candidateStates")[candidateState], candidateState));
       const revisions = collaboration.revisions;
-      summary.append(chip("#", t("revisionTriplet", {
+      summary.append(chip("#", t2("revisionTriplet", {
         base: revisions.base ?? "—",
         current: revisions.current ?? authority.revision ?? "—",
         candidate: revisions.candidate ?? "—"
@@ -66048,48 +66925,48 @@ ${declare("dark")}
       section.append(summary);
       const actions = element("div", "glt-safe-actions");
       if (affordances.canAcquireLease) {
-        const acquire = button(t("acquireLease"), "glt-safe-btn primary");
+        const acquire = button(t2("acquireLease"), "glt-safe-btn primary");
         acquire.addEventListener("click", () => onAcquire?.());
         actions.append(acquire);
       }
       if (affordances.canRenewLease) {
-        const renew = button(t("renewLease"));
+        const renew = button(t2("renewLease"));
         renew.addEventListener("click", () => onRenew?.());
-        const release = button(t("releaseLease"));
+        const release = button(t2("releaseLease"));
         release.addEventListener("click", () => onRelease?.());
         actions.append(renew, release);
       }
       if (candidate) {
-        const discard = button(t("conflictChoices").discard);
+        const discard = button(t2("conflictChoices").discard);
         discard.addEventListener("click", () => onDiscard?.());
         actions.append(discard);
       }
       if (actions.childElementCount > 0) section.append(actions);
       if (chipState === "heldOther") {
-        section.append(element("p", "glt-safe-help", t("leaseStates").heldOther));
+        section.append(element("p", "glt-safe-help", t2("leaseStates").heldOther));
       }
       return [section];
     }
   };
   var GltConflictRecovery = class extends GltSurfaceElement {
     render() {
-      const t = this._copy;
+      const t2 = this._copy;
       const { collaboration, onChoose } = this._props;
       const conflict = collaboration?.conflict;
       if (!conflict) return [];
       const section = element("section", "glt-safe-section");
       section.setAttribute("role", "group");
       section.append(
-        element("h4", "", t("conflictHeading")),
-        element("p", "", t("conflictBody", {
+        element("h4", "", t2("conflictHeading")),
+        element("p", "", t2("conflictBody", {
           base: conflict.base ?? "—",
           current: conflict.current ?? "—"
         })),
-        element("p", "glt-safe-help", t("mergeStates")[collaboration.merge.state])
+        element("p", "glt-safe-help", t2("mergeStates")[collaboration.merge.state])
       );
       const actions = element("div", "glt-safe-actions");
       for (const choice of conflictChoices(collaboration)) {
-        const node = button(t("conflictChoices")[choice], choice === "discard" ? "glt-safe-btn" : "glt-safe-btn primary");
+        const node = button(t2("conflictChoices")[choice], choice === "discard" ? "glt-safe-btn" : "glt-safe-btn primary");
         node.addEventListener("click", () => onChoose?.(choice));
         actions.append(node);
       }
@@ -66099,20 +66976,20 @@ ${declare("dark")}
   };
   var GltControlConfirm = class extends GltSurfaceElement {
     render() {
-      const t = this._copy;
+      const t2 = this._copy;
       const { control: control2, onConfirm, onCancel } = this._props;
       if (!control2 || control2.phase === "idle") return [];
       const section = element("section", "glt-safe-section");
       section.setAttribute("role", "group");
-      section.append(element("h4", "", t("controlConfirmHeading")));
+      section.append(element("h4", "", t2("controlConfirmHeading")));
       const preview = control2.preview;
       if (preview) {
-        section.append(element("p", "", t("controlConfirmBody", { label: preview.label ?? control2.controlId })));
-        const table2 = element("table", "glt-safe-table");
+        section.append(element("p", "", t2("controlConfirmBody", { label: preview.label ?? control2.controlId })));
+        const table = element("table", "glt-safe-table");
         const body = element("tbody");
         for (const [label, value] of [
-          [t("controlEffect"), preview.summary ?? "—"],
-          [t("controlTarget"), JSON.stringify(preview.target ?? {})]
+          [t2("controlEffect"), preview.summary ?? "—"],
+          [t2("controlTarget"), JSON.stringify(preview.target ?? {})]
         ]) {
           const row = element("tr");
           const key = element("th", "", label);
@@ -66121,14 +66998,14 @@ ${declare("dark")}
           row.append(key, cell);
           body.append(row);
         }
-        table2.append(body);
-        section.append(table2);
+        table.append(body);
+        section.append(table);
       }
       if (control2.phase === "confirm") {
         const actions = element("div", "glt-safe-actions");
-        const cancel2 = button(t("controlCancel"));
+        const cancel2 = button(t2("controlCancel"));
         cancel2.addEventListener("click", () => onCancel?.());
-        const run = button(t("controlRun"), "glt-safe-btn primary");
+        const run = button(t2("controlRun"), "glt-safe-btn primary");
         run.addEventListener("click", () => onConfirm?.());
         actions.append(cancel2, run);
         section.append(actions);
@@ -66136,19 +67013,19 @@ ${declare("dark")}
       }
       if (control2.result) {
         const kind = isControlSuccess(control2.result) ? "pass" : isControlUnknown(control2.result) ? "fail" : "info";
-        section.append(status(kind, t("controlStates")[control2.result]));
+        section.append(status(kind, t2("controlStates")[control2.result]));
         if (control2.correlationId) {
-          section.append(element("p", "glt-safe-code", `${t("controlCorrelation")} ${control2.correlationId}`));
+          section.append(element("p", "glt-safe-code", `${t2("controlCorrelation")} ${control2.correlationId}`));
         }
         if (isControlUnknown(control2.result)) {
-          section.append(element("p", "glt-safe-help", t("controlNoRetry")));
+          section.append(element("p", "glt-safe-help", t2("controlNoRetry")));
         }
       }
       if (control2.error) {
         section.append(element(
           "p",
           "glt-safe-help",
-          t("errorCodes")[control2.error.code] || t("errorCodes").effect_unknown
+          t2("errorCodes")[control2.error.code] || t2("errorCodes").effect_unknown
         ));
       }
       return [section];
@@ -66162,7 +67039,7 @@ ${declare("dark")}
   }
   var GltEvidenceView = class extends GltSurfaceElement {
     _row(kind, row) {
-      const t = this._copy;
+      const t2 = this._copy;
       const cells = kind === "trusted" ? [
         ["auditAt", row.at],
         ["auditActor", row.actor ?? row.user_id ?? "—"],
@@ -66177,52 +67054,52 @@ ${declare("dark")}
       const node = element("tr");
       for (const [key, value] of cells) {
         const cell = element("td", "", value === void 0 || value === null ? "—" : String(value));
-        cell.dataset.label = t(key);
+        cell.dataset.label = t2(key);
         node.append(cell);
       }
       return node;
     }
     render() {
-      const t = this._copy;
+      const t2 = this._copy;
       const { kind, page, onNext, onExport } = this._props;
       if (!page) return [];
       const trusted = kind === "trusted";
       const section = element("section", "glt-safe-section");
-      const title = t(trusted ? "trustedAudit" : "clientTelemetry");
+      const title = t2(trusted ? "trustedAudit" : "clientTelemetry");
       const heading = element("h4", "", title);
-      const label = element("span", "glt-safe-provenance", t(trusted ? "serverAuthored" : "notEvidence"));
+      const label = element("span", "glt-safe-provenance", t2(trusted ? "serverAuthored" : "notEvidence"));
       heading.append(label);
       section.setAttribute("aria-label", `${title} — ${label.textContent}`);
       section.append(heading);
-      if (page.stale) section.append(status("fail", t("rowsStale")));
+      if (page.stale) section.append(status("fail", t2("rowsStale")));
       if (page.error) {
         section.append(element(
           "p",
           "glt-safe-help",
-          t("errorCodes")[page.error.code] || t("errorCodes").effect_unknown
+          t2("errorCodes")[page.error.code] || t2("errorCodes").effect_unknown
         ));
       }
       if (page.rows.length === 0) {
-        section.append(element("p", "glt-safe-help", t(trusted ? "trustedEmpty" : "telemetryEmpty")));
+        section.append(element("p", "glt-safe-help", t2(trusted ? "trustedEmpty" : "telemetryEmpty")));
         return [section];
       }
-      const table2 = element("table", "glt-safe-table");
+      const table = element("table", "glt-safe-table");
       const header = element("thead");
       const headRow = element("tr");
       const columns = trusted ? ["auditAt", "auditActor", "auditEvent", "auditResult", "auditCorrelation"] : ["telemetryReceived", "telemetryCategory", "telemetryPayload"];
-      for (const key of columns) headRow.append(element("th", "", t(key)));
+      for (const key of columns) headRow.append(element("th", "", t2(key)));
       header.append(headRow);
       const body = element("tbody");
       for (const row of page.rows) body.append(this._row(kind, row));
-      table2.append(header, body);
-      section.append(table2);
+      table.append(header, body);
+      section.append(table);
       const actions = element("div", "glt-safe-actions");
       if (page.hasMore) {
-        const next = button(t("loadNext"));
+        const next = button(t2("loadNext"));
         next.addEventListener("click", () => onNext?.(page.cursor));
         actions.append(next);
       }
-      const download = button(t(trusted ? "exportTrusted" : "exportTelemetry"));
+      const download = button(t2(trusted ? "exportTrusted" : "exportTelemetry"));
       download.addEventListener("click", () => onExport?.(page.rows));
       actions.append(download);
       section.append(actions);
@@ -66384,14 +67261,14 @@ ${declare("dark")}
     if (assignments.length === 0) {
       content.append(element("p", "glt-safe-help", copyFor(editor, "accessEmpty")));
     } else {
-      const table2 = element("table", "glt-safe-table");
+      const table = element("table", "glt-safe-table");
       const head = element("tr");
       for (const key of ["memberColumn", "roleColumn", "capabilitiesColumn", "assignmentColumn", "actionColumn"]) {
         head.append(element("th", "", copyFor(editor, key)));
       }
       const header = element("thead");
       header.append(head);
-      table2.append(header);
+      table.append(header);
       const body = element("tbody");
       for (const entry of assignments) {
         const row = element("tr");
@@ -66432,8 +67309,8 @@ ${declare("dark")}
         row.append(member, roleCell, capabilities, assignment, action);
         body.append(row);
       }
-      table2.append(body);
-      content.append(table2);
+      table.append(body);
+      content.append(table);
     }
     const assigned = new Set(assignments.map((entry) => entry.user_id));
     const candidates = eligible.filter((entry) => !assigned.has(entry.user_id));
@@ -66595,7 +67472,7 @@ ${declare("dark")}
       content.append(status("fail", copyFor(editor, "validationFailed")));
       content.append(element("p", "", copyFor(editor, "validationInvalid")));
       content.append(element("p", "glt-safe-code", copyFor(editor, "unchanged")));
-      const table2 = element("table", "glt-safe-table");
+      const table = element("table", "glt-safe-table");
       const head = element("thead");
       const headRow = element("tr");
       for (const label of ["Code", copyFor(editor, "path"), "Message"]) headRow.append(element("th", "", label));
@@ -66614,8 +67491,8 @@ ${declare("dark")}
         }
         body.append(row);
       }
-      table2.append(head, body);
-      content.append(table2);
+      table.append(head, body);
+      content.append(table);
     }
     const actions = element("div", "glt-safe-actions");
     const validate = button(copyFor(editor, "validate"), "glt-safe-btn primary");
@@ -66682,7 +67559,7 @@ ${declare("dark")}
     if (state.preview) {
       const receipt = state.preview.migration_receipt || {};
       content.append(card("Migration", `${receipt.source_schema_version ?? "—"} → ${receipt.candidate_schema_version ?? "—"}`, `${receipt.steps?.length || 0} sequential step(s)`));
-      const table2 = element("table", "glt-safe-table");
+      const table = element("table", "glt-safe-table");
       const head = element("thead");
       const headRow = element("tr");
       for (const label of ["Select", "Category", copyFor(editor, "path"), copyFor(editor, "impact")]) headRow.append(element("th", "", label));
@@ -66715,8 +67592,8 @@ ${declare("dark")}
         }
         body.append(row);
       }
-      table2.append(head, body);
-      content.append(table2);
+      table.append(head, body);
+      content.append(table);
       if (state.preview.ordering_noise?.length) content.append(element("p", "glt-safe-help", `${copyFor(editor, "ignoredNoise")}: ${state.preview.ordering_noise.join(", ")}`));
     }
     if (state.confirmApply) {
@@ -66855,7 +67732,7 @@ ${declare("dark")}
   }
   function appendAssetTable(editor, content, assets) {
     content.append(element("h3", "", copyFor(editor, "assetMetadata")));
-    const table2 = element("table", "glt-safe-table");
+    const table = element("table", "glt-safe-table");
     const head = element("thead");
     const headRow = element("tr");
     const labels = [copyFor(editor, "path"), copyFor(editor, "mediaType"), copyFor(editor, "size"), copyFor(editor, "checksum")];
@@ -66872,8 +67749,8 @@ ${declare("dark")}
       });
       body.append(row);
     }
-    table2.append(head, body);
-    content.append(table2);
+    table.append(head, body);
+    content.append(table);
   }
   function renderBundles(editor, state, content) {
     content.append(element("p", "glt-safe-help", copyFor(editor, "bundleEmpty")));
@@ -67404,8 +68281,8 @@ ${declare("dark")}
       const glyph = element2("span", "", projection.symbol);
       glyph.setAttribute("aria-hidden", "true");
       badge.append(glyph, element2("span", "", projection.label));
-      for (const mode2 of projection.modes) {
-        badge.append(element2("span", "", `· ${mode2}`));
+      for (const mode of projection.modes) {
+        badge.append(element2("span", "", `· ${mode}`));
       }
       return [badge];
     }
@@ -68397,7 +69274,7 @@ ${declare("dark")}
       }
       case "distribute": {
         if (equipment.length < 3) return null;
-        const ordered = [...equipment].sort((a, b) => a.x - b.x || (a.id < b.id ? -1 : 1));
+        const ordered = [...equipment].sort((a2, b) => a2.x - b.x || (a2.id < b.id ? -1 : 1));
         const start = ordered[0].x;
         const step = GRID * 5;
         return { kind, payload: { items: ordered.map((entry, position) => ({
@@ -68454,36 +69331,36 @@ ${declare("dark")}
     return typeof value === "number" && Number.isFinite(value) ? value : fallback;
   }
   function anchorOf(box) {
-    const x2 = Number(box?.x ?? 0);
+    const x = Number(box?.x ?? 0);
     const y = Number(box?.y ?? 0);
     const width = Number(box?.width ?? 0);
     const height = Number(box?.height ?? 0);
     switch (box?.side) {
       case "left":
-        return [x2, y + height / 2];
+        return [x, y + height / 2];
       case "right":
-        return [x2 + width, y + height / 2];
+        return [x + width, y + height / 2];
       case "top":
-        return [x2 + width / 2, y];
+        return [x + width / 2, y];
       case "bottom":
-        return [x2 + width / 2, y + height];
+        return [x + width / 2, y + height];
       default:
-        return [x2 + width / 2, y + height / 2];
+        return [x + width / 2, y + height / 2];
     }
   }
   function stubOf(box, clearance) {
-    const [x2, y] = anchorOf(box);
+    const [x, y] = anchorOf(box);
     switch (box?.side) {
       case "left":
-        return [x2 - clearance, y];
+        return [x - clearance, y];
       case "right":
-        return [x2 + clearance, y];
+        return [x + clearance, y];
       case "top":
-        return [x2, y - clearance];
+        return [x, y - clearance];
       case "bottom":
-        return [x2, y + clearance];
+        return [x, y + clearance];
       default:
-        return [x2, y];
+        return [x, y];
     }
   }
   function inflate(obstacle, clearance) {
@@ -68495,8 +69372,8 @@ ${declare("dark")}
       bottom: Number(obstacle?.y ?? 0) + Number(obstacle?.height ?? 0) + clearance
     };
   }
-  function boxesOverlap(a, b) {
-    return a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
+  function boxesOverlap(a2, b) {
+    return a2.left < b.right && b.left < a2.right && a2.top < b.bottom && b.top < a2.bottom;
   }
   function relevantObstacles(region, obstacles, clearance) {
     const inflated = obstacles.map((obstacle) => inflate(obstacle, clearance));
@@ -68518,7 +69395,7 @@ ${declare("dark")}
       }
       if (!grew) break;
     }
-    return [...chosen].sort((a, b) => a - b).map((index) => inflated[index]);
+    return [...chosen].sort((a2, b) => a2 - b).map((index) => inflated[index]);
   }
   function enters(ax, ay, bx, by, box) {
     const minX = Math.min(ax, bx);
@@ -68532,7 +69409,7 @@ ${declare("dark")}
     return false;
   }
   function unique(values) {
-    return [...new Set(values)].sort((a, b) => a - b);
+    return [...new Set(values)].sort((a2, b) => a2 - b);
   }
   function refusal(reason, detail = null) {
     return Object.freeze({ routable: false, reason, detail, points: [], length: 0, turns: 0 });
@@ -68566,7 +69443,7 @@ ${declare("dark")}
       if (count >= 2) {
         const [ax, ay] = straightened[count - 2];
         const [bx, by] = straightened[count - 1];
-        const between = (a, b, c) => b >= Math.min(a, c) && b <= Math.max(a, c);
+        const between = (a2, b, c2) => b >= Math.min(a2, c2) && b <= Math.max(a2, c2);
         const sameRow = ay === by && by === point[1] && between(ax, bx, point[0]);
         const sameColumn = ax === bx && bx === point[0] && between(ay, by, point[1]);
         if (sameRow || sameColumn) {
@@ -68579,7 +69456,7 @@ ${declare("dark")}
     return straightened;
   }
   function pathKey(points) {
-    return points.map(([x2, y]) => `${x2},${y}`).join("|");
+    return points.map(([x, y]) => `${x},${y}`).join("|");
   }
   function better(candidate, incumbent) {
     if (!incumbent) return true;
@@ -68721,20 +69598,20 @@ ${declare("dark")}
       turns: turnsIn(points)
     });
   }
-  function samePoint(a, b) {
-    return a[0] === b[0] && a[1] === b[1];
+  function samePoint(a2, b) {
+    return a2[0] === b[0] && a2[1] === b[1];
   }
   function sharedTrunk(first, second) {
-    const a = [...first].reverse();
+    const a2 = [...first].reverse();
     const b = [...second].reverse();
-    if (a.length === 0 || b.length === 0 || !samePoint(a[0], b[0])) return [];
-    const trunk = [a[0]];
+    if (a2.length === 0 || b.length === 0 || !samePoint(a2[0], b[0])) return [];
+    const trunk = [a2[0]];
     let ai = 0;
     let bi = 0;
-    let cursorA = a[0];
+    let cursorA = a2[0];
     let cursorB = b[0];
-    while (ai + 1 < a.length && bi + 1 < b.length) {
-      const nextA = a[ai + 1];
+    while (ai + 1 < a2.length && bi + 1 < b.length) {
+      const nextA = a2[ai + 1];
       const nextB = b[bi + 1];
       const dirA = [Math.sign(nextA[0] - cursorA[0]), Math.sign(nextA[1] - cursorA[1])];
       const dirB = [Math.sign(nextB[0] - cursorB[0]), Math.sign(nextB[1] - cursorB[1])];
@@ -68794,12 +69671,12 @@ ${declare("dark")}
     const aHorizontal = ay0 === ay1;
     const bHorizontal = by0 === by1;
     if (aHorizontal === bHorizontal) return null;
-    const [h, v2] = aHorizontal ? [first, second] : [second, first];
+    const [h, v] = aHorizontal ? [first, second] : [second, first];
     const y = h[0][1];
-    const x2 = v2[0][0];
-    const withinH = x2 > Math.min(h[0][0], h[1][0]) && x2 < Math.max(h[0][0], h[1][0]);
-    const withinV = y > Math.min(v2[0][1], v2[1][1]) && y < Math.max(v2[0][1], v2[1][1]);
-    return withinH && withinV ? [x2, y] : null;
+    const x = v[0][0];
+    const withinH = x > Math.min(h[0][0], h[1][0]) && x < Math.max(h[0][0], h[1][0]);
+    const withinV = y > Math.min(v[0][1], v[1][1]) && y < Math.max(v[0][1], v[1][1]);
+    return withinH && withinV ? [x, y] : null;
   }
   function firstOverlap(routed, drawn) {
     for (let index = 1; index < drawn.length; index += 1) {
@@ -68807,9 +69684,9 @@ ${declare("dark")}
       for (let other = 0; other < index; other += 1) {
         const theirs = routed[drawn[other].id].points;
         const trunk = sharedTrunk(mine, theirs);
-        for (const a of segmentsOf(mine)) {
+        for (const a2 of segmentsOf(mine)) {
           for (const b of segmentsOf(theirs)) {
-            const span = overlapSpan(a, b);
+            const span = overlapSpan(a2, b);
             if (span && !withinTrunk(span, trunk)) {
               return { later: drawn[index].id, earlier: drawn[other].id, span };
             }
@@ -68873,9 +69750,9 @@ ${declare("dark")}
       for (let other = 0; other < index; other += 1) {
         const theirs = routed[drawn[other].id].points;
         const trunk = sharedTrunk(mine, theirs);
-        for (const a of segmentsOf(mine)) {
+        for (const a2 of segmentsOf(mine)) {
           for (const b of segmentsOf(theirs)) {
-            const span = overlapSpan(a, b);
+            const span = overlapSpan(a2, b);
             if (span && !withinTrunk(span, trunk)) {
               count += 1;
               length += Math.abs(span.to - span.from);
@@ -68892,7 +69769,7 @@ ${declare("dark")}
   }
   function routeNetwork({ routes = [], obstacles = [], options = {} } = {}) {
     const spacing = option(options, "spacing", DEFAULT_SPACING);
-    const ordered = [...routes].sort((a, b) => String(a.id) < String(b.id) ? -1 : 1);
+    const ordered = [...routes].sort((a2, b) => String(a2.id) < String(b.id) ? -1 : 1);
     const clearance = option(options, "clearance", DEFAULT_CLEARANCE);
     const routed = {};
     const failures = [];
@@ -68953,7 +69830,7 @@ ${declare("dark")}
         vertexCounts.get(at3).add(String(route.id));
       }
     }
-    const junctions = [...vertexCounts.entries()].filter(([, ids]) => ids.size >= 3).map(([at3, ids]) => ({ at: at3.split(",").map(Number), routes: [...ids].sort() })).sort((a, b) => a.at[0] - b.at[0] || a.at[1] - b.at[1]);
+    const junctions = [...vertexCounts.entries()].filter(([, ids]) => ids.size >= 3).map(([at3, ids]) => ({ at: at3.split(",").map(Number), routes: [...ids].sort() })).sort((a2, b) => a2.at[0] - b.at[0] || a2.at[1] - b.at[1]);
     const crossings = [];
     const spacingViolations = [];
     for (let i = 0; i < drawn.length; i += 1) {
@@ -68961,9 +69838,9 @@ ${declare("dark")}
         const first = routed[drawn[i].id].points;
         const second = routed[drawn[j2].id].points;
         const trunk = sharedTrunk(first, second);
-        for (const a of segmentsOf(first)) {
+        for (const a2 of segmentsOf(first)) {
           for (const b of segmentsOf(second)) {
-            const span = overlapSpan(a, b);
+            const span = overlapSpan(a2, b);
             if (span) {
               if (!withinTrunk(span, trunk)) {
                 spacingViolations.push({
@@ -68977,7 +69854,7 @@ ${declare("dark")}
               }
               continue;
             }
-            const crossing = crossingPoint(a, b);
+            const crossing = crossingPoint(a2, b);
             if (crossing) {
               crossings.push({
                 at: crossing,
@@ -68988,8 +69865,8 @@ ${declare("dark")}
         }
       }
     }
-    crossings.sort((a, b) => a.at[0] - b.at[0] || a.at[1] - b.at[1] || (a.routes[0] < b.routes[0] ? -1 : 1));
-    spacingViolations.sort((a, b) => a.at - b.at || a.from - b.from || (a.routes[0] < b.routes[0] ? -1 : 1));
+    crossings.sort((a2, b) => a2.at[0] - b.at[0] || a2.at[1] - b.at[1] || (a2.routes[0] < b.routes[0] ? -1 : 1));
+    spacingViolations.sort((a2, b) => a2.at - b.at || a2.from - b.from || (a2.routes[0] < b.routes[0] ? -1 : 1));
     return Object.freeze({
       routes: routed,
       junctions,
@@ -69001,7 +69878,7 @@ ${declare("dark")}
   function createRouter({ routes = [], obstacles = [], options = {} } = {}) {
     const clearance = option(options, "clearance", DEFAULT_CLEARANCE);
     const scene = {
-      routes: [...routes].sort((a, b) => String(a.id) < String(b.id) ? -1 : 1),
+      routes: [...routes].sort((a2, b) => String(a2.id) < String(b.id) ? -1 : 1),
       obstacles: obstacles.map((obstacle) => ({ ...obstacle }))
     };
     const computed = /* @__PURE__ */ new Map();
@@ -69701,7 +70578,7 @@ ${declare("dark")}
       const iso = instant.toISOString();
       if (!found.some((entry) => entry.toISOString() === iso)) found.push(instant);
     }
-    return found.sort((a, b) => a - b);
+    return found.sort((a2, b) => a2 - b);
   }
   function resolveEntry(entry, date, zone, options = {}) {
     const nonexistent = options.nonexistent ?? DEFAULT_NONEXISTENT_POLICY;
@@ -69857,7 +70734,7 @@ ${declare("dark")}
         this.append(element6("p", "glt-alm-meta", copy(language, "delivery_none")));
       }
       const list = element6("ul", "glt-alm-list");
-      const ordered = [...alarms].sort((a, b) => priorityRank(priorityOf(a)) - priorityRank(priorityOf(b)));
+      const ordered = [...alarms].sort((a2, b) => priorityRank(priorityOf(a2)) - priorityRank(priorityOf(b)));
       for (const alarm of ordered) list.append(this.row(alarm, language));
       this.append(list);
     }
@@ -70365,7 +71242,7 @@ ${declare("dark")}
         const low = Math.min(...values.map((point) => point.value));
         const high = Math.max(...values.map((point) => point.value));
         const first = Math.min(...times), last = Math.max(...times);
-        const x2 = (point) => 48 + 650 * (Date.parse(point.at) - first) / (last - first || 1);
+        const x = (point) => 48 + 650 * (Date.parse(point.at) - first) / (last - first || 1);
         const y = (point) => 180 - 150 * (point.value - low) / (high - low || 1);
         const draw = (tag, attrs) => {
           const node = document.createElementNS(svg.namespaceURI, tag);
@@ -70389,9 +71266,9 @@ ${declare("dark")}
             coordinates = [];
             segment = draw("polyline", { "data-segment": entry.label ?? "", fill: "none", stroke: "var(--primary-color,#38bdf8)", "stroke-width": 2.5 });
           }
-          coordinates.push(`${x2(point)},${y(point)}`);
+          coordinates.push(`${x(point)},${y(point)}`);
           segment.setAttribute("points", coordinates.join(" "));
-          const dot = draw("circle", { cx: x2(point), cy: y(point), r: 3, fill: "var(--primary-color,#38bdf8)", "data-point": point.at });
+          const dot = draw("circle", { cx: x(point), cy: y(point), r: 3, fill: "var(--primary-color,#38bdf8)", "data-point": point.at });
           const title = document.createElementNS(svg.namespaceURI, "title");
           title.textContent = `${new Date(point.at).toLocaleString(language)}: ${point.value.toLocaleString(language, { maximumFractionDigits: 2 })} ${entry.unit || ""}`;
           dot.append(title);
@@ -70424,12 +71301,12 @@ ${declare("dark")}
       this.setAttribute("tabindex", "0");
       this.setAttribute("aria-label", text2("tableLabel", language));
       this.setAttribute("role", "group");
-      const table2 = document.createElement("table");
-      table2.className = "glt-v1-table";
-      table2.style.cssText = "width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:16px";
-      this.append(table2);
+      const table = document.createElement("table");
+      table.className = "glt-v1-table";
+      table.style.cssText = "width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:16px";
+      this.append(table);
       const head = document.createElement("tr");
-      table2.append(head);
+      table.append(head);
       append2(head, "th", text2("instantColumn", language), { scope: "col" });
       for (const [index, entry] of series.entries()) {
         const label = (entry.label ?? "").trim();
@@ -70443,7 +71320,7 @@ ${declare("dark")}
       const instants = [...new Set(series.flatMap((entry) => (entry.points ?? []).map((point) => point.at)))].sort();
       for (const instant of instants) {
         const row = document.createElement("tr");
-        table2.append(row);
+        table.append(row);
         append2(row, "td", Number.isFinite(Date.parse(instant)) ? new Date(instant).toLocaleString(language, { year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }) : instant, { title: instant });
         for (const entry of series) {
           const point = (entry.points ?? []).find((candidate) => candidate.at === instant);
@@ -70457,7 +71334,7 @@ ${declare("dark")}
       for (const gap of gaps) {
         const row = document.createElement("tr");
         row.setAttribute("data-gap-row", "");
-        table2.append(row);
+        table.append(row);
         const cell = append2(row, "td", text2("gapRow", language, { end: gap.end, start: gap.start }));
         cell.setAttribute("colspan", String(series.length + 1));
       }
@@ -70682,13 +71559,13 @@ ${declare("dark")}
   var ScenarioTable = class extends HTMLElement {
     set props({ trace = [], language = "de" }) {
       this.replaceChildren();
-      const table2 = append3(this, "table", null, { "data-scenario": "" });
-      const head = append3(table2, "thead");
+      const table = append3(this, "table", null, { "data-scenario": "" });
+      const head = append3(table, "thead");
       const headRow = append3(head, "tr");
       for (const column of ["tick", "slot", "value", "provenance"]) {
         append3(headRow, "th", text3(`column_${column}`, language), { scope: "col" });
       }
-      const body = append3(table2, "tbody");
+      const body = append3(table, "tbody");
       for (const entry of trace) {
         const row = append3(body, "tr", null, { "data-tick": entry.tick });
         append3(row, "td", entry.tick);
@@ -70713,12 +71590,12 @@ ${declare("dark")}
           });
         }
       }
-      const table2 = append3(this, "table", null, { "data-commissioning": "" });
-      const headRow = append3(append3(table2, "thead"), "tr");
+      const table = append3(this, "table", null, { "data-commissioning": "" });
+      const headRow = append3(append3(table, "thead"), "tr");
       for (const column of ["reference", "declared_in", "diagnosis", "evidence", "note"]) {
         append3(headRow, "th", text3(`column_${column}`, language), { scope: "col" });
       }
-      const body = append3(table2, "tbody");
+      const body = append3(table, "tbody");
       for (const finding of findings) {
         const row = append3(body, "tr", null, { "data-diagnosis": finding.code });
         append3(row, "td", finding.reference, { "data-reference": "" });
@@ -70960,35 +71837,35 @@ ${declare("dark")}
     "use strict";
     const Card = customElements.get("glt-flow-card"), Editor2 = customElements.get("glt-flow-card-editor");
     if (!Card || !Editor2) return;
-    const esc = (v2) => String(v2 ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
-    const eid = (v2) => typeof v2 === "string" ? v2 : v2?.entity || "";
+    const esc = (v) => String(v ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+    const eid = (v) => typeof v === "string" ? v : v?.entity || "";
     function box(owner, title, html) {
       const m = window.GLTFlowCardSDK.openDialog(owner, title, html);
       m.classList.add("glt-v1-addon-modal");
       return m;
     }
     function energyPanel(card2) {
-      const c = card2._config, e = c.energy || {}, meters = e.meters || [];
+      const c2 = card2._config, e2 = c2.energy || {}, meters = e2.meters || [];
       let totalCost = 0, totalCo2 = 0;
       const rows = meters.map((m) => {
-        const st2 = card2._hass?.states?.[m.entity], v2 = Number.parseFloat(st2?.state), cost = Number.isFinite(v2) && m.price_per_unit != null ? v2 * Number(m.price_per_unit) : null, co2 = Number.isFinite(v2) && m.kind === "electricity" && e.co2_factor_g_per_kwh ? v2 * Number(e.co2_factor_g_per_kwh) / 1e3 : null;
+        const st2 = card2._hass?.states?.[m.entity], v = Number.parseFloat(st2?.state), cost = Number.isFinite(v) && m.price_per_unit != null ? v * Number(m.price_per_unit) : null, co2 = Number.isFinite(v) && m.kind === "electricity" && e2.co2_factor_g_per_kwh ? v * Number(e2.co2_factor_g_per_kwh) / 1e3 : null;
         if (cost != null) totalCost += cost;
         if (co2 != null) totalCo2 += co2;
-        return `<div class="glt-v1-card"><b>${esc(m.name || m.id)}</b><strong>${Number.isFinite(v2) ? v2.toFixed(2) : "–"} ${esc(st2?.attributes?.unit_of_measurement || m.unit || "")}</strong><small>${esc(m.kind || "meter")}${cost != null ? ` · ${cost.toFixed(2)} €` : ""}${co2 != null ? ` · ${co2.toFixed(2)} kg CO₂` : ""}</small></div>`;
+        return `<div class="glt-v1-card"><b>${esc(m.name || m.id)}</b><strong>${Number.isFinite(v) ? v.toFixed(2) : "–"} ${esc(st2?.attributes?.unit_of_measurement || m.unit || "")}</strong><small>${esc(m.kind || "meter")}${cost != null ? ` · ${cost.toFixed(2)} €` : ""}${co2 != null ? ` · ${co2.toFixed(2)} kg CO₂` : ""}</small></div>`;
       }).join("");
       box(card2, "Energie & Medien", `<div class="glt-v1-grid"><div class="glt-v1-card"><b>Kostenindikator</b><strong>${totalCost.toFixed(2)} €</strong><small>aus aktuell konfigurierten Zählerständen</small></div><div class="glt-v1-card"><b>CO₂-Indikator</b><strong>${totalCo2.toFixed(2)} kg</strong><small>elektrische Zähler</small></div></div><h4>Medienfluss</h4><div class="glt-v1-grid">${rows || `<div class="glt-v1-card">${gltText2("legacy.no_energy_meters")}</div>`}</div>`);
     }
     function reportPanel(editor) {
-      const c = editor._config;
-      c.reports = c.reports || { enabled: true, definitions: [] };
-      c.reports.definitions = c.reports.definitions || [];
-      const m = box(editor, gltText2("legacy.report_designer"), `<div class="glt-v1-actions"><button class="glt-v1-btn" data-new>Report anlegen</button></div><table class="glt-v1-table"><thead><tr><th>Name</th><th>Zeitraum</th><th>Format</th><th>Automatik</th></tr></thead><tbody>${c.reports.definitions.map((r) => `<tr><td>${esc(r.name || r.id)}</td><td>${esc(r.period || "month")}</td><td>${esc((r.formats || ["pdf", "csv"]).join(", "))}</td><td>${esc(r.schedule || "manuell")}</td></tr>`).join("") || '<tr><td colspan="4">Keine Reports.</td></tr>'}</tbody></table>`);
+      const c2 = editor._config;
+      c2.reports = c2.reports || { enabled: true, definitions: [] };
+      c2.reports.definitions = c2.reports.definitions || [];
+      const m = box(editor, gltText2("legacy.report_designer"), `<div class="glt-v1-actions"><button class="glt-v1-btn" data-new>Report anlegen</button></div><table class="glt-v1-table"><thead><tr><th>Name</th><th>Zeitraum</th><th>Format</th><th>Automatik</th></tr></thead><tbody>${c2.reports.definitions.map((r2) => `<tr><td>${esc(r2.name || r2.id)}</td><td>${esc(r2.period || "month")}</td><td>${esc((r2.formats || ["pdf", "csv"]).join(", "))}</td><td>${esc(r2.schedule || "manuell")}</td></tr>`).join("") || '<tr><td colspan="4">Keine Reports.</td></tr>'}</tbody></table>`);
       m.querySelector("[data-new]").onclick = async () => {
         const name = await ask(editor, gltText2("legacy.prompt_report_name"), "Monatsbericht");
         if (!name) return;
         const period = await ask(editor, gltText2("legacy.prompt_period"), "month") || "month";
         const schedule = await ask(editor, gltText2("legacy.schedule_hint"), "") || "";
-        c.reports.definitions.push({ id: `report_${Date.now()}`, name, period, formats: ["csv", "pdf"], schedule });
+        c2.reports.definitions.push({ id: `report_${Date.now()}`, name, period, formats: ["csv", "pdf"], schedule });
         editor._emit?.();
         editor._render?.();
         m.remove();
@@ -71014,7 +71891,7 @@ ${declare("dark")}
     function addDrilldown(card2, canvas) {
       const items = (card2._config.equipment || []).filter((i) => card2._visibleInView?.(i) !== false);
       [...canvas.querySelectorAll(".glt-equipment")].forEach((node, i) => {
-        const item = items.find((x2) => x2.id === node.dataset.equipmentId) || items[i];
+        const item = items.find((x) => x.id === node.dataset.equipmentId) || items[i];
         if (!item?.detail_view || node.querySelector("[data-v1-drill]")) return;
         const b = document.createElement("button");
         b.className = "glt-v1-control-btn";
@@ -71022,9 +71899,9 @@ ${declare("dark")}
         b.style.right = "38px";
         b.textContent = "↳";
         b.title = gltText2("legacy.open_detail");
-        b.onclick = (e) => {
-          e.preventDefault();
-          e.stopPropagation();
+        b.onclick = (e2) => {
+          e2.preventDefault();
+          e2.stopPropagation();
           card2._gltV1PrevView = card2._view;
           card2._view = item.detail_view;
           card2._queueRender?.();
@@ -71038,7 +71915,7 @@ ${declare("dark")}
       if (!card2._gltV1PrevView) return;
       const d = document.createElement("div");
       d.className = "glt-v1-breadcrumbs";
-      const current = (card2._config.views || []).find((v2) => v2.id === card2._view);
+      const current = (card2._config.views || []).find((v) => v.id === card2._view);
       d.innerHTML = `<button data-home>‹ Übersicht</button><span>/</span><b>${esc(current?.name || card2._view)}</b>`;
       d.querySelector("[data-home]").onclick = () => {
         card2._view = card2._gltV1PrevView;
@@ -71050,27 +71927,27 @@ ${declare("dark")}
     }
     const prevRE = Card.prototype._renderEquipment;
     Card.prototype._renderEquipment = function(canvas) {
-      const r = prevRE.call(this, canvas);
+      const r2 = prevRE.call(this, canvas);
       addDrilldown(this, canvas);
-      return r;
+      return r2;
     };
     const prevR = Card.prototype._render;
     Card.prototype._render = function() {
-      const r = prevR.call(this);
+      const r2 = prevR.call(this);
       addRuntimeButtons(this);
       breadcrumbs(this);
-      return r;
+      return r2;
     };
     function reorder(editor, dir) {
-      const refs = [...editor._glt4Multi || []].map((x2) => x2.split(":"));
+      const refs = [...editor._glt4Multi || []].map((x) => x.split(":"));
       if (!refs.length && editor._sel) refs.push([editor._sel.k, editor._sel.id]);
-      const ids = new Set(refs.filter((r) => r[0] === "equipment").map((r) => r[1]));
+      const ids = new Set(refs.filter((r2) => r2[0] === "equipment").map((r2) => r2[1]));
       if (!ids.size) return;
-      const a = editor._config.equipment;
+      const a2 = editor._config.equipment;
       if (dir > 0) {
-        for (let i = a.length - 2; i >= 0; i--) if (ids.has(a[i].id) && !ids.has(a[i + 1].id)) [a[i], a[i + 1]] = [a[i + 1], a[i]];
+        for (let i = a2.length - 2; i >= 0; i--) if (ids.has(a2[i].id) && !ids.has(a2[i + 1].id)) [a2[i], a2[i + 1]] = [a2[i + 1], a2[i]];
       } else {
-        for (let i = 1; i < a.length; i++) if (ids.has(a[i].id) && !ids.has(a[i - 1].id)) [a[i], a[i - 1]] = [a[i - 1], a[i]];
+        for (let i = 1; i < a2.length; i++) if (ids.has(a2[i].id) && !ids.has(a2[i - 1].id)) [a2[i], a2[i - 1]] = [a2[i - 1], a2[i]];
       }
       editor._emit?.();
       editor._render?.();
@@ -71079,15 +71956,15 @@ ${declare("dark")}
       const root = editor.shadowRoot, stage = root.querySelector(".stage,.canvas,.draw,[data-canvas]");
       if (!stage || stage.dataset.v1Lasso) return;
       stage.dataset.v1Lasso = "1";
-      stage.addEventListener("pointerdown", (e) => {
-        if (!e.shiftKey || e.button !== 0 || e.target.closest?.("[data-k],.glt-equipment")) return;
-        const sr = stage.getBoundingClientRect(), sx = e.clientX, sy = e.clientY;
+      stage.addEventListener("pointerdown", (e2) => {
+        if (!e2.shiftKey || e2.button !== 0 || e2.target.closest?.("[data-k],.glt-equipment")) return;
+        const sr = stage.getBoundingClientRect(), sx = e2.clientX, sy = e2.clientY;
         const rect = document.createElement("div");
         rect.style.cssText = "position:fixed;z-index:10050;border:1px dashed #22b4ff;background:#22b4ff22;pointer-events:none";
         document.body.appendChild(rect);
         const move = (ev) => {
-          const x2 = Math.min(sx, ev.clientX), y = Math.min(sy, ev.clientY), w = Math.abs(ev.clientX - sx), h = Math.abs(ev.clientY - sy);
-          Object.assign(rect.style, { left: x2 + "px", top: y + "px", width: w + "px", height: h + "px" });
+          const x = Math.min(sx, ev.clientX), y = Math.min(sy, ev.clientY), w = Math.abs(ev.clientX - sx), h = Math.abs(ev.clientY - sy);
+          Object.assign(rect.style, { left: x + "px", top: y + "px", width: w + "px", height: h + "px" });
         };
         const up = (ev) => {
           window.removeEventListener("pointermove", move);
@@ -71095,16 +71972,16 @@ ${declare("dark")}
           const sel = rect.getBoundingClientRect();
           rect.remove();
           editor._glt4Multi = editor._glt4Multi || /* @__PURE__ */ new Set();
-          if (!e.ctrlKey && !e.metaKey) editor._glt4Multi.clear();
-          root.querySelectorAll('[data-k="equipment"][data-id],.glt-equipment[data-id]').forEach((n) => {
-            const r = n.getBoundingClientRect();
-            if (r.right >= sel.left && r.left <= sel.right && r.bottom >= sel.top && r.top <= sel.bottom) editor._glt4Multi.add(`equipment:${n.dataset.id}`);
+          if (!e2.ctrlKey && !e2.metaKey) editor._glt4Multi.clear();
+          root.querySelectorAll('[data-k="equipment"][data-id],.glt-equipment[data-id]').forEach((n2) => {
+            const r2 = n2.getBoundingClientRect();
+            if (r2.right >= sel.left && r2.left <= sel.right && r2.bottom >= sel.top && r2.top <= sel.bottom) editor._glt4Multi.add(`equipment:${n2.dataset.id}`);
           });
           editor._render?.();
         };
         window.addEventListener("pointermove", move);
         window.addEventListener("pointerup", up);
-        e.preventDefault();
+        e2.preventDefault();
       });
     }
     function addonToolbar(editor) {
@@ -71129,9 +72006,9 @@ ${declare("dark")}
     }
     const prevER = Editor2.prototype._render;
     Editor2.prototype._render = function() {
-      const r = prevER.call(this);
+      const r2 = prevER.call(this);
       addonToolbar(this);
-      return r;
+      return r2;
     };
     console.info("GLT Platform 1.0 completion layer: drill-down, lasso, Z-order, energy and report designer enabled.");
   })();
